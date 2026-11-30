@@ -347,6 +347,21 @@ def main():
             shutil.copyfile(src, dst)
             p["hero"]["file"] = Path(p["hero"]["src"]).name
 
+    # the typeset papers, served from this site (same host as the abstract pages, as Google Scholar prefers):
+    # papers/<repo>.pdf is byte for byte the paper.pdf committed in the repository; its Title is the citation_title
+    import pymupdf
+    pdir = SITE / "papers"
+    pdir.mkdir(exist_ok=True)
+    for f in pdir.glob("*.pdf"):
+        f.unlink()
+    for p in projects:
+        p["pdf_title"] = None
+        if p["pdfs"]:
+            data = subprocess.run(["git", "-C", str(PUSH / p["repo"]), "show", "HEAD:paper.pdf"],
+                                  capture_output=True, check=True).stdout
+            (pdir / f"{p['repo']}.pdf").write_bytes(data)
+            p["pdf_title"] = pymupdf.open(stream=data, filetype="pdf").metadata["title"]
+
     # brand assets from the profile repository
     for f in (PUSH / PROFILE / "brand").rglob("*.svg"):
         dst = SITE / "assets" / "brand" / f.relative_to(PUSH / PROFILE / "brand")

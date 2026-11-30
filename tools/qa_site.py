@@ -19,6 +19,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 
+import pymupdf
 from lxml import etree
 
 SITE = Path(__file__).resolve().parents[1]
@@ -128,6 +129,11 @@ def readme_claim(repo):
 def main():
     pages = sorted(f for f in SITE.rglob("*.html") if ".git" not in f.parts)
     fails, counts = [], {"internal": 0, "fragment": 0, "external": 0, "jsonld": 0}
+    pdf_locs = {e.text for e in etree.parse(str(SITE / "sitemap.xml")).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
+                if e.text.endswith(".pdf")}
+    stray = sorted(f.name for f in (SITE / "papers").glob("*.pdf")
+                   if not (PUSH / f.stem / "paper.pdf").is_file()) if (SITE / "papers").exists() else []
+    fails += [f"papers/{n}: no repository paper.pdf behind it" for n in stray]
     parsed, ids_by_page = {}, {}
     for f in pages:
         rel = "/" + str(f.relative_to(SITE)).replace("\\", "/")
@@ -168,17 +174,23 @@ def main():
                     fails.append(f"{rel}: missing {k}")
             repo = rel.split("/")[2]
             for u in c.meta.get("citation_pdf_url", []):
-                m = re.fullmatch(r"https://raw\.githubusercontent\.com/Hashirama1337s/([^/]+)/main/(paper\.pdf)", u)
-                if not m or m.group(1) != repo:
-                    fails.append(f"{rel}: citation_pdf_url {u} is not this repository's main/paper.pdf")
+                if u != f"{BASE}/papers/{repo}.pdf":
+                    fails.append(f"{rel}: citation_pdf_url {u} is not {BASE}/papers/{repo}.pdf")
                     continue
-                pdf = PUSH / repo / "paper.pdf"
-                tracked = subprocess.run(["git", "-C", str(PUSH / repo), "ls-files", "--error-unmatch", "paper.pdf"],
-                                         capture_output=True).returncode == 0
-                if not pdf.is_file() or pdf.read_bytes()[:5] != b"%PDF-" or not tracked:
-                    fails.append(f"{rel}: citation_pdf_url {u} but no committed PDF at {repo}/paper.pdf")
-                else:
-                    counts["pdf"] = counts.get("pdf", 0) + 1
+                site_pdf = SITE / "papers" / f"{repo}.pdf"
+                committed = subprocess.run(["git", "-C", str(PUSH / repo), "show", "HEAD:paper.pdf"],
+                                           capture_output=True).stdout
+                if not committed.startswith(b"%PDF-") or not site_pdf.is_file() or site_pdf.read_bytes() != committed:
+                    fails.append(f"{rel}: papers/{repo}.pdf missing or not byte-identical to {repo}'s committed paper.pdf")
+                    continue
+                ptitle = pymupdf.open(stream=committed, filetype="pdf").metadata["title"]
+                if c.meta.get("citation_title", [""])[0] != ptitle:
+                    fails.append(f"{rel}: citation_title differs from the PDF title {ptitle!r}")
+                    continue
+                if f"{BASE}/papers/{repo}.pdf" not in pdf_locs:
+                    fails.append(f"{rel}: papers/{repo}.pdf not in the sitemap")
+                    continue
+                counts["pdf"] = counts.get("pdf", 0) + 1
             if (PUSH / repo / "paper.pdf").is_file() and not c.meta.get("citation_pdf_url"):
                 fails.append(f"{rel}: {repo}/paper.pdf exists but the page has no citation_pdf_url")
         if not c.ld and rel != "/404.html":
@@ -269,7 +281,7 @@ def main():
     og = sorted({c.meta["og:image"][0].replace(BASE + "/", "") for c in parsed.values()})
     print(f"qa_site: {len(pages)} pages; {counts['internal']} internal links ({counts['fragment']} with fragments) "
           f"resolve; {counts['external']} external links not fetched; {counts['jsonld']} JSON-LD blocks parse; "
-          f"{len(locs)} sitemap URLs; {counts.get('pdf', 0)} citation_pdf_url point to a committed paper.pdf")
+          f"{len(locs)} sitemap URLs; {counts.get('pdf', 0)} citation_pdf_url point to a site copy of a committed paper.pdf (title matched, in sitemap)")
     print("qa_site: claim spot-check " + ", ".join(f"{r} {'MATCH' if ok else 'MISMATCH'}" for r, ok in spot))
     print(f"qa_site: og:image files expected from the social seat ({len(og)}): " + " ".join(og))
     missing = [o for o in og if not (SITE / o).is_file()]

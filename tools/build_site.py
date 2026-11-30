@@ -556,15 +556,16 @@ def build_project(p):
         {"@type": "ListItem", "position": 3, "name": title_txt, "item": url}]}
     ld = {"@context": "https://schema.org", "@graph": [work, dataset, crumbs]}
 
-    hw = [("citation_title", title_txt), ("citation_author", LAB),
+    # citation_title is the title printed in the PDF (Scholar matches the two); the page H1 stays the README title
+    hw = [("citation_title", p.get("pdf_title") or title_txt), ("citation_author", LAB),
           ("citation_publication_date", p["date_published"].replace("-", "/")),
           ("citation_online_date", p["date_published"].replace("-", "/")),
           ("citation_doi", p["doi"]), ("citation_publisher", "Zenodo"), ("citation_language", "en"),
           ("citation_keywords", "; ".join(p["keywords"])), ("citation_abstract_html_url", url)]
     if p["version"]:
         hw.append(("citation_technical_report_number", f"Version {p['version']}"))
-    for pdf in p["pdfs"]:  # only PDFs that really exist in the repository
-        hw.append(("citation_pdf_url", f"https://raw.githubusercontent.com/{OWNER}/{repo}/{p['branch']}/{pdf}"))
+    if p["pdfs"]:  # the committed paper.pdf, served from this site as papers/<repo>.pdf
+        hw.append(("citation_pdf_url", f"{BASE}/papers/{repo}.pdf"))
     extra = "".join(f'<meta name="{k}" content="{ESC(v)}" />\n' for k, v in hw)
     extra += f'<meta property="article:published_time" content="{p["date_published"]}" />\n'
 
@@ -587,8 +588,9 @@ def build_project(p):
     ver = f" · version {ESC(p['version'])}" if p["version"] else ""
     paper = (f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/{p["paper"]}" rel="noopener">Read the {"paper" if p["paper"].lower() == "paper.md" else "note"} ({p["paper"]})</a></li>'
              if p["paper"] else "")
-    paper += "".join(f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/{pdf}" rel="noopener" type="application/pdf">PDF ({pdf})</a></li>'
-                     for pdf in p["pdfs"])
+    if p["pdfs"]:
+        paper += (f'<li><a class="btn" href="/papers/{repo}.pdf" type="application/pdf">PDF</a></li>'
+                  f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/paper.pdf" rel="noopener">PDF on GitHub</a></li>')
     body = f"""<article class="wrap project">
 <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">{LABH}</a></li><li><a href="/doors/#{p["door_slug"]}">{ESC(p["door"])}</a></li><li aria-current="page">{ESC(repo)}</li></ol></nav>
 <h1>{md(p["title"], repo, False)}</h1>
@@ -650,6 +652,7 @@ def build_sitemap():
     newest = max(p["last_commit"] for p in PROJECTS)
     urls = [("/", newest, "1.0"), ("/doors/", newest, "0.8"), ("/projects/", newest, "0.8")]
     urls += [(f"/projects/{p['repo']}/", p["last_commit"], "0.9") for p in PROJECTS]
+    urls += [(f"/papers/{p['repo']}.pdf", p["last_commit"], "0.7") for p in PROJECTS if p["pdfs"]]
     body = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, d, pr in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")

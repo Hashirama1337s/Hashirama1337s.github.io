@@ -314,7 +314,8 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 0
+   "newest_rank": 0,
+   "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
   {
    "repo": "certified-page-instanton",
@@ -376,7 +377,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 1
+   "newest_rank": 1,
+   "pdf_title": "The Page instanton has exactly one unstable direction"
   },
   {
    "repo": "exact-channel-ceilings",
@@ -439,7 +441,8 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 2
+   "newest_rank": 2,
+   "pdf_title": "Exact ceilings for channels with memory"
   },
   {
    "repo": "certified-memory-channels",
@@ -497,7 +500,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 3
+   "newest_rank": 3,
+   "pdf_title": null
   },
   {
    "repo": "certified-trapdoor-channel",
@@ -559,7 +563,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 4
+   "newest_rank": 4,
+   "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
   {
    "repo": "conic-records",
@@ -619,7 +624,8 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 5
+   "newest_rank": 5,
+   "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
   {
    "repo": "y56-atlas",
@@ -674,7 +680,8 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 6
+   "newest_rank": 6,
+   "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
   {
    "repo": "certified-dark-core",
@@ -738,7 +745,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 7
+   "newest_rank": 7,
+   "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
   {
    "repo": "certified-quantum-ball",
@@ -799,7 +807,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 8
+   "newest_rank": 8,
+   "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
   {
    "repo": "certified-page-time",
@@ -858,7 +867,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 9
+   "newest_rank": 9,
+   "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
   {
    "repo": "certified-evans-coleman",
@@ -917,7 +927,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 10
+   "newest_rank": 10,
+   "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
   {
    "repo": "certified-bowen-york-spin",
@@ -977,7 +988,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 11
+   "newest_rank": 11,
+   "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
   {
    "repo": "certified-kummer-k3",
@@ -1036,7 +1048,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 12
+   "newest_rank": 12,
+   "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
   {
    "repo": "certified-chen-lebrun-weber",
@@ -1094,7 +1107,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 13
+   "newest_rank": 13,
+   "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
   {
    "repo": "airy-edge-hydrodynamics",
@@ -1152,7 +1166,8 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 14
+   "newest_rank": 14,
+   "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
   {
    "repo": "large-d-gregory-laflamme",
@@ -1212,7 +1227,8 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 15
+   "newest_rank": 15,
+   "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
   {
    "repo": "debruijn-newman-degree-two",
@@ -1275,7 +1291,8 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 16
+   "newest_rank": 16,
+   "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
   {
    "repo": "ramanujan-septic-galois",
@@ -1336,7 +1353,8 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 17
+   "newest_rank": 17,
+   "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
   {
    "repo": "laser-chaos",
@@ -1397,7 +1415,8 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 18
+   "newest_rank": 18,
+   "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof"
   },
   {
    "repo": "certified-qubit-peel",
@@ -1451,7 +1470,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 19
+   "newest_rank": 19,
+   "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
   {
    "repo": "moment-map-local-maxima",
@@ -1518,7 +1538,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 20
+   "newest_rank": 20,
+   "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
   {
    "repo": "ueda-chaos",
@@ -1577,7 +1598,8 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 21
+   "newest_rank": 21,
+   "pdf_title": "Ueda's oscillator is chaotic: a computer-assisted proof"
   },
   {
    "repo": "moki-julio-wifi-ris-cell",
@@ -1638,7 +1660,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 22
+   "newest_rank": 22,
+   "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
   {
    "repo": "rikitake-chaos",
@@ -1696,7 +1719,8 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 23
+   "newest_rank": 23,
+   "pdf_title": "Rikitake's dynamo is chaotic: a computer-assisted proof"
   },
   {
    "repo": "szilassi-12",
@@ -1754,7 +1778,8 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 24
+   "newest_rank": 24,
+   "pdf_title": "Szilassi polyhedra: two computer-assisted theorems"
   },
   {
    "repo": "moki-julio-circle-packing",
@@ -1814,7 +1839,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 25
+   "newest_rank": 25,
+   "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
   {
    "repo": "kinect-v1-depth-levels",
@@ -1872,7 +1898,8 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 26
+   "newest_rank": 26,
+   "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
  ],
  "problems": []
