@@ -301,8 +301,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous questions are about their **zeros**. Each L-function has a **heat dial** t: turning it up smooths the function and herds its zeros onto one line. The smallest setting that gets every zero onto the line is the **de Bruijn-Newman constant** Λ. How small is it for the **elliptic curve** called 11a1?",
-    "**The picture.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the stragglers can take: if the farthest might be Δ away, all are in after a turn of Δ²/2. Starting from the far fence, Δ = 1, that gives 1/2, the classical bound. We don't wait out the worst case; we look. At t = 0.38 the rule says no zero is farther out than 0.4899, and we prove that the band between 0.374 and 0.4899 is empty. The farthest straggler can now be only 0.374 away, so the clock needs just 0.374²/2 more: 0.38 + 0.069938 = 0.449938. **Where the picture breaks.** The children are zeros in the complex plane, and the rule is a proven worst case, not the path any zero takes."
+    "**The big question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous questions are about the places where they equal zero, their **zeros**. Each one has a **heat dial**: turning it up smooths the function and herds the zeros onto one line. How far must the dial turn before every zero is on the line? That setting is called Λ, the de Bruijn-Newman constant. We bound it from above for the L-function of the curve y² + y = x³ − x² − 10x − 20, an **elliptic curve** known as 11a1.",
+    "**The picture.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the stragglers can take: the farther out the farthest one might be, the longer the wait. Started from the far fence, it promises everyone is in by 1/2, the classical answer. Instead of waiting, we look: partway through, a computer walks around the outer band of the playground watching one arrow, the function's value, which would spin a full turn for each zero inside. It never does, and a written estimate covers the endless far end. With the farthest child now closer, the countdown restarts shorter. **Where the picture breaks.** The children are zeros on a flat map of numbers, and the rule is a proven worst case, not the path any zero takes."
    ],
    "hero": {
     "src": "figures/heat-dial-ceiling.svg",
@@ -364,8 +364,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** To describe the quantum behaviour of a universe with a positive cosmological constant, like ours, physicists add up contributions from all closed shapes of space and (imaginary) time. A few balance points, called **saddles** or instantons, dominate the sum. The round four-sphere is one; in 1978 Don Page found a lumpier one. For each, the key question is: **in how many independent ways can the shape be deformed so that it slides downhill?**",
-    "**The picture.** A marble on a horse's saddle: forward and back the leather rises, left and right it falls away. One way off. Page's shape can be bent in infinitely many ways, so we sort the bends into boxes labelled by two symmetry numbers (spins). One formula empties every box of spin 4 or more, which leaves 68. A computer with guaranteed error bars empties 67. The last box holds two candidates, and a 1962 sphere theorem plus one explicit formula show that one of them is the same saddle with its coordinates relabelled. One real way down remains. **Where the picture breaks.** The \"saddle\" has infinitely many dimensions, relabellings do not count as directions, and \"downhill\" means a negative eigenvalue of one specific operator ([paper.md](paper.md), Section 2)."
+    "**The big question.** To work out the quantum behaviour of a universe like ours, whose empty space carries a built-in outward push (a positive cosmological constant), physicists add up contributions from every possible closed four-dimensional shape. A few balance points, called **saddles**, dominate the sum. In 1978 Don Page found a lumpy one. The key question: **in how many ways can it be bent so that it slides downhill?**",
+    "**The picture.** A marble on a horse's saddle: forward and back the leather rises, left and right it falls away. One way off. Page's shape can be bent in infinitely many ways, so we sort the bends into boxes by symmetry. A formula empties all but 68 boxes, and a computer with guaranteed error bars empties 67 of those. The last box holds two candidates, and a 1962 theorem plus one explicit formula show that one of them is the same saddle with its coordinates relabelled: new name tags, not a real bend. **Where the picture breaks.** This saddle has infinitely many directions, and \"downhill\" has a precise mathematical meaning ([paper.md](paper.md), Section 2)."
    ],
    "hero": {
     "src": "figures/one-way-down.svg",
@@ -428,8 +428,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** A channel hands the receiver a damaged copy of what you send; its capacity C is the most information per symbol that gets through reliably. For channels with memory (the output depends on earlier inputs), C is usually unknown, so people prove ceilings: C is at most this much. What kind of number is such a ceiling?",
-    "**The picture.** A toll road. The ceiling comes from a prediction table that guesses each output symbol from the previous k output symbols (k is the **order**). Every round trip the sender can drive through the map of recent inputs pays an average toll set by the table, and the ceiling is the dearest round trip. The best table keeps lowering the dearest toll until several round trips tie, and \"these trips cost the same\" is a polynomial equation. So for the best order-k ceiling $`U_k`$, the number $`2^{-U_k}`$ is a root of a polynomial with whole-number coefficients. **Where the picture breaks.** Tolls are counted in bits (logarithms), so the polynomial holds for $`2^{-U_k}`$, not for $`U_k`$; and the noise levels must be rational: for the plain bit-flip channel with an irrational algebraic flip probability, the same quantity is transcendental."
+    "**The big question.** A channel, like a crackly phone line, hands the receiver a damaged copy of what you send. Its capacity is the most information per symbol that gets through. For channels with memory, where each output depends on earlier inputs, it is usually unknown, so people prove ceilings. What kind of number is such a ceiling?",
+    "**The picture.** A toll road. A ceiling comes from a table that guesses each output symbol from the last few. Every round trip the sender can drive through recent inputs pays an average toll set by the table, and the ceiling is the dearest trip. The best table keeps lowering the dearest toll until several trips tie, and \"these trips cost the same\" is a polynomial equation. So, for the five channel families here, the ceiling is not just a decimal: 2 to the power minus the ceiling is a root of a polynomial with whole-number coefficients. **Where the picture breaks.** That needs noise levels that are fractions; with a noise level like √2/2, even the simplest channel gives a number that is a root of no such polynomial."
    ],
    "hero": {
     "src": "figures/ising_window.svg",
@@ -550,8 +550,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** A box holds one ball, black or white. You drop a ball in, and one of the two inside falls out at random. Someone watching the balls fall out tries to read your message. How many bits per drop can get through? That is the capacity C. David Blackwell asked in 1961, and nobody knows its exact value.",
-    "**The picture.** Information is surprise. Let the watcher keep a table of guesses about the next ball out. If no way of dropping balls can surprise that table by more than r bits per drop, beyond the surprise the box's own coin flip causes anyway, you cannot be getting more than r bits across: r is a **ceiling** on C. The **floor** is the plain side: one explicit recipe for choosing balls, whose rate we compute with every rounding error bounded. **Where the picture breaks.** The surprise bound must hold for every possible input, so we check every step in exact arithmetic, rounding upward; and it is a ceiling only because a theorem says so."
+    "**The big question.** A box holds one ball, black or white. You drop a ball in, and one of the two inside falls out at random. A watcher reads the balls that fall. How many bits of your message can get through per drop? David Blackwell asked in 1961, and nobody knows.",
+    "**The picture.** Information is surprise. Give the watcher a table of guesses about the next ball. If nothing you do can surprise that table by more than r bits per drop, beyond the surprise the box's own coin flip causes anyway, you cannot be sending more than r: that is a **ceiling**. The **floor** is the plain side: one explicit way of choosing balls, whose rate we compute with every rounding error bounded. **Where the picture breaks.** The surprise bound must hold for every input, so we check every step exactly, rounding upward; and it is a ceiling only because a theorem says so."
    ],
    "hero": {
     "src": "figures/gap_history.svg",
@@ -913,8 +913,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** When a ball of light (radiation) collapses under its own gravity, a tiny change in the starting push decides its fate: a black hole, or a cloud that disperses. What happens exactly on the dividing line?",
-    "**The picture.** Roll a ball up a hill road. Too gentle and it rolls back (the cloud disperses); too hard and it goes over the top (a black hole). Exactly right, and it creeps up and balances on the crest. That crest is the **Evans-Coleman solution**. A road crest has one way to fall off, back or over; a mountain top has many. Which is this? **Where the picture breaks.** This crest never sits still: the collapse shrinks forever while keeping its shape, so \"falling off\" means a disturbance growing relative to the shrinking. And we test only round pushes, not lopsided ones."
+    "**The big question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate: a black hole, or a cloud that spreads out again. What happens exactly on the dividing line?",
+    "**The picture.** Roll a ball up a hill road. Too gentle and it rolls back; too hard and it goes over the top. Exactly right, and it balances on the crest: the **Evans-Coleman solution**. A road crest has one way to fall off; a mountain top has many. Which is this? **Where the picture breaks.** This crest shrinks forever while keeping its shape, so \"falling off\" means growing relative to the shrinking; and we test only round pushes, not lopsided ones."
    ],
    "hero": {
     "src": "figures/one-way-to-fall.svg",
@@ -973,8 +973,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The big question.** How fast can a black hole spin? Einstein's theory allows J/M² (angular momentum over mass squared) up to 1 for a black hole that has settled down. Simulations start from a snapshot, and the common Bowen-York recipe for a spinning one cannot reach 1. Where exactly is its ceiling?",
-    "**The picture.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe: the smaller its \"bare mass\", the higher the spin. We weigh rungs on a certified scale: the true solution is trapped between two functions, one proved below it and one above, whose behaviour far away bounds the mass. The rungs only go up (this follows from lemmas of Dain and Gabach Clement), and 22 weighed rungs give straight-line bounds that cap every rung at once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is not a top rung: it is a different object, an infinitely long throat (the limit of zero bare mass), with its own certificate."
+    "**The big question.** How fast can a black hole spin? Einstein's theory allows a settled black hole a spin of up to 1 on the natural scale (angular momentum divided by mass squared). Simulations start from a snapshot, and a widely used recipe for a spinning one, by Bowen and York, cannot reach 1. Where is its ceiling?",
+    "**The picture.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe: the lower its \"bare mass\", the higher the spin. We weigh rungs on a certified scale, trapping each true answer between a proven lower and upper bound. The rungs only go up (lemmas of Dain and Gabach Clement), and straight lines through 22 weighed rungs cap all of them at once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is not a top rung but a different object, an infinitely long throat, with its own certificate."
    ],
    "hero": {
     "src": "figures/spin-ceiling.svg",
