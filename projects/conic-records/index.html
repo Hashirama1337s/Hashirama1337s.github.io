@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Six record surfaces packed with conics, written down exactly | Moki &amp; Julio</title>
+<meta name="description" content="Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656…" />
+<link rel="canonical" href="https://hashirama1337s.github.io/projects/conic-records/" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#1c2026" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/assets/site.css" />
+<meta property="og:site_name" content="Moki &amp; Julio" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Six record surfaces packed with conics, written down exactly | Moki &amp; Julio" />
+<meta property="og:description" content="Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656…" />
+<meta property="og:url" content="https://hashirama1337s.github.io/projects/conic-records/" />
+<meta property="og:image" content="https://hashirama1337s.github.io/social/conic-records.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Six record surfaces packed with conics, written down exactly | Moki &amp; Julio" />
+<meta name="twitter:description" content="Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656…" />
+<meta name="twitter:image" content="https://hashirama1337s.github.io/social/conic-records.png" />
+<meta name="citation_title" content="Six record surfaces packed with conics, written down exactly" />
+<meta name="citation_author" content="Moki &amp; Julio" />
+<meta name="citation_publication_date" content="2026/11/21" />
+<meta name="citation_online_date" content="2026/11/21" />
+<meta name="citation_doi" content="10.5281/zenodo.24413371" />
+<meta name="citation_publisher" content="Zenodo" />
+<meta name="citation_language" content="en" />
+<meta name="citation_keywords" content="quartic surface; K3 surface; conics on surfaces; real algebraic geometry; Neron-Severi lattice; Noether-Lefschetz locus; Barth-Bauer quartic; Goursat surface; Dwork pencil; certified computation; computer algebra; Lean 4" />
+<meta name="citation_abstract_html_url" content="https://hashirama1337s.github.io/projects/conic-records/" />
+<meta name="citation_technical_report_number" content="Version 1.0" />
+<meta property="article:published_time" content="2026-11-21" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://hashirama1337s.github.io/projects/conic-records/#work",
+   "name": "Six record surfaces packed with conics, written down exactly",
+   "headline": "Six record surfaces packed with conics, written down exactly",
+   "description": "Degtyarev proved that a smooth quartic surface carries at most 800 conics and described the record configurations by lattice data; for most of them no equation was found at our search floor (November 2026), including the real record, a real quartic with 656 real conics (configuration (5.14), real bound 656 to 718). This release gives explicit equations, with exact conic counts, for six of these surfaces: the real record E w^4 - E q w^2 + q^2 + t p4 = 0 over the cubic field of discriminant -244 (exactly 656 conics, all real with real points), a member of the W(D4) net with 664 conics over Q(sqrt(-5)), the 704-conic Barth-Bauer quartic as the member 52 lambda^2 + 36 lambda + 9 = 0 of the W(B4) pencil, the 736-conic quartic -x^4 + y^4 + z^4 + 9w^4 + 6xyzw = 0 (a Dwork CM point), the 660-conic member of the Hashimoto pencil, and the 640-conic Barth-Bauer quartic (another Dwork CM point). For each surface every conic is written out exactly over a number field, the identities are checked in PARI/GP and Singular, the intersection Gram matrix is computed exactly or with certified ball arithmetic, and a lattice census on that Gram proves the count is exact and that there are no lines; explicit lattice isomorphisms match the 704, 736, 660 and 640 surfaces with Degtyarev's configurations, 664 is matched by lattice invariants, and 656 by an explicit match on a numerical Gram with certified invariants. It also maps the conic counts over Goursat's octahedral family (eight Noether-Lefschetz curves, completeness argued, an additive rule, the 656 point in the unique all-real chamber, the Mukai quartic as a node), shows the family has no hidden symmetry, records an untested quaternion (discriminant 6) structure, reports two misprints in the literature (one argued), and independently reproduces six certified generic counts of Pichon-Pharabod and Telen. Sealed (pre-registered) tests, all transcripts and the re-check scripts are included. The surfaces' existence, lattices and bounds are Degtyarev's; the families are classical or published and are credited. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "abstract": "Degtyarev proved that a smooth quartic surface carries at most 800 conics and described the record configurations by lattice data; for most of them no equation was found at our search floor (November 2026), including the real record, a real quartic with 656 real conics (configuration (5.14), real bound 656 to 718). This release gives explicit equations, with exact conic counts, for six of these surfaces: the real record E w^4 - E q w^2 + q^2 + t p4 = 0 over the cubic field of discriminant -244 (exactly 656 conics, all real with real points), a member of the W(D4) net with 664 conics over Q(sqrt(-5)), the 704-conic Barth-Bauer quartic as the member 52 lambda^2 + 36 lambda + 9 = 0 of the W(B4) pencil, the 736-conic quartic -x^4 + y^4 + z^4 + 9w^4 + 6xyzw = 0 (a Dwork CM point), the 660-conic member of the Hashimoto pencil, and the 640-conic Barth-Bauer quartic (another Dwork CM point). For each surface every conic is written out exactly over a number field, the identities are checked in PARI/GP and Singular, the intersection Gram matrix is computed exactly or with certified ball arithmetic, and a lattice census on that Gram proves the count is exact and that there are no lines; explicit lattice isomorphisms match the 704, 736, 660 and 640 surfaces with Degtyarev's configurations, 664 is matched by lattice invariants, and 656 by an explicit match on a numerical Gram with certified invariants. It also maps the conic counts over Goursat's octahedral family (eight Noether-Lefschetz curves, completeness argued, an additive rule, the 656 point in the unique all-real chamber, the Mukai quartic as a node), shows the family has no hidden symmetry, records an untested quaternion (discriminant 6) structure, reports two misprints in the literature (one argued), and independently reproduces six certified generic counts of Pichon-Pharabod and Telen. Sealed (pre-registered) tests, all transcripts and the re-check scripts are included. The surfaces' existence, lattices and bounds are Degtyarev's; the families are classical or published and are credited. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "url": "https://hashirama1337s.github.io/projects/conic-records/",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24413371",
+    "url": "https://doi.org/10.5281/zenodo.24413371"
+   },
+   "sameAs": [
+    "https://doi.org/10.5281/zenodo.24413371",
+    "https://github.com/Hashirama1337s/conic-records",
+    "https://zenodo.org/records/24413371"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Moki \u0026 Julio",
+    "url": "https://hashirama1337s.github.io/",
+    "sameAs": [
+     "https://github.com/Hashirama1337s"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Moki \u0026 Julio",
+    "url": "https://hashirama1337s.github.io/",
+    "sameAs": [
+     "https://github.com/Hashirama1337s"
+    ]
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "keywords": "quartic surface, K3 surface, conics on surfaces, real algebraic geometry, Neron-Severi lattice, Noether-Lefschetz locus, Barth-Bauer quartic, Goursat surface, Dwork pencil, certified computation, computer algebra, Lean 4",
+   "datePublished": "2026-11-21",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "image": "https://hashirama1337s.github.io/social/conic-records.png",
+   "version": "1.0",
+   "mainEntityOfPage": "https://hashirama1337s.github.io/projects/conic-records/",
+   "isBasedOn": "https://github.com/Hashirama1337s/conic-records"
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://hashirama1337s.github.io/projects/conic-records/#dataset",
+   "name": "Six record surfaces packed with conics, written down exactly",
+   "description": "Degtyarev proved that a smooth quartic surface carries at most 800 conics and described the record configurations by lattice data; for most of them no equation was found at our search floor (November 2026), including the real record, a real quartic with 656 real conics (configuration (5.14), real bound 656 to 718). This release gives explicit equations, with exact conic counts, for six of these surfaces: the real record E w^4 - E q w^2 + q^2 + t p4 = 0 over the cubic field of discriminant -244 (exactly 656 conics, all real with real points), a member of the W(D4) net with 664 conics over Q(sqrt(-5)), the 704-conic Barth-Bauer quartic as the member 52 lambda^2 + 36 lambda + 9 = 0 of the W(B4) pencil, the 736-conic quartic -x^4 + y^4 + z^4 + 9w^4 + 6xyzw = 0 (a Dwork CM point), the 660-conic member of the Hashimoto pencil, and the 640-conic Barth-Bauer quartic (another Dwork CM point). For each surface every conic is written out exactly over a number field, the identities are checked in PARI/GP and Singular, the intersection Gram matrix is computed exactly or with certified ball arithmetic, and a lattice census on that Gram proves the count is exact and that there are no lines; explicit lattice isomorphisms match the 704, 736, 660 and 640 surfaces with Degtyarev's configurations, 664 is matched by lattice invariants, and 656 by an explicit match on a numerical Gram with certified invariants. It also maps the conic counts over Goursat's octahedral family (eight Noether-Lefschetz curves, completeness argued, an additive rule, the 656 point in the unique all-real chamber, the Mukai quartic as a node), shows the family has no hidden symmetry, records an untested quaternion (discriminant 6) structure, reports two misprints in the literature (one argued), and independently reproduces six certified generic counts of Pichon-Pharabod and Telen. Sealed (pre-registered) tests, all transcripts and the re-check scripts are included. The surfaces' existence, lattices and bounds are Degtyarev's; the families are classical or published and are credited. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "url": "https://hashirama1337s.github.io/projects/conic-records/",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24413371",
+    "url": "https://doi.org/10.5281/zenodo.24413371"
+   },
+   "sameAs": "https://zenodo.org/records/24413371",
+   "creator": {
+    "@type": "Organization",
+    "name": "Moki \u0026 Julio",
+    "url": "https://hashirama1337s.github.io/",
+    "sameAs": [
+     "https://github.com/Hashirama1337s"
+    ]
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "keywords": [
+    "quartic surface",
+    "K3 surface",
+    "conics on surfaces",
+    "real algebraic geometry",
+    "Neron-Severi lattice",
+    "Noether-Lefschetz locus",
+    "Barth-Bauer quartic",
+    "Goursat surface",
+    "Dwork pencil",
+    "certified computation",
+    "computer algebra",
+    "Lean 4"
+   ],
+   "datePublished": "2026-11-21",
+   "isAccessibleForFree": true,
+   "inLanguage": "en",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/zip",
+     "contentUrl": "https://github.com/Hashirama1337s/conic-records/archive/refs/heads/main.zip"
+    }
+   ],
+   "version": "1.0"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Moki \u0026 Julio",
+     "item": "https://hashirama1337s.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Puzzles and shapes",
+     "item": "https://hashirama1337s.github.io/doors/#puzzles-and-shapes"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Six record surfaces packed with conics, written down exactly",
+     "item": "https://hashirama1337s.github.io/projects/conic-records/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><rect x="1" y="1" width="20" height="20" rx="5" fill="#262b31" stroke="#39ff14" stroke-opacity="0.6"/><rect x="4" y="4" width="3" height="14" rx="1.5" fill="#39ff14"/></svg><span>Moki &amp; Julio</span></a>
+<nav aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/doors/">Doors</a></li><li><a href="/projects/">All projects</a></li><li><a href="https://github.com/Hashirama1337s" rel="noopener">GitHub</a></li></ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<article class="wrap project">
+<nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Moki &amp; Julio</a></li><li><a href="/doors/#puzzles-and-shapes">Puzzles and shapes</a></li><li aria-current="page">conic-records</li></ol></nav>
+<h1>Six record surfaces packed with conics, written down exactly</h1>
+<p class="lead claim">Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.</p>
+<p class="meta"><span class="chips"><span class="schip s-exact">EXACT</span></span><span class="date">Published <time datetime="2026-11-21">2026-11-21</time> · version 1.0</span> · <span>Moki &amp; Julio</span></p>
+<ul class="actions">
+<li><a class="btn primary" href="https://github.com/Hashirama1337s/conic-records" rel="noopener">Repository on GitHub</a></li>
+<li><a class="btn" href="https://doi.org/10.5281/zenodo.24413371" rel="noopener">DOI 10.5281/zenodo.24413371</a></li>
+<li><a class="btn" href="https://zenodo.org/records/24413371" rel="noopener">Archive on Zenodo</a></li>
+<li><a class="btn" href="https://github.com/Hashirama1337s/conic-records/blob/main/paper.md" rel="noopener">Read the paper (paper.md)</a></li>
+</ul>
+<figure class="hero-fig">
+<img src="/projects/conic-records/conic-counts.svg" alt="Bar chart: exact conic counts of the six surfaces (656, 664, 704, 736, 660, 640) and the most real conics with real points on a computed real form: all 656 for the 656 surface, 36, 40, 28 and 44 for four others, the 704 surface untested; a dashed line marks the ceiling of 800" width="900" height="446" loading="lazy" decoding="async" />
+<figcaption>Exact conic counts of the six surfaces (blue) and, for each, the most real conics with real points on any real form we computed (orange). Of the five surfaces whose real forms were computed, only the 656 surface has every conic real and drawable, the real record. Real forms here are those induced by projective maps; the 704 surface's real model is untested. The dashed line is Degtyarev's ceiling of 800 conics on a smooth quartic, reached by the Mukai quartic (800 in our counter's calibration run). Drawn from the shipped transcripts by <a href="https://github.com/Hashirama1337s/conic-records/blob/main/figures/make_figures.py" rel="noopener">figures/make_figures.py</a>; sources in <a href="https://github.com/Hashirama1337s/conic-records/blob/main/figures/CAPTIONS.md" rel="noopener">figures/CAPTIONS.md</a>. <span class="credit">Figure: <a href="https://github.com/Hashirama1337s/conic-records/blob/main/figures/conic-counts.svg" rel="noopener">figures/conic-counts.svg</a> in the conic-records repository (CC BY 4.0).</span></figcaption>
+</figure>
+<section aria-labelledby="pw-h">
+<h2 id="pw-h">In plain words</h2>
+<p>A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics. He also listed many surfaces that come close, but only as lattice data: a table of how their conics meet one another, with no equation.</p><p>One of those surfaces, with 656 conics, is the real record: all 656 conics are real curves that you could draw, the most known on any real quartic. Degtyarev's theorem leaves the true real maximum somewhere between 656 and 718. For most of his surfaces no equation was known (none found at our search floor, 20-21 November 2026). In 1994 Barth and Bauer had proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.</p><p><strong>A picture.</strong> Degtyarev's tables are like a floor plan that proves a building exists and says what rooms it has, but gives no street address. We found an address (an equation) for six of the buildings, walked in, and counted every room. <strong>Where the picture breaks.</strong> A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface, the match between our equation and Degtyarev's floor plan is by summary numbers, not room by room.</p>
+<p class="muted">Excerpt from the repository's README; the full explanation, the exact claims and the caveats are there.</p>
+</section>
+<section aria-labelledby="st-h">
+<h2 id="st-h">Status and scope</h2>
+<p>Explicit equations, with exact conic counts, for record smooth quartic surfaces with 656, 664, 704, 736, 660 and 640 conics (configurations, lattices and bounds by Degtyarev, arXiv:2407.00493; families classical, credited). Includes the real record, 656 real conics, and the 704- and 640-conic Barth-Bauer quartics. EXACT conics over number fields; counts proved by a lattice census in PARI/GP; sealed tests with one FAILED control kept. Internal AI referees, not external peer review.</p>
+
+<p class="muted">From the lab's project index. The status words are defined on the <a href="/#status-h">front page</a>; the repository states, claim by claim, what was proved, certified or computed.</p>
+</section>
+<section aria-labelledby="cite-h">
+<h2 id="cite-h">How to cite</h2>
+<p class="cite">Moki &amp; Julio (2026). Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24413371</p>
+<pre class="bib" tabindex="0" aria-label="BibTeX entry"><code>@software{moki_julio_2026_conic_records,
+  author    = {{Moki \&amp; Julio}},
+  title     = {Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics},
+  year      = {2026},
+  version   = {1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24413371},
+  url       = {https://doi.org/10.5281/zenodo.24413371}
+}</code></pre>
+<p class="muted">Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>. The repository's CITATION.cff has the same record.</p>
+</section>
+<section aria-labelledby="kw-h">
+<h2 id="kw-h">Keywords</h2>
+<ul class="kw"><li>quartic surface</li><li>K3 surface</li><li>conics on surfaces</li><li>real algebraic geometry</li><li>Neron-Severi lattice</li><li>Noether-Lefschetz locus</li><li>Barth-Bauer quartic</li><li>Goursat surface</li><li>Dwork pencil</li><li>certified computation</li><li>computer algebra</li><li>Lean 4</li></ul>
+</section>
+<section aria-labelledby="rel-h">
+<h2 id="rel-h">Related projects</h2>
+<ul class="cards"><li class="card">
+<h3><a href="/projects/y56-atlas/">The quartic surface with the most real straight lines, mapped exactly</a></h3>
+<p>The one quartic surface with the most real straight lines, 56, written out exactly. Turn one dial in its equation and 16 lines vanish at once: they exist only where <span class="math">2s<sup>4</sup> = 81</span>. 524 Lean-checked theorems and a <a href="https://hashirama1337s.github.io/y56-atlas/viewer/" rel="noopener">3-D viewer</a>.</p>
+<p class="meta"><span class="door-tag">Puzzles and shapes</span><span class="chips"><span class="schip s-exact">EXACT</span></span><span class="date">2026-11-20</span></p>
+</li><li class="card">
+<h3><a href="/projects/szilassi-12/">Szilassi polyhedra: two computer-assisted theorems</a></h3>
+<p>Szilassi's polyhedron is a ring of seven hexagons in which every face touches every other. Such a ring (without "overarching" faces) always has exactly one un-dented face, and the next possible solid of this kind, with twelve faces, cannot have any symmetry. Proof files an independent checker reads.</p>
+<p class="meta"><span class="door-tag">Puzzles and shapes</span><span class="chips"><span class="schip s-proved">PROVED</span></span><span class="date">2026-11-17</span></p>
+</li><li class="card">
+<h3><a href="/projects/moki-julio-circle-packing/">Packing equal circles, spheres and hyperspheres: record packings with exact certificates</a></h3>
+<p>6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two independent exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still best known on 2026-10-18.</p>
+<p class="meta"><span class="door-tag">Puzzles and shapes</span><span class="date">2026-11-17</span></p>
+</li><li class="card">
+<h3><a href="/projects/exact-channel-ceilings/">Exact ceilings for channels with memory</a></h3>
+<p>For five channels with memory at rational noise levels, 2 to the minus each standard computed ceiling is an exact algebraic number (a proof draft). Also: 29 exact ceilings with replayable certificates, a certified Ising window, one plateau where a longer memory buys nothing, and a rule for their degrees.</p>
+<p class="meta"><span class="door-tag">Information and codes</span><span class="chips"><span class="schip s-proof-draft">PROOF DRAFT</span><span class="schip s-certified">CERTIFIED</span><span class="schip s-proved">PROVED</span></span><span class="date">2026-11-28</span></p>
+</li></ul>
+</section>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Moki &amp; Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise</p>
+<p class="muted">Prepared with AI assistance; what was checked, and by what, is stated above and in each repository.</p>
+<p class="muted">This site is generated from the repositories themselves; every claim links to its repository and archived DOI.</p>
+</div>
+</footer>
+</body>
+</html>

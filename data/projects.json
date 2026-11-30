@@ -1,0 +1,1825 @@
+{
+ "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
+ "profile_commit": "156eca9 2026-11-29",
+ "lab": {
+  "name": "Moki & Julio",
+  "statement_md": "An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous bounds with replayable certificates, and finite steps checked in Lean.",
+  "statement_more_md": "Every project ships its code and data and states what was and was not shown; most also ship pre-registered tests, failures included.",
+  "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
+  "doors_caption_md": "Seven doors, twenty-seven projects. Click a door to jump to its projects.",
+  "doors": [
+   {
+    "slug": "puzzles-and-shapes",
+    "name": "Puzzles and shapes",
+    "count_label": "4 projects",
+    "tile": "brand/door-puzzles.svg",
+    "alt": "Puzzles and shapes: 4 projects"
+   },
+   {
+    "slug": "chaos-you-can-prove",
+    "name": "Chaos you can prove",
+    "count_label": "3 projects",
+    "tile": "brand/door-chaos.svg",
+    "alt": "Chaos you can prove: 3 projects"
+   },
+   {
+    "slug": "gravity-and-black-holes",
+    "name": "Gravity and black holes",
+    "count_label": "10 projects",
+    "tile": "brand/door-gravity.svg",
+    "alt": "Gravity and black holes: 10 projects"
+   },
+   {
+    "slug": "numbers-and-ramanujan",
+    "name": "Numbers and Ramanujan",
+    "count_label": "3 projects",
+    "tile": "brand/door-numbers.svg",
+    "alt": "Numbers and Ramanujan: 3 projects"
+   },
+   {
+    "slug": "quantum-systems-and-their-parts",
+    "name": "Quantum systems and their parts",
+    "count_label": "2 projects",
+    "tile": "brand/door-quantum.svg",
+    "alt": "Quantum systems and their parts: 2 projects"
+   },
+   {
+    "slug": "measuring-real-devices",
+    "name": "Measuring real devices",
+    "count_label": "2 projects",
+    "tile": "brand/door-devices.svg",
+    "alt": "Measuring real devices: 2 projects"
+   },
+   {
+    "slug": "information-and-codes",
+    "name": "Information and codes",
+    "count_label": "3 projects",
+    "tile": "brand/door-information.svg",
+    "alt": "Information and codes: 3 projects"
+   }
+  ],
+  "selected_intro_md": "Each line is one repository's headline claim, in its own status words. These seven were reviewed by internal AI referee seats only; **none has yet been read by a human expert or passed peer review.**",
+  "selected_header": [
+   "Result",
+   "Status",
+   "Archive"
+  ],
+  "selected": [
+   {
+    "repo": "debruijn-newman-elliptic-curve",
+    "result_md": "**De Bruijn-Newman constant of an elliptic curve.** $`0 \\le \\Lambda \\le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve)",
+    "status_md": "![PROVED](brand/chips/proved.svg) computer-assisted",
+    "archive_md": "[10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062)"
+   },
+   {
+    "repo": "certified-page-instanton",
+    "result_md": "**The Page instanton.** Page's 1978 Einstein metric on $`\\mathbb{CP}^2\\#\\overline{\\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\\Delta_L-2\\Lambda`$, all sectors counted; \"at least one\" was proved before, \"exactly one\" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton)",
+    "status_md": "![PROVED](brand/chips/proved.svg) computer-assisted; two certificates (the second covers the four hardest cells); finite arithmetic in Lean",
+    "archive_md": "[10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248)"
+   },
+   {
+    "repo": "certified-evans-coleman",
+    "result_md": "**Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\\gamma \\in [0.3558019224 \\pm 6.97\\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman)",
+    "status_md": "![PROVED](brand/chips/proved.svg) computer-assisted",
+    "archive_md": "[10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)"
+   },
+   {
+    "repo": "certified-bowen-york-spin",
+    "result_md": "**Spin ceiling of Bowen-York black holes.** $`\\sup J/M_{\\mathrm{ADM}}^2 \\in [0.9282004538, 0.9282004687]`$, not attained; it equals the spin of the extreme ($`\\mu = 0`$) data, certified in an interval $`2.6\\times 10^{-11}`$ wide. [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin)",
+    "status_md": "![PROVED](brand/chips/proved.svg) computer-assisted",
+    "archive_md": "[10.5281/zenodo.24233955](https://doi.org/10.5281/zenodo.24233955)"
+   },
+   {
+    "repo": "certified-trapdoor-channel",
+    "result_md": "**Blackwell's trapdoor channel (1961).** $`0.5749319 \\le C \\le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \\le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel)",
+    "status_md": "![CERTIFIED](brand/chips/certified.svg)",
+    "archive_md": "[10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961)"
+   },
+   {
+    "repo": "exact-channel-ceilings",
+    "result_md": "**Exact ceilings for channels with memory.** Ising channel: $`0.544311327267 \\le C \\le 0.544571151943`$. For five channels, 29 order-$`k`$ ceilings $`U_k`$ written exactly, with $`a = 2^{-U_k}`$ algebraic (for example $`16a^7 = 27(1-a)^3`$), each with a replayable certificate. [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings)",
+    "status_md": "![CERTIFIED](brand/chips/certified.svg) the Ising window and 24 of the 29 ceilings (5 post hoc); algebraicity at every order is a proof draft",
+    "archive_md": "[10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820)"
+   },
+   {
+    "repo": "conic-records",
+    "result_md": "**Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records)",
+    "status_md": "exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg)",
+    "archive_md": "[10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371)"
+   }
+  ],
+  "plain_words": [
+   [
+    "p",
+    "We do computational research: proofs a computer can check, very precise calculations with guaranteed error bars, and measurements of real devices. **The idea in one picture:** a kitchen where every dish arrives with its recipe, the shopping list, and a note on what burned. **Where the picture breaks:** tasting a dish is not proving it. Some results here are proofs that an independent checker program verifies; others are numerical, simulated or measured on one device. Each repository says which, claim by claim."
+   ]
+  ],
+  "how_we_work": [
+   [
+    "ul",
+    [
+     "**Certificates.** Computer-assisted steps use exact rational arithmetic or interval (ball) arithmetic with outward rounding. Each ships a certificate, a checker, the commands and the expected output, so anyone can replay it.",
+     "**Sealed predictions.** Before a decisive run, the prediction and its pass/fail bar are written down and hashed. The run is scored against that bar afterwards without moving it.",
+     "**Blind replication.** In most recent projects, headline numbers are recomputed by a separately briefed seat that works from the specification and does not see the first code or the prediction. Where a blind seat saw more, or a step was not replicated, the repository says so.",
+     "**Hostile referees.** In most recent projects, releases go through adversarial referee rounds by AI seats briefed to find errors, and the fixes are applied before release. This is not peer review.",
+     "**Lean.** Where a step reduces to a finite statement about numbers, it is checked in Lean 4 with Mathlib. Coverage is partial, and each repository lists what Lean checked.",
+     "**Failures on the record.** Failed and void tests stay on every scorecard, marked FAILED or VOID; corrections and errata are published in the open."
+    ]
+   ]
+  ],
+  "do_not_claim": [
+   [
+    "ul",
+    [
+     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says so in its first line. An expert reading is the real bar.",
+     "\"We found no earlier ...\" is a search floor (a dated search of named sources), not a clearance.",
+     "Computer-assisted proofs trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point, and some are conditional on cited results. Each repository names its assumptions.",
+     "A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.",
+     "Records can fall: circle-packing lists every packing others have since beaten or tied.",
+     "The Wi-Fi cell is a simulation study; the Kinect results are one unit, one operator."
+    ]
+   ],
+   [
+    "p",
+    "**Limits of individual projects.**"
+   ],
+   [
+    "ul",
+    [
+     "debruijn-newman-elliptic-curve bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis; the gain over $`1/2`$ is modest. Its novelty rests on a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29).",
+     "certified-page-instanton: the second, independent certificate covers the four hardest cells; the tail and the other low cells rest on the first program and a referee's re-derivation. It is not the first computer-assisted \"exactly one unstable mode\" proof in gravity (credited). The completeness of its 16 exact eigentensors is a numerical count.",
+     "certified-trapdoor-channel and exact-channel-ceilings claim nothing about where a capacity lies inside its window or about optimality; the algebraicity theorem of exact-channel-ceilings is a proof draft with one internal referee round.",
+     "conic-records credits the surfaces' existence, lattices, configurations and bounds to Degtyarev and the families to their published authors; its own part is the equations, the exact conics and counts, and the Goursat map. Two identifications (664 by invariants, 656 on a numerical Gram) are not explicit lattice isometries, and the completeness of the eight-curve map is argued.",
+     "y56-atlas credits the surface, its 56-line count, its 32 symmetries and its conic count to their published authors; its own part is the family through Y56. The 56-line bound is not Lean-checked (it rests on computer algebra), the conic count uses one cited lattice number, and a few steps are argued in words.",
+     "certified-dark-core proves linear (spectral) stability only, along one certified continuous family of states (locally unique, not globally); the edges are brackets 0.002 wide; nonlinear or orbital stability is not claimed.",
+     "certified-quantum-ball assumes a Hadamard quantum state respecting self-similarity, whose existence is not proved; it computes only the state-independent part of the quantum push; the direction of the black-hole threshold shift is a conjecture; its conservation-width bar failed and is reported as failed.",
+     "certified-page-time covers Page's model (a non-rotating black hole emitting photons and gravitons into empty space) and makes no claim about how the information paradox is resolved; its proofs are refereed internally, not machine-checked.",
+     "certified-evans-coleman counts round (spherical) disturbances only, analytic through the sonic point; local uniqueness, nonlinear stability and the black-hole mass law are not claimed; the solution and its numbers were first computed numerically in 1994-1996 (credited).",
+     "certified-bowen-york-spin concerns one family of computer-built black-hole data (conformally flat Bowen-York), not astrophysical black holes; it trusts ball arithmetic, cites standard facts listed in its paper, and credits Dain and Gabach Clement for the monotonicity it records.",
+     "certified-chen-lebrun-weber is conditional on the results it cites (listed in its paper), one of them a preprint.",
+     "certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one exists on a Calabi-Yau threefold). Its paper credits both."
+    ]
+   ]
+  ],
+  "recent_releases": [
+   [
+    "ul",
+    [
+     "**debruijn-newman-elliptic-curve** v1.0 (November 2026). The degree-two method ported to weight 2; six sealed tests, all HOLD (two under sealed amendments).",
+     "**certified-page-instanton** v1.0 (November 2026). Also identifies two coefficient slips in a published master equation and gives exact eigentensors built from Killing fields; twenty sealed tests, eleven FAILED and kept.",
+     "**exact-channel-ceilings** v1.1 (November 2026). Adds a rule for the degree of each exact ceiling, whose degree-80 prediction held under a sealed amendment, and a degree formula for the dicode erasure channel at every rational erasure rate (irreducibility proved, computer-assisted; that it gives the optimum's field is a proof draft)."
+    ]
+   ]
+  ],
+  "status_words": [
+   [
+    "p",
+    "The status words mean the same thing everywhere."
+   ],
+   [
+    "table",
+    [
+     [
+      "Claims",
+      "Meaning"
+     ],
+     [
+      "![PROVED](brand/chips/proved.svg)",
+      "a written proof, often computer-assisted; the repository says which steps a checker or Lean verified"
+     ],
+     [
+      "![CERTIFIED](brand/chips/certified.svg)",
+      "a bound or exact value produced by rigorous arithmetic, with a certificate a separate program replays"
+     ],
+     [
+      "![CONDITIONAL](brand/chips/conditional.svg)",
+      "proved, but resting on named assumptions or cited results"
+     ],
+     [
+      "![NUMERICAL](brand/chips/numerical.svg)",
+      "computed carefully, not proved"
+     ],
+     [
+      "![OPEN](brand/chips/open.svg)",
+      "asked, not answered"
+     ]
+    ]
+   ],
+   [
+    "table",
+    [
+     [
+      "Sealed tests",
+      "Meaning"
+     ],
+     [
+      "![HOLD](brand/chips/hold.svg)",
+      "passed a bar written before the data (older pages print HOLDS)"
+     ],
+     [
+      "![FAILED](brand/chips/failed.svg)",
+      "did not pass, and stays on the page"
+     ],
+     [
+      "![VOID](brand/chips/void.svg) ![NO VERDICT](brand/chips/no-verdict.svg)",
+      "the test could not decide"
+     ],
+     [
+      "![RETRACTED](brand/chips/retracted.svg)",
+      "we withdrew it, and say why"
+     ]
+    ]
+   ]
+  ],
+  "glossary": [
+   [
+    "ul",
+    [
+     "**Computer-assisted proof** - a proof in which a computer does an exhaustive search or rigorously bounded arithmetic that anyone can re-run.",
+     "**Interval (ball) arithmetic** - arithmetic in which every number carries a guaranteed error radius and every rounding goes outward, so the outputs are proved bounds.",
+     "**Certificate** - a file that lets a checker confirm a result without redoing the search.",
+     "**Independent checker** - a second, separately written program that verifies the same proof or certificate.",
+     "**Lean** - a proof assistant whose small kernel checks every step of a formal proof.",
+     "**Sealed test** - a prediction and pass bar hashed before the data exist.",
+     "**Blind seat** - a separately briefed computation that cannot see the prediction it is scoring.",
+     "**Proof draft** - a written proof that has had internal referee rounds but is not yet settled.",
+     "**Search floor** - the dated list of sources we searched before saying something looked new.",
+     "**DOI** - a permanent link to an archived, citable version."
+    ]
+   ]
+  ],
+  "footer_md": "Prepared with AI assistance; what was checked, and by what, is stated above and in each repository.",
+  "map_intro_md": "Pick the door that draws you. Each line is one project's plain hook; the repository climbs from there.",
+  "all_projects_intro_md": "Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository says otherwise."
+ },
+ "projects": [
+  {
+   "repo": "debruijn-newman-elliptic-curve",
+   "title": "A heat dial for zeros: a proven bound below 1/2 for an elliptic curve",
+   "claim_md": "For the L-function of the elliptic curve of conductor 11 we proved that a \"heat dial\" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).",
+   "cff_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a",
+   "zenodo_title": "A heat dial for zeros: a proven de Bruijn-Newman bound below 1/2 for the L-function of the elliptic curve 11a",
+   "abstract": "For the L-function of the elliptic curve 11a (newform 11.2.a.a = eta(z)^2 eta(11z)^2) we prove that the de Bruijn-Newman constant satisfies 0 <= Lambda <= 19/50 + (374/1000)^2/2 = 0.449938 in the z-scale of Polymath15 and Dobner (s = (1 + iz)/2, classical bound 1/2; in the x = z/2 scale of Andrade-Chang-Miller this reads 0.1124845). The proof uses de Bruijn's strip theorem twice around a computer proof that H_{19/50} has no zeros with 0.374 <= Im z <= sqrt(6)/5: a certified winding number on [0, 5000] x [0.374, 0.5] (50 walks, 73,995 ball evaluations) and an explicit right-tail lemma checked in interval arithmetic in 694 boxes up to x = 2e12, with a monotone bound beyond. Every computation was pre-registered (sealed) and settled HOLD. Reviewed by AI referee seats only, not by a human expert. At a dated search floor (arXiv API through 2026-11-04; Zenodo through the morning of 2026-11-29) it is the first explicit bound below 1/2 for a newform of weight 2 or more. It bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24668062",
+   "cff_doi": "10.5281/zenodo.24668062",
+   "door": "Numbers and Ramanujan",
+   "door_slug": "numbers-and-ramanujan",
+   "map_door": "Numbers and Ramanujan",
+   "hook_md": "The same constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.",
+   "summary": "PROVED (computer-assisted) 0 <= Lambda <= 0.449938 for the de Bruijn-Newman constant of the L-function of the elliptic curve 11a (newform 11.2.a.a), z-scale (s = (1+iz)/2, classical bound 1/2; 0.1124845 in the x = z/2 scale of Andrade-Chang-Miller). Certified winding number on [0, 5000] x [0.374, 0.5] plus an explicit tail lemma checked in 694 interval boxes to x = 2e12; 6 sealed tests, all HOLD (two under sealed amendments). At a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29) the first explicit bound below 1/2 for a newform of weight >= 2. AI-reviewed, not yet by a human expert. Bears on neither BSD nor the Riemann hypothesis.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
+   "date_published": "2026-11-30",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "de Bruijn-Newman constant",
+    "heat flow",
+    "elliptic curves",
+    "L-functions of modular forms",
+    "weight 2 newforms",
+    "eta products",
+    "certified winding number",
+    "interval arithmetic",
+    "ball arithmetic",
+    "computer-assisted proof",
+    "number theory",
+    "zeros of L-functions",
+    "L-functions",
+    "modular forms",
+    "conductor 11"
+   ],
+   "paper": "NOTE.md",
+   "pdfs": [],
+   "plain_md": [
+    "Number theorists study **L-functions**: functions built from whole numbers. The places where such a function equals zero, its **zeros**, are where the famous questions live. One of the most studied L-functions belongs to the **elliptic curve** y² + y = x³ − x² − 10x − 20, the curve 11a1, of the smallest possible \"conductor\" (11); its two isogenous companions share this L-function.",
+    "Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is known that Λ ≥ 0 (Dobner 2020), and classical theory gives Λ ≤ 1/2 for free. As far as our dated search found (below), numbers below 1/2 were known only for \"degree 1\" L-functions (the Riemann zeta function and, since October 2026, real Dirichlet characters) and, in our own earlier record, for two weight-1 modular forms.",
+    "**The idea in one picture (the computer step).** Stand in a field and keep your eyes on a tree while you walk once around the field's fence. If the tree is inside the field, you have turned your head all the way round, once, by the time you are back. If it is outside, your head swings and comes back without a full turn. Counting the full turns counts the trees inside, without ever stepping into the field. **Where the picture breaks.** The \"trees\" are zeros of a function, the \"field\" is a rectangle in the complex plane (a flat map of numbers with two coordinates), and what we watch is the direction in which the function's computed value points. The function never blows up anywhere (it has no poles), so the full turns count exactly its zeros inside. Every value carries a guaranteed error bar, and each step is certified short enough that the value cannot swing by half a turn or more between two points, so no turn is missed."
+   ],
+   "hero": {
+    "src": "figures/heat-dial-ceiling.svg",
+    "alt": "The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 from 0.4899 to 0.374, it reaches the line at 0.449938",
+    "caption_md": "The heat dial t (z-scale) runs left to right; the height is a proven ceiling on how far any zero can sit from the line, not where the zeros actually are. Grey dashed: the classical rule, which starts at distance 1 and reaches the line at t = 1/2. Green, for the L-function of the curve 11a: follow the same rule to t = 0.38, where the ceiling is 0.4899; a computer proof shows there are no zeros between 0.374 and 0.4899, so the ceiling drops to 0.374; the same rule then reaches the line at t = 0.449938. So the de Bruijn-Newman constant of this L-function is at most 0.449938 (and at least 0). Reviewed by AI referees only; nothing here bears on BSD or the Riemann hypothesis. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).",
+    "bytes": 19777,
+    "file": "heat-dial-ceiling.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
+   "zenodo": "https://zenodo.org/records/24668062",
+   "newest_rank": 0
+  },
+  {
+   "repo": "certified-page-instanton",
+   "title": "The Page instanton has exactly one unstable direction",
+   "claim_md": "A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved \"at least one\" and computed \"exactly one\"; the missing half, that there is no second, is a computer-assisted proof here, with two independent certificates (the second covers the four hardest cells) that anyone can re-run in minutes.",
+   "cff_title": "The Page instanton has exactly one unstable direction",
+   "zenodo_title": "The Page instanton has exactly one unstable direction",
+   "abstract": "A mountain pass has exactly one way down. Don Page's 1978 solution of Einstein's equations with a positive cosmological constant is such a pass among the closed shapes that enter the quantum sum over universes, and the number of its downhill directions fixes the phase of its contribution. Earlier work proved at least one and computed exactly one. This package proves there is no second. Computer-assisted proof (ball arithmetic, two independent certificates (the second covering the four hardest cells), refereed by the authors' own referee seats, not human peer review) that the Page metric on CP2#(-CP2) has exactly one negative transverse-traceless mode of the Lichnerowicz operator Delta_L - 2 Lambda in all U(2) sectors, with mu_0/Lambda in [-1.6299009178729902, -1.6299009178729897]. Also: the two smallest edits that reconcile the master equation printed in arXiv:2412.19879 with the correct one (origin of the slips undetermined); hand-proved Lichnerowicz eigentensors at 2n Lambda built from n-2 commuting Killing fields, with Killing triples in dimension four; and an exact map of where these tensors span the whole level (S4, S5, CP2) and where they do not (three products of spheres). Every sealed test is listed, including 11 that failed.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24638248",
+   "cff_doi": "10.5281/zenodo.24638248",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "Page's 1978 instanton has exactly one unstable direction, proved with replayable certificates, the hardest cells twice; plus exact eigentensors built from symmetries.",
+   "summary": "Page's 1978 Lambda>0 Einstein instanton on CP^2 # -CP^2 has exactly one negative transverse-traceless Lichnerowicz mode, all U(2) sectors. PROVED (computer-assisted): two independent certificates (the second covers the four hardest cells), finite arithmetic steps kernel-checked in Lean; mu0/Lambda in [-1.6299009178729902, -1.6299009178729897] (CERTIFIED by the second certificate). Earlier: N>=1 (Biquard-Ozuch; Hall-Haslhofer-Siepmann), numerical N=1 (Young 1983; HKSW; Liu). Also: two coefficient slips in the HKSW master equation (origin undetermined); Killing-built Lichnerowicz eigentensors at 2n Lambda; saturation map on symmetric spaces (PROOF DRAFT). 20 sealed tests: 9 HOLD, 11 FAILED. Internal AI referees, not peer review.",
+   "status_words": [
+    "PROVED",
+    "CERTIFIED",
+    "PROOF DRAFT"
+   ],
+   "sealed_line": "20 sealed tests: 9 HOLD, 11 FAILED.",
+   "date_published": "2026-11-29",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Page metric",
+    "gravitational instanton",
+    "Einstein metric",
+    "negative modes",
+    "Lichnerowicz Laplacian",
+    "de Sitter path integral",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Killing fields",
+    "toric Einstein four-manifolds",
+    "general relativity",
+    "differential geometry",
+    "rigorous numerics"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "Stand on a mountain pass. To the left and right the ground rises; in front and behind it falls away. That falling direction is what makes the spot a pass and not the bottom of a valley, and a pass has exactly one of them.",
+    "Physicists who study the quantum behaviour of a universe like ours, one with a positive cosmological constant, add up contributions from all possible closed shapes of space and (imaginary) time. A few special shapes dominate the bookkeeping: the balance points, called saddles or instantons. The round four-sphere is one. In 1978 Don Page found another, lumpier one. For each saddle the first question is the mountain-pass question: **in how many independent ways can the shape be deformed so that it slides downhill?** The answer is not a detail. In the published formalism of Shi and Turiaci it decides whether the saddle's contribution to the sum is a positive number, a negative number or an imaginary one."
+   ],
+   "hero": {
+    "src": "figures/one-way-down.svg",
+    "alt": "For each group of cells, a grey bar shows the range certified to contain no eigenvalue; every group is empty below zero except cell (0,0), which holds exactly one eigenvalue in a narrow green window near -1.63 and exactly one gauge eigenvalue in a blue window near -0.12",
+    "caption_md": "Figure 1. Where the certificates say there is nothing. Every way of deforming the space belongs to one \"cell\" (a box labelled by two spins). Grey marks the range of the downhill-uphill number (the eigenvalue of the operator, in units of the cosmological constant) that is certified to contain no mode of that cell. All cells are empty below zero, except cell (0,0): it holds exactly one eigenvalue between -33/20 and -13/8 (green; the tick is the tight enclosure near -1.6299 from the second certificate) and exactly one between -7/20 and -11/100 (blue), which is a relabelling of coordinates and does not count. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).",
+    "bytes": 18149,
+    "file": "one-way-down.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-page-instanton",
+   "zenodo": "https://zenodo.org/records/24638248",
+   "newest_rank": 1
+  },
+  {
+   "repo": "exact-channel-ceilings",
+   "title": "Exact ceilings for channels with memory",
+   "claim_md": "For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.",
+   "cff_title": "Exact ceilings for channels with memory",
+   "zenodo_title": "Exact ceilings for channels with memory: dual-bound ceilings from algebraic numbers, the Ising plateau and a certified Ising window",
+   "abstract": "For five classic channels with memory at rational parameters (Ising, dicode erasure and the no-two-ones channel with erasures or flips, which are input-driven, and the trapdoor channel through its collapsed chain), the best order-k duality ceilings on the capacity are minus base-2 logarithms of exact algebraic numbers. This release gives a proof draft of that fact (refereed internally, not peer reviewed), twenty-nine exact ceilings with certificates that a standalone checker replays, a certified window 0.544311327267 <= C <= 0.544571151943 for the capacity of the Ising channel, one exact plateau (the order-3 and order-4 Ising ceilings are the same number of degree 25) with its mechanism, and a closed form for the order-1 ceiling curve of the dicode erasure channel, verified at five exactly certified points in version 1.0 and derived in version 1.1. Sealed (pre-registered) tests, including three FAILED and two VOID, referee reports, certificates and transcripts are included. Version 1.1 adds a degree rule (field degree = size of the optimum's Galois orbit among the solutions of the tie system; one sealed prediction, degree 80) and a degree theorem for the dicode erasure channel at order 1 (degree 2 max(p, q-p)/gcd(q, 2) at erasure rate p/q; computer-assisted, refereed twice internally, key step reproduced by three independent methods). Code is MIT-licensed (LICENSE-CODE). Prepared with AI assistance.",
+   "version": "1.1",
+   "doi": "10.5281/zenodo.24619820",
+   "cff_doi": "10.5281/zenodo.24619820",
+   "door": "Information and codes",
+   "door_slug": "information-and-codes",
+   "map_door": "Information and codes",
+   "hook_md": "For five channels with memory at rational noise levels, 2 to the minus each standard computed ceiling is an exact algebraic number (a proof draft). Also: 29 exact ceilings with replayable certificates, a certified Ising window, one plateau where a longer memory buys nothing, and a rule for their degrees.",
+   "summary": "Version 1.1. Order-k duality (dual-capacity) ceilings U_k for five channels with memory without feedback (Ising, Blackwell trapdoor via its collapsed chain, dicode erasure, (1,inf)-RLL over BEC and BSC) at rational parameters (the hypothesis matters). PROOF DRAFT (internal referee, correct with fixes): 2^-U_k is a real algebraic number at every order k. Twenty-nine exact ceilings with replayable number-field certificates, 24 of them CERTIFIED and 5 post hoc (e.g. Ising 16a^7=27(1-a)^3, trapdoor 2^16 a^13=3^3 5^5 (1-a)^5, dicode erasure 7a^4=1, fields of degree 25, 44, 59 and 80). Certified Ising capacity window 0.544311327267 <= C <= 0.544571151943. Ising plateau U_3 = U_4 exactly, mechanism checked in exact arithmetic. Closed form of the order-1 dicode erasure curve plotted numerically in arXiv:1911.02113 Fig. 5, derived in v1.1. New in v1.1: a degree rule (degree = size of the optimum's Galois orbit among the tie-equation solutions; a sealed prediction of degree 80 held under a sealed amendment) and a degree formula for the dicode erasure channel at every rational erasure rate (irreducibility and the degree of Q(r) PROVED, computer-assisted, refereed twice; that Q(r) is the optimum's field is a PROOF DRAFT). Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID. Internal AI referees, not peer reviewed; no capacity or priority claimed.",
+   "status_words": [
+    "PROOF DRAFT",
+    "CERTIFIED",
+    "PROVED"
+   ],
+   "sealed_line": "Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID.",
+   "date_published": "2026-11-28",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "channel capacity",
+    "channels with memory",
+    "finite-state channels",
+    "duality upper bound",
+    "algebraic numbers",
+    "Ising channel",
+    "trapdoor channel",
+    "dicode erasure channel",
+    "certified computation",
+    "exact arithmetic",
+    "run-length limited constraint",
+    "computer-assisted proof",
+    "information theory"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A channel takes the symbols you send and hands a damaged version to the receiver. Its capacity C is the most information per symbol that can get through reliably. For channels with memory, where what comes out depends on what you sent before, C is usually unknown, and people prove ceilings: C is at most this much.",
+    "A standard way to get a ceiling is a prediction table. The table guesses each output symbol from the previous k output symbols (k is the **order**). Think of a toll road: every round trip the sender can drive through the graph of recent inputs pays an average toll set by the table, and the ceiling is the dearest round trip. The best table of order k makes several round trips cost exactly the same, and \"these trips cost the same\" is a polynomial equation. That is why, for the channels here with rational noise levels, the best order-k ceiling, which we call $`U_k`$, is not just a decimal: $`2^{-U_k}`$ is the root of a polynomial with whole-number coefficients (Theorem A below; a proof draft)."
+   ],
+   "hero": {
+    "src": "figures/ising_window.svg",
+    "alt": "Number line: our certified window for the Ising capacity lies below the lower bound 0.5451 quoted in the literature; the 0.545 axis tick of the plotted bound, a three-decimal label, is shown beside it",
+    "caption_md": "Figure 1. The certified window for the Ising capacity (green band) and two values printed by others. The certified ceiling is below the quoted 0.5451, so that number cannot stand as quoted; the 0.545 tick is a three-decimal label and is not contradicted on its own; see Fairness for what the original paper prints and what we checked. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).",
+    "bytes": 10595,
+    "file": "ising_window.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
+   "zenodo": "https://zenodo.org/records/24619820",
+   "newest_rank": 2
+  },
+  {
+   "repo": "certified-memory-channels",
+   "title": "Channels with memory: certified capacity windows",
+   "claim_md": "Proven floors and ceilings on the capacity of three classic binary channels whose output depends on the previous input, at five noise levels each, every number backed by a checkable certificate.",
+   "cff_title": "Channels with memory: certified capacity windows for the dicode erasure and (1,inf)-RLL erasure and flip channels",
+   "zenodo_title": "Channels with memory: certified capacity windows for the dicode erasure and (1,inf)-RLL erasure and flip channels",
+   "abstract": "Certified (rigorous) floors and ceilings on the capacity without feedback of three binary channels whose output depends on the previous input - the dicode erasure channel, the (1,inf)-RLL input-constrained binary erasure channel and the (1,inf)-RLL input-constrained binary symmetric channel - at five noise levels each. Ceilings are order-k dual bounds checked in exact rational arithmetic with upward-rounded logarithms; floors are Birch-type lower bounds on the information rates of explicit Markov inputs with a written rounding-error bound. Widths range from 8.1e-13 to 1.2e-4 bits per use; every window is consistent with the published proven ranges we compared with; at dicode erasure rate 0.1 our ceiling is below the best published analytic ceiling (and the published floor there is higher than ours). An independent second implementation agrees at the three standard points. Sealed (pre-registered) tests with their failures, referee reports, certificates and transcripts are included. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24472620",
+   "cff_doi": "10.5281/zenodo.24472620",
+   "door": "Information and codes",
+   "door_slug": "information-and-codes",
+   "map_door": "Information and codes",
+   "hook_md": "Three classic channels that remember your last symbol, each at five noise levels: certified floors and ceilings on their capacity, some windows narrower than a trillionth of a bit.",
+   "summary": "Feedforward (no-feedback) capacity of three binary channels with memory - the dicode erasure channel and the (1,inf)-RLL input-constrained erasure and binary symmetric channels - at five noise levels each. CERTIFIED, computer-assisted: 15 windows, widths 8.1e-13 to 1.2e-4 bits per use. Ceilings: order-k dual bounds with Markov output models (standard method, arXiv:1911.02113, Thangaraj arXiv:1609.00189), checked in exact rational arithmetic with upward-rounded logarithms. Floors: Birch-type lower bounds for explicit Markov inputs with a written rounding-error bound (assumes correctly rounded IEEE 754 arithmetic). Independent second implementation agrees at three points. Certified feedback gaps given with credit to prior proofs that feedback helps. Sealed tests listed with four FAILED and one VOID. Internal AI referees, not external peer review. Nothing about optimality or priority claimed.",
+   "status_words": [
+    "CERTIFIED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-23",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "keywords": [
+    "channel capacity",
+    "channels with memory",
+    "dicode erasure channel",
+    "run-length limited constraint",
+    "certified computation",
+    "duality upper bound",
+    "ball arithmetic",
+    "input-constrained channels",
+    "information theory",
+    "Birch bound",
+    "computer-assisted proof",
+    "rigorous numerics"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "A phone line, a Wi-Fi link or a hard drive can all be thought of as a channel: it takes the symbols you send and hands a damaged copy to the other end. The most important number about a channel is its capacity, the most information per symbol that can get through reliably with the best possible code. Simple channels have a formula for it. Channels with memory, where what comes out depends on what you sent a moment before, often do not; for the three here, only ranges were known. We trap the capacity (without feedback) of three such channels, the dicode erasure channel and the erasure and flip versions of the no-two-ones channel, between a proven floor and a proven ceiling. One rule we study, never send two 1s in a row, is used in magnetic recording. Our windows are between 8.1e-13 and 1.2e-4 bits per use wide; the narrowest is less than a trillionth of a bit. The proven ranges we compared with in the literature are a few ten-thousandths to a few hundredths wide. Every ceiling comes with a certificate that a separate program re-checks in seconds, and every floor can be recomputed in about a minute with its rounding error bounded in writing, so you do not have to take our word for it.",
+    "We study three such channels, each at five noise levels:"
+   ],
+   "hero": {
+    "src": "figures/window_widths.svg",
+    "alt": "Dot plot on a log scale: for each of fifteen channel settings, the width of our certified window (blue circles, from 8.1e-13 to 1.2e-4 bits per use) and, at ten settings, the width of the published proven range (orange squares, from 3.7e-4 to 0.038)",
+    "caption_md": "For each of the fifteen points, the width of our certified window (blue circles: certified ceiling minus certified floor) and, at the ten points where we evaluated a published formula, the width of the published proven range we compared with (orange squares), on a log scale. The narrowest window, 8.1e-13 bits per use, is the no-two-ones erasure channel at ε = 0.1. The widths compare ranges; they say nothing about where the capacity lies inside them. At dicode ε = 0.1 the published floor is higher than ours (see the results table), and at dicode ε = 0.5 a tighter published ceiling, after two apparent misprints are corrected, narrows the published range from 0.0049 to 0.0025. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).",
+    "bytes": 27138,
+    "file": "window_widths.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-memory-channels",
+   "zenodo": "https://zenodo.org/records/24472620",
+   "newest_rank": 3
+  },
+  {
+   "repo": "certified-trapdoor-channel",
+   "title": "Blackwell's trapdoor channel",
+   "claim_md": "Certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683 bits per drop, each end with a checkable certificate and an independent re-check.",
+   "cff_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 <= C <= 0.5749683",
+   "zenodo_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 <= C <= 0.5749683",
+   "abstract": "Blackwell's trapdoor channel (1961) has no known capacity. This release certifies 0.57493196741521 <= C <= 0.574968285761 bits per drop, an interval of width 3.632e-5. The floor is the certified information rate of an explicit run-length input recipe (1,920 hidden states, depth 24, with a written rounding-error bound). The ceiling is an order-15 output model checked by the duality method in exact integer arithmetic with upward-rounded ball logarithms. The ceiling was re-checked by a second verifier written from the definitions, and the floor by an independent exact evaluator at depths 11 and 12. Sealed (pre-registered) tests, proofs, referee reports, certificates and transcripts are included. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24443961",
+   "cff_doi": "10.5281/zenodo.24443961",
+   "door": "Information and codes",
+   "door_slug": "information-and-codes",
+   "map_door": "Information and codes",
+   "hook_md": "Drop a ball into a box that holds one, and one of the two falls out at random. Blackwell's 1961 question of how much can be said that way, now pinned to $`0.5749319 \\le C \\le 0.5749683`$ bits per drop, both ends re-checked by independent programs.",
+   "summary": "Feedforward capacity of Blackwell's trapdoor (chemical) channel. CERTIFIED, computer-assisted: 0.57493196741521 <= C <= 0.574968285761 bits per use (gap 3.632e-5). Floor: Birch-type bound for an explicit run-length automaton input, certified at depth 24 with a proven rounding-error bound (assumes correctly rounded IEEE 754 arithmetic and Gallager's theorem for indecomposable channels, cited not opened). Ceiling: duality bound of arXiv:1911.02113 / 2303.18008 with an order-15 output model, logs enclosed and rounded upward, exact Bellman residuals. Independent checkers reproduce the ceiling to 15 decimals and the floor at depths 11-12. Sealed tests listed with two FAILED and one VOID. Internal AI referees, not external peer review. Nothing about optimality or priority claimed.",
+   "status_words": [
+    "CERTIFIED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-22",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "trapdoor channel",
+    "channel capacity",
+    "certified computation",
+    "duality upper bound",
+    "finite-state channels",
+    "ball arithmetic",
+    "chemical channel",
+    "finite-state channel",
+    "channels with memory",
+    "information theory",
+    "Birch bound",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "rigorous numerics"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A box holds one ball, black or white. You drop a ball in, and one of the two balls inside falls out at random. Someone watching the balls fall out tries to read your message. The capacity C is the most bits per drop you can get across. Nobody knows its exact value.",
+    "We give a number that C cannot be below (the floor) and a number that C cannot be above (the ceiling). The floor is the performance of one explicit recipe for choosing balls, with every rounding error of the computation bounded. The ceiling is a table of predictions about the falling balls; a theorem from 2019 and 2023 work says that if no input can surprise the table by more than r bits per drop, then C is at most r, and we check every case in exact arithmetic, rounding upward."
+   ],
+   "hero": {
+    "src": "figures/gap_history.svg",
+    "alt": "Line chart on a log scale: the width of the proven interval for the trapdoor capacity falls from 0.08497 (published) to 0.001104, then 4.119e-5, and 3.632e-5 in this release",
+    "caption_md": "The width of the proven interval for the capacity C (certified ceiling minus certified floor), on a log scale, at four stages: the best published rigorous interval (0.5 < C ≤ log2(3/2)), our first certified floor and ceiling (sealed tests LB1 and UB1), the order-9 floor with the first order-15 ceiling, and this release (0.57493196741521 ≤ C ≤ 0.574968285761). Labels are the widths rounded up to four significant digits. The figure shows widths, not a location: nothing here says where C lies inside the interval. Drawn by [figures/make_figures.py](figures/make_figures.py) from shipped files; sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md). The version 1.0 two-panel figure, values rounded outward to seven digits, is kept as [figures/gap_history.png](figures/gap_history.png) (script: [code/figure/make_gap_history.py](code/figure/make_gap_history.py)).",
+    "bytes": 24793,
+    "file": "gap_history.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
+   "zenodo": "https://zenodo.org/records/24443961",
+   "newest_rank": 4
+  },
+  {
+   "repo": "conic-records",
+   "title": "Six record surfaces packed with conics, written down exactly",
+   "claim_md": "Degtyarev proved these record surfaces exist from lattice data alone, without equations; we wrote down equations for six of them and proved their exact conic counts, among them a surface whose 656 conics are all real, the most known on any real quartic.",
+   "cff_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics",
+   "zenodo_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics",
+   "abstract": "Degtyarev proved that a smooth quartic surface carries at most 800 conics and described the record configurations by lattice data; for most of them no equation was found at our search floor (November 2026), including the real record, a real quartic with 656 real conics (configuration (5.14), real bound 656 to 718). This release gives explicit equations, with exact conic counts, for six of these surfaces: the real record E w^4 - E q w^2 + q^2 + t p4 = 0 over the cubic field of discriminant -244 (exactly 656 conics, all real with real points), a member of the W(D4) net with 664 conics over Q(sqrt(-5)), the 704-conic Barth-Bauer quartic as the member 52 lambda^2 + 36 lambda + 9 = 0 of the W(B4) pencil, the 736-conic quartic -x^4 + y^4 + z^4 + 9w^4 + 6xyzw = 0 (a Dwork CM point), the 660-conic member of the Hashimoto pencil, and the 640-conic Barth-Bauer quartic (another Dwork CM point). For each surface every conic is written out exactly over a number field, the identities are checked in PARI/GP and Singular, the intersection Gram matrix is computed exactly or with certified ball arithmetic, and a lattice census on that Gram proves the count is exact and that there are no lines; explicit lattice isomorphisms match the 704, 736, 660 and 640 surfaces with Degtyarev's configurations, 664 is matched by lattice invariants, and 656 by an explicit match on a numerical Gram with certified invariants. It also maps the conic counts over Goursat's octahedral family (eight Noether-Lefschetz curves, completeness argued, an additive rule, the 656 point in the unique all-real chamber, the Mukai quartic as a node), shows the family has no hidden symmetry, records an untested quaternion (discriminant 6) structure, reports two misprints in the literature (one argued), and independently reproduces six certified generic counts of Pichon-Pharabod and Telen. Sealed (pre-registered) tests, all transcripts and the re-check scripts are included. The surfaces' existence, lattices and bounds are Degtyarev's; the families are classical or published and are credited. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24413371",
+   "cff_doi": "10.5281/zenodo.24413371",
+   "door": "Puzzles and shapes",
+   "door_slug": "puzzles-and-shapes",
+   "map_door": "Puzzles and shapes",
+   "hook_md": "Equations for six record surfaces, most of them known before only from lattice data, including a real quartic carrying 656 real conics. Every conic exact, every count proved.",
+   "summary": "Explicit equations, with exact conic counts, for record smooth quartic surfaces with 656, 664, 704, 736, 660 and 640 conics (configurations, lattices and bounds by Degtyarev, arXiv:2407.00493; families classical, credited). Includes the real record, 656 real conics, and the 704- and 640-conic Barth-Bauer quartics. EXACT conics over number fields; counts proved by a lattice census in PARI/GP; sealed tests with one FAILED control kept. Internal AI referees, not external peer review.",
+   "status_words": [
+    "EXACT"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-21",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-22",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "quartic surface",
+    "K3 surface",
+    "conics on surfaces",
+    "real algebraic geometry",
+    "Neron-Severi lattice",
+    "Noether-Lefschetz locus",
+    "Barth-Bauer quartic",
+    "Goursat surface",
+    "Dwork pencil",
+    "certified computation",
+    "computer algebra",
+    "Lean 4"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics. He also listed many surfaces that come close, but only as lattice data: a table of how their conics meet one another, with no equation.",
+    "One of those surfaces, with 656 conics, is the real record: all 656 conics are real curves that you could draw, the most known on any real quartic. Degtyarev's theorem leaves the true real maximum somewhere between 656 and 718. For most of his surfaces no equation was known (none found at our search floor, 20-21 November 2026). In 1994 Barth and Bauer had proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.",
+    "**A picture.** Degtyarev's tables are like a floor plan that proves a building exists and says what rooms it has, but gives no street address. We found an address (an equation) for six of the buildings, walked in, and counted every room. **Where the picture breaks.** A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface, the match between our equation and Degtyarev's floor plan is by summary numbers, not room by room."
+   ],
+   "hero": {
+    "src": "figures/conic-counts.svg",
+    "alt": "Bar chart: exact conic counts of the six surfaces (656, 664, 704, 736, 660, 640) and the most real conics with real points on a computed real form: all 656 for the 656 surface, 36, 40, 28 and 44 for four others, the 704 surface untested; a dashed line marks the ceiling of 800",
+    "caption_md": "Exact conic counts of the six surfaces (blue) and, for each, the most real conics with real points on any real form we computed (orange). Of the five surfaces whose real forms were computed, only the 656 surface has every conic real and drawable, the real record. Real forms here are those induced by projective maps; the 704 surface's real model is untested. The dashed line is Degtyarev's ceiling of 800 conics on a smooth quartic, reached by the Mukai quartic (800 in our counter's calibration run). Drawn from the shipped transcripts by [figures/make_figures.py](figures/make_figures.py); sources in [figures/CAPTIONS.md](figures/CAPTIONS.md).",
+    "bytes": 18574,
+    "file": "conic-counts.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/conic-records",
+   "zenodo": "https://zenodo.org/records/24413371",
+   "newest_rank": 5
+  },
+  {
+   "repo": "y56-atlas",
+   "title": "The quartic surface with the most real straight lines, mapped exactly",
+   "claim_md": "One smooth quartic surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved; we list all 56 exactly and show why 16 of them exist at only one setting of a dial in its equation.",
+   "cff_title": "The Y56 atlas: the real quartic surface with 56 lines, its symmetric pencil, and a machine-checked core",
+   "zenodo_title": "The Y56 atlas: the real quartic surface with 56 lines, its symmetric pencil, and a machine-checked core",
+   "abstract": "Y56 is the smooth real quartic surface F = 0 with F = 3 sqrt2 z0^2 z1 z2 + 3 sqrt2 z1 z2 z3^2 - sqrt2 z1^3 z2 - sqrt2 z1 z2^3 + 4 z0^3 z3 - 4 z0 z3^3, introduced by Degtyarev, Itenberg and Sertoz (arXiv 1601.04238), who proved that 56 is the maximal number of real lines on a smooth real quartic and that Y56 is the unique maximiser. This atlas gives exact coordinates over Q(sqrt2) for all 56 lines, the 148 + 50 planes through them, the 188 irreducible conics and the 20 line-free planes that cut two conics (with completeness through the line lattice and a cited determinant), the symmetry group of order 32 (SmallGroup(32,43)) with its line orbits 8 + 16 + 16 + 16, an exact explanation of the 64 line-graph symmetries by a Galois twist, and the six real faces of the equation (56, 12, 8, 4, 0, 0 real lines). It then frees the coefficient 3 of their equation: in the resulting symmetric pencil G_s, which also contains a member projectively equivalent over C to the Fermat quartic, and an 8-nodal wall, every smooth member carries exactly 40 lines spanning a primitive rank-19 lattice of determinant 128, which is the Neron-Severi lattice of the very general member; lines jump only at the Fermat member (48) and at Y56 (56), where a class of square -32 becomes algebraic and 16 lines, one orbit of the group, appear because three equations in two unknowns agree only at 2 s^4 = 81. The finite core facts and that step are checked in Lean 4 with Mathlib (524 theorems, standard axioms only). Included: a one-command exact re-check, all program transcripts, independent referee re-derivations, pictures and an interactive 3-D viewer. The surface, its line count, its group order and the conic counts are published work of others and are credited. Code is MIT-licensed (LICENSE-CODE). Written with AI assistance.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24406738",
+   "cff_doi": "10.5281/zenodo.24406738",
+   "door": "Puzzles and shapes",
+   "door_slug": "puzzles-and-shapes",
+   "map_door": "Puzzles and shapes",
+   "hook_md": "The one quartic surface with the most real straight lines, 56, written out exactly. Turn one dial in its equation and 16 lines vanish at once: they exist only where $`2s^4 = 81`$. 524 Lean-checked theorems and a [3-D viewer](https://hashirama1337s.github.io/y56-atlas/viewer/).",
+   "summary": "An atlas of Y56, the unique smooth real quartic surface with the maximal 56 real lines (Degtyarev-Itenberg-Sertoz, arXiv:1601.04238; surface, line count, group order and conic counts credited). EXACT over Q(sqrt2): all 56 lines, 188 irreducible conics, the order-32 symmetry group SmallGroup(32,43) with line orbits 8+16+16+16, a Galois-twist explanation of the 64 line-graph symmetries, and its 16 real structures in six classes (56, 12, 8, 4, 0, 0 real lines). New part (gated OPEN at a dated search floor): the symmetric pencil G_s through Y56 has exactly 40 lines on every smooth member (rank-19 primitive lattice, det 128, the Neron-Severi lattice of the very general member); lines jump only at a Fermat-equivalent member (48) and at Y56 (56), where 16 lines appear because three equations in two unknowns agree only at 2 s^4 = 81. 524 theorems Lean 4 + Mathlib kernel-checked (standard axioms); the 56-line upper bound is not Lean-checked (trusted computer algebra). Internal AI referees, not external peer review. Interactive 3-D viewer: https://hashirama1337s.github.io/y56-atlas/viewer/ .",
+   "status_words": [
+    "EXACT"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-20",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-22",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "quartic surface",
+    "K3 surface",
+    "lines on surfaces",
+    "conics on surfaces",
+    "real algebraic geometry",
+    "automorphism group",
+    "Neron-Severi lattice",
+    "Noether-Lefschetz locus",
+    "pencil of quartics",
+    "Fermat quartic",
+    "Lean 4",
+    "Mathlib",
+    "computer algebra"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A quartic surface is everything that satisfies one polynomial equation of degree 4 in three-dimensional space. Some of these smooth curved surfaces contain perfectly straight lines lying in them from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic can hold at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates; it is called Y56. (With complex lines allowed, the record is 64.)",
+    "This atlas writes out everything Y56 carries: all 56 lines in exact coordinates using only whole numbers and $`\\sqrt2`$, its 188 curved conics, its 32 symmetries, and the six different \"real faces\" the same equation shows when \"real\" is read in different ways.",
+    "**A picture.** Think of the dial as a radio tuner: 40 lines are on air at every setting, and 16 more come in at exactly one station. **Where the picture breaks.** The tuner also has special settings of its own: at $`s = 0`$ the surface is the Fermat quartic in disguise (the same surface over the complex numbers; its real points differ), where the line count jumps to 48, and at $`s = 2`$ it pinches at 8 points."
+   ],
+   "hero": null,
+   "github": "https://github.com/Hashirama1337s/y56-atlas",
+   "zenodo": "https://zenodo.org/records/24406738",
+   "newest_rank": 6
+  },
+  {
+   "repo": "certified-dark-core",
+   "title": "A hollow-shell dark-matter core that survives every small shake: a computer-assisted proof",
+   "claim_md": "A ball of dark matter with one hollow shell inside, the kind that is usually unstable, is proved to survive every small shake at every central amplitude from 1.597 to 1.983, sharpening a 2024 numerical discovery; linear stability along one certified family of cores only.",
+   "cff_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges",
+   "zenodo_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges",
+   "abstract": "For the repulsive Gross-Pitaevskii-Poisson system in the units of arXiv:2402.07998, we prove with interval (ball) arithmetic that the first excited (one-node) stationary state is spectrally stable for every central amplitude sigma0 in [1597/1000, 1983/1000] (version 2.0): there is a decaying one-node solution for each sigma0, continuous in sigma0, equal to the certified state at 23 rational nodes and unique in an explicit ball around a cubic Hermite predictor, and the linearised operator J L on L^2(R^3) has no spectrum with Re lambda > 0 for any of them. The proof certifies drops in the inertia of L + i w J between two frequencies (the classical local Krein index identity, used as a computer-assisted certificate), makes them uniform on 22 cells by a convexity cover with exact quadratic tests, and encloses the branch between nodes by a Newton-Kantorovich argument; the sealed test held on 22 of 22 cells, 23 of 23 nodes and 16 of 16 controls (one control rule set after seeing its data, disclosed). Version 1.0 proved stability at sigma0 = 9/5 (E = [-3.10544025447 +/- 3.02e-12]; n(L+) = (2, 1, 1, 0), n(L-) = (1, 1, 1, 0) for L = 0..3; negative-Krein eigenvalues certified at L = 0, 1, 2) and at eight more points, certified linear instability at 1595/1000, 31/20, 2 and 1985/1000, and mapped the float band [1.5963117, 1.9841288], whose edges are Krein collisions and lie in the certified brackets [1.595, 1.597] and [1.983, 1.985]. Proved, computer-assisted, internally AI-refereed; not checked in a proof assistant. Not claimed: nonlinear or orbital stability, uniqueness beyond the stated ball, the exact edge points, any astrophysical statement.",
+   "version": "2.0",
+   "doi": "10.5281/zenodo.24359032",
+   "cff_doi": "10.5281/zenodo.24359032",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "Linear stability of the one-node Gross-Pitaevskii-Poisson state (a hollow-shell dark-matter core) along one certified family of states, for every central amplitude in [1.597, 1.983], with certified growing modes at 1.595 and 1.985.",
+   "summary": "Linear (spectral) stability of the one-node (first excited) repulsive Gross-Pitaevskii-Poisson state (Newtonian self-interacting boson star / ultralight dark-matter core) of arXiv:2402.07998. v2.0: PROVED, computer-assisted (interval arithmetic), for EVERY central amplitude sigma0 in [1597/1000, 1983/1000] along one certified continuous branch (locally unique in a stated ball): no eigenvalue with Re lambda > 0 in any angular sector. Method: Krein counts by inertia of L + i w J (classical local index theorem of graphical Krein signature, Kollar-Bosak), a convexity cover in sigma0 and a Newton-Kantorovich branch; 23 certified nodes, 22 cells, 16 controls; an independent exact checker ships with it. Certified growing modes at 1595/1000 (L=0), 1985/1000 (L=2), 31/20 and 2, so the band edges lie in [1.595, 1.597] and [1.983, 1.985], both Krein collisions in the float map. Not Lean-checked; internal AI referees, not external peer review.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-19",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "dark matter",
+    "ultralight dark matter",
+    "boson stars",
+    "Gross-Pitaevskii-Poisson",
+    "Schrodinger-Poisson",
+    "excited states",
+    "spectral stability",
+    "Krein signature",
+    "Hamiltonian-Krein index",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "rigorous numerics",
+    "parameter-uniform stability",
+    "graphical Krein signature",
+    "convexity cover",
+    "Newton-Kantorovich"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "If dark matter is an ultralight particle, it can settle into a ball that its own gravity holds together, with a weak push between the particles. Such balls are discussed as the dense cores at the centres of dark-matter halos. The lowest-energy ball is well understood. The next one up has a single hollow shell inside it: the field changes sign once on the way out. Shelled balls like this are usually unstable.",
+    "In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window of central densities in which the one-shell ball survives every small shake ([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). We found no earlier proof of this at any point of the window (search of arXiv to 16 November, INSPIRE and Zenodo to 17-18 November 2026).",
+    "**The idea in one picture.** A spinning top with a pendulum hanging from it: both wobble, but one wobble carries negative energy, so the two cannot feed each other until their frequencies meet. **Where the picture breaks.** Here the \"wobbles\" are infinitely many field modes coupled through gravity, and the counting has to be done for every shape at once."
+   ],
+   "hero": {
+    "src": "figures/band-map.svg",
+    "alt": "Float band map: growth rate against central amplitude for each angular sector, with the float band and the published band marked",
+    "caption_md": null,
+    "bytes": 63929,
+    "file": "band-map.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-dark-core",
+   "zenodo": "https://zenodo.org/records/24359032",
+   "newest_rank": 7
+  },
+  {
+   "repo": "certified-quantum-ball",
+   "title": "The geometric quantum push on a collapsing ball of light: a computer-assisted proof",
+   "claim_md": "With guaranteed error bars, we computed the part of the quantum push on a collapsing ball of light that geometry alone fixes, and found that it raises the ball's peak compactness, toward trapping, assuming a quantum state whose existence is not proved.",
+   "cff_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness",
+   "zenodo_title": "Which way does the quantum world push a ball of light? A certified one-loop Bach source on the Evans-Coleman critical solution, and the sign of its secular push on the peak compactness",
+   "abstract": "On the certified Evans-Coleman critical solution (p = rho/3, spherical, continuously self-similar), the state-independent log-growing one-loop source of every free massless field of spin <= 1 is a positive multiple of the Bach tensor (a one-line consequence of Zahn 2025 and Brady-Ottewill 1998 on R = 0). With ball arithmetic and Taylor models we certify its energy profile b_nn = r^4 B_(nn) on x in [-12, 12]: negative in the core, positive in the shell, with exactly one zero, at x in [-0.82611434347927570343, -0.82611433975398540497]; the sonic value b_uu = [0.4466737796695366321 +- 1.3e-17]; and the centre coefficient c0 = -(2/3)W0(8W0-3)e^{-4xc} = [-173.1004443922995663248426 +- 8.79e-16]. The forced linear response at rate 2 is unique modulo gauge, and the gauge-invariant s e^{2s} change of the local peak compactness 2m/r at the sphere where the fluid velocity vanishes is Psi2 = [3.4616358037141656915 +- 3.02e-12] (per unit K eps s e^{2s}, KHA clock, K = N_c/(30 pi)): positive, toward trapping. A blind double-precision replication agrees to 6.9e-12 relative. All five sealed tests are listed: QB1b HOLD; QB1, QB2, QB2b and QB2c FAILED by item (the headline held in all three QB2 bars; the conservation-width bar failed in QB2 and QB2b and was not run as sealed in QB2c). Every claim is conditional on a Hadamard state respecting self-similarity, whose existence is not proved; the direction in which hbar moves the black-hole threshold is stated only as a conjecture.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24341256",
+   "cff_doi": "10.5281/zenodo.24341256",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "The certified one-loop quantum source on the Evans-Coleman critical solution and the sign of its push on the peak compactness: $`\\Psi_2 = 3.4616358037141656915 \\pm 3.02\\times 10^{-12}`$, toward trapping (conditional on a self-similar quantum state).",
+   "summary": "The first-order (one-loop) quantum push on the Evans-Coleman critical solution of radiation collapse. PROVED, computer-assisted (interval arithmetic), CONDITIONAL on a Hadamard quantum state respecting self-similarity (existence not proved): the state-independent source of every free massless field of spin <= 1 is a positive multiple of the Bach tensor, certified negative in the core and positive in the shell with one sign change on x in [-12, 12]; the gauge-invariant s e^{2s} change of the local peak compactness 2m/r is Psi2 = 3.4616358037141656915 +- 3.02e-12, positive (toward trapping). The black-hole threshold direction is a conjecture only. Blind-replicated (7e-12). 5 sealed tests listed: 1 HOLD, 4 FAILED by item. Internal referee checks, not external peer review.",
+   "status_words": [
+    "PROVED",
+    "CONDITIONAL"
+   ],
+   "sealed_line": "5 sealed tests listed: 1 HOLD, 4 FAILED by item.",
+   "date_published": "2026-11-18",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "critical collapse",
+    "Evans-Coleman solution",
+    "radiation fluid",
+    "semiclassical gravity",
+    "one-loop stress tensor",
+    "Bach tensor",
+    "trace anomaly",
+    "self-similar solutions",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "rigorous numerics",
+    "general relativity"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the starting push decides its fate: it becomes a black hole or it flies apart. Exactly on the dividing line sits a special collapse that keeps its shape while it shrinks, the **Evans-Coleman critical solution**. In earlier work we proved that it exists and that it has exactly one way to fall ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)).",
+    "That proof used Einstein's gravity alone, with no Planck's constant ħ. In the real world, quantum fields live on the collapsing ball and add a small extra stress. Most of that stress depends on the quantum state the fields are in, which nobody knows here. One piece does not. It is fixed by the shape of spacetime alone, and it grows slowly but without limit as the collapse goes on.",
+    "**The idea in one picture.** A fingerprint pressed onto a shrinking balloon: every quantum field uses the same finger and only presses harder or softer. **Where the picture breaks.** The finger also depends on a quantum state, which we assume is itself self-similar. Nobody has proved that such a state exists on this background."
+   ],
+   "hero": {
+    "src": "figures/bach-profile.svg",
+    "alt": "The Bach energy profile b_nn of the critical ball of light: negative in the core, positive in the shell, one sign change",
+    "caption_md": "The quantum fingerprint across the ball of light. The curve is negative in the core and positive in the shell and crosses zero exactly once; the curve joins 691 certified point values whose error bars are far thinner than the line, and 2261 certified cells fix the sign in between. Nothing beyond x = 12 is certified, and the result holds only in a self-similar quantum state whose existence is not proved.",
+    "bytes": 452523,
+    "file": "bach-profile.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
+   "zenodo": "https://zenodo.org/records/24341256",
+   "newest_rank": 8
+  },
+  {
+   "repo": "certified-page-time",
+   "title": "An evaporating black hole's Page time, pinned to ten digits with proof",
+   "claim_md": "In Don Page's model of black-hole evaporation, the glow carries away 1.4846916919 units of entropy for every unit the hole loses; a computer proof traps this number in a box 1.6 × 10⁻¹⁰ wide, and with it the Page time: 53.81% of the hole's life.",
+   "cff_title": "When does a black hole stop being a one-way door? Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons",
+   "zenodo_title": "When does a black hole stop being a one-way door? Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons",
+   "abstract": "To our knowledge, the first certified (interval-arithmetic, rigorously error-bounded) enclosures of Page's evaporation constants for a Schwarzschild black hole emitting photons and gravitons into empty space: beta = 1.4846916919 +- 7.81e-11 and Page time t*/t_decay = 0.5381024532 +- 8.99e-11, together with certified photon power, total power alpha and photon and graviton entropy rates (search of arXiv, INSPIRE and Zenodo to 17 November 2026). The graviton power, and so the graviton part of alpha, was certified earlier by Newton (Zenodo 10.5281/zenodo.22800587) to 1% width; our independent enclosure lies inside his interval and is about seven orders of magnitude narrower. The result settles the digits Page (2013) flagged as uncertain. Sealed test (one earlier sealed failure listed), two internal referee rounds, blind replication by an independent, non-rigorous formulation (Teukolsky + MST series).",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24327159",
+   "cff_doi": "10.5281/zenodo.24327159",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "Page's model of black-hole evaporation: entropy ratio $`\\beta = 1.4846916919 \\pm 7.81\\times 10^{-11}`$ and Page time $`0.5381024532 \\pm 8.99\\times 10^{-11}`$ of the hole's life, both certified.",
+   "summary": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons into empty space (Page's model). PROVED, computer-assisted (interval arithmetic): entropy ratio beta = 1.4846916919 +- 7.81e-11 and Page time t*/t_decay = 0.5381024532 +- 8.99e-11, plus certified photon power, total power and both entropy rates; settles the digits Page (2013) flagged as uncertain. The graviton power was certified earlier by another author (Zenodo 10.5281/zenodo.22800587); ours lies inside it. Blind check by an independent formulation (12 digits; not rigorous, done after the seal, and the seat recalled rough values). Internal referee checks, not external peer review. 2 sealed tests listed, 1 FAILED.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "2 sealed tests listed, 1 FAILED.",
+   "date_published": "2026-11-18",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Hawking radiation",
+    "Page time",
+    "black hole entropy",
+    "greybody factors",
+    "Schwarzschild black hole",
+    "Regge-Wheeler equation",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "ball arithmetic",
+    "rigorous numerics",
+    "general relativity"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A black hole is not perfectly black. Stephen Hawking showed in 1974 that it glows faintly, and slowly evaporates. Our work is about the bookkeeping of that glow, counted in **entropy**: a measure of how many hidden ways a thing can be arranged, the physicist's word for missing information.",
+    "A black hole has an entropy fixed by the area of its surface. As it shrinks, that entropy goes down; the radiation it sends out carries entropy away, and the radiation's entropy goes up faster. How much faster is one number, β: for every unit of entropy the black hole loses, the radiation carries about 1.4847 units.",
+    "**The idea in one picture.** Two bank accounts: the black hole's entropy and the radiation's. Every withdrawal from the first deposits 1.4847 times as much into the second, so the two balances cross at a fixed fraction of the black hole's life. **Where the picture breaks.** The radiation's \"deposit\" is coarse-grained entropy, which ignores the quantum links between the radiation and the hole. Whether the true (fine-grained) entropy really turns around at the Page time, the information paradox, is a question about quantum gravity that this work does not touch."
+   ],
+   "hero": {
+    "src": "figures/page-time.svg",
+    "alt": "Entropy of the black hole falling and of its radiation rising over the black hole's lifetime; they cross at the certified Page time, 0.5381 of the lifetime",
+    "caption_md": null,
+    "bytes": 19000,
+    "file": "page-time.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-page-time",
+   "zenodo": "https://zenodo.org/records/24327159",
+   "newest_rank": 9
+  },
+  {
+   "repo": "certified-evans-coleman",
+   "title": "The critical ball of light exists, with exactly one way to fall",
+   "claim_md": "A collapsing ball of radiation balanced exactly between becoming a black hole and flying apart is proved to exist, and among round disturbances to have exactly one way to fall; this confirms, with proof, numbers first computed in 1994-1996.",
+   "cff_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent",
+   "zenodo_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent",
+   "abstract": "The Evans-Coleman solution is the continuously self-similar critical solution for the spherical collapse of a radiation fluid (p = rho/3). We give an interval-arithmetic (computer-assisted) certificate that a solution with its defining properties exists (regular centre, analytic saddle sonic crossing, one zero of V, continuation to t = 0), with KHA sonic velocity V0 in [0.1124394013880983362 +- 3.31e-20], and a blind second proof by a different method whose enclosure agrees to 19 digits; local uniqueness is not claimed. On it, an exact gauge deflation, an argument-principle count on a half-disc of radius 40 and a certified a-priori bound for all |kappa| >= 40 show exactly one growing non-gauge spherical linear mode (analytic through the sonic point) in Re kappa >= 0, with kappa* in [2.810552549 +- 3.83e-10] and gamma = 1/kappa* in [0.3558019224 +- 6.97e-11]. A blind second computation (different gauge and code) on the B5 solution encloses a real growth rate in [2.8105525488272 +- 7.32e-14], inside the first (certified, beyond the sealed bar). If the two solutions coincide (not claimed), the value 2.8105525488 printed in the table of Hara, Koike and Adachi (1996) is correct to its last digit and two further digits are certified. Every sealed test is listed, including three FAILED and one VOID existence attempt.",
+   "version": "1.0.2",
+   "doi": "10.5281/zenodo.24303877",
+   "cff_doi": "10.5281/zenodo.24303877",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "The critical solution of radiation collapse exists and has exactly one growing spherical mode, with $`\\gamma \\in [0.3558019224 \\pm 6.97\\times 10^{-11}]`$.",
+   "summary": "A certified Evans-Coleman critical solution (self-similar spherical collapse of a radiation fluid, p = rho/3). PROVED, computer-assisted: existence (no earlier interval-arithmetic certificate found, search to 16 November 2026; a blind second proof agrees to 19 digits; local uniqueness not claimed), and exactly one growing non-gauge spherical linear mode (analytic through the sonic point) in Re kappa >= 0, with kappa* in [2.810552549 +- 3.83e-10] and gamma in [0.3558019224 +- 6.97e-11]. Not new: the solution and its numbers (numerical, 1994-1996). Not claimed: non-spherical modes, nonlinear stability, the mass law. Internal referee checks, not external peer review. 9 sealed tests listed, 3 FAILED, 2 VOID.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "9 sealed tests listed, 3 FAILED, 2 VOID.",
+   "date_published": "2026-11-18",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "critical collapse",
+    "Evans-Coleman solution",
+    "radiation fluid",
+    "self-similar solutions",
+    "Einstein-Euler equations",
+    "critical exponent",
+    "linear stability",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "rigorous numerics",
+    "general relativity"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "When radiation (a gas of light) collapses under its own gravity, a small change in the starting push decides between two fates: a black hole, or a cloud that disperses. Exactly on the dividing line, simulations since 1994 show a special collapse that keeps its shape while it shrinks: the Evans-Coleman solution. Physicists computed it numerically and found that it has one unstable direction, whose rate sets the famous \"critical exponent\" γ ≈ 0.3558 of black-hole formation. But there was no checkable proof that this solution exists, and no proof that it has only one unstable direction.",
+    "We certified both. Every number in the proof is stored with an error radius, and every step rounds outward, so what comes out is a theorem, not an estimate. One program follows the solution with Taylor models and closes it with a fixed-point test. A second program, written blind with Chebyshev series and a sign-change theorem, proves it again. Then we counted the growing disturbances: exactly one, for every round push that is smooth where the fluid moves at the speed of sound.",
+    "**The idea in one picture.** A ball balanced on a ridge: it can roll off in exactly one direction, and we prove there is no second one. **Where the picture breaks.** This ball is not sitting still. It shrinks forever while keeping its shape, so \"rolling off\" means growing relative to the shrinking. And we only test round pushes; lopsided ones are not covered."
+   ],
+   "hero": {
+    "src": "figures/one-way-to-fall.svg",
+    "alt": "Left: the plane of growth rates with the counting path of radius 40 and the Far Wall beyond it; right: the net turning of D ends at exactly one half-turn, so exactly one growing mode",
+    "caption_md": null,
+    "bytes": 41778,
+    "file": "one-way-to-fall.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
+   "zenodo": "https://zenodo.org/records/24303877",
+   "newest_rank": 10
+  },
+  {
+   "repo": "certified-bowen-york-spin",
+   "title": "How fast can a Bowen-York black hole spin?",
+   "claim_md": "A widely used recipe for spinning black holes on a computer has a spin ceiling. We proved, with a computer that carries a guaranteed error bar, that its J/M² always stays below 0.9282004588 and, for a small enough bare mass, rises above 0.9282004587.",
+   "cff_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family",
+   "zenodo_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family",
+   "abstract": "Conformally flat Bowen-York data for a single spinning puncture cannot describe a rapidly spinning black hole: the spin ratio J/M_ADM^2 stays below about 0.93. We certify this with interval arithmetic for every spin and every puncture mass mu > 0: a uniform ceiling J/M_ADM^2 <= 0.962234888831116 (P2c), then the supremum of the family in [0.9282004538, 0.9282004687], so it rounds to 0.928200 (P2e), and, directly on the throat of the extreme (mu = 0) data, chi(0) in [0.92820045875619, 0.92820045878266] (B3T). Every load-bearing certificate is blind-replicated by an independent formulation. Every sealed test is listed, including one FAILED blind replication and its re-test. Code, exact-rational results and reproduction scripts included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.24233955",
+   "cff_doi": "10.5281/zenodo.24233955",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "The spin ceiling of Bowen-York black-hole data, $`J/M^2`$ in [0.9282004538, 0.9282004687], and the limiting throat's spin to about 11 digits; plus hand proofs that the mass is convex in the bare mass and that the limiting throat has no horizon.",
+   "summary": "Certified spin, mass and horizons of the Bowen-York spinning puncture family (conformally flat computer-built black-hole data). PROVED, computer-assisted: the supremum of J/M_ADM^2 over the family lies in [0.9282004538, 0.9282004687] (rounds to 0.928200, blind-replicated), and the extreme (mu = 0) data's spin lies in [0.92820045875619, 0.92820045878266]. PROVED by hand: the mass is strictly convex in the bare mass (monotonicity credited to Dain and Gabach Clement), a throat-profile mass formula (a Lichnerowicz analogue of the Korevaar-Mazzeo-Pacard-Schoen Pohozaev invariant), the throat is the only closed connected MOTS for mu > 0, and the extreme data contain no closed minimal surface, MOTS or apparent horizon. Internal referee checks, not external peer review. 17 sealed tests listed, 1 FAILED (re-tested).",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "17 sealed tests listed, 1 FAILED (re-tested).",
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Bowen-York initial data",
+    "spinning black holes",
+    "numerical relativity",
+    "Lichnerowicz equation",
+    "Hamiltonian constraint",
+    "maximal spin",
+    "extreme initial data",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "rigorous numerics",
+    "apparent horizon",
+    "general relativity"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A spinning black hole has a mass M and an angular momentum J. Einstein's theory allows J/M² up to 1 for a black hole that has settled down. Computer simulations need a starting snapshot of the black hole, and a common recipe for a spinning one, due to Bowen and York, cannot reach 1. Numerical work since 1990 pointed to a ceiling near 0.928 (first printed in 2002), and a 2008 study gave 0.928200.",
+    "We certified the ceiling. For every setting up to j ≈ 12,000 we trapped the mass between guaranteed bounds, and beyond that we bounded the spin from above, so every bound is a proof, not an estimate. The spin ratio grows as one parameter, the \"bare mass\", shrinks, but no setting reaches the top. In the limit the black hole becomes an infinitely long throat. We measured that limit directly: J/M² lies between 0.92820045875619 and 0.92820045878266.",
+    "**The idea in one picture.** A ladder whose rungs climb toward a ceiling. We weigh every rung with a certified scale, prove that the rungs only go up, and then measure the ceiling itself. **Where the picture breaks.** The ceiling is not a top rung. It is a different object, the infinite throat, and it needs its own certificate."
+   ],
+   "hero": {
+    "src": "figures/spin-ceiling.svg",
+    "alt": "Top: certified spin values climbing toward the ceiling of the endless throat as j grows; bottom: their distance below the ceiling falling to about 5 billionths, never zero",
+    "caption_md": "A spin ceiling, proved. Top: the spin J/M² at j = 1, 2, 4, …, 2²¹ (green, each certified to within 8.2 × 10⁻⁹) and a certified upper bound for every j in each stretch (blue steps; the last covers all j beyond 2²¹). Orange: the ceiling, the spin of the endless throat at μ = 0, certified in [0.92820045875619, 0.92820045878266]. Dashed: 1, the most a settled black hole can spin, for comparison. Bottom: distance below the ceiling (log scale), from 0.69 at j = 1 to at least 4.7 × 10⁻⁹ at j = 2²¹; no setting reaches the ceiling.",
+    "bytes": 50421,
+    "file": "spin-ceiling.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
+   "zenodo": "https://zenodo.org/records/24233955",
+   "newest_rank": 11
+  },
+  {
+   "repo": "certified-kummer-k3",
+   "title": "A certified closeness bound for a Kummer K3 surface",
+   "claim_md": "For one Kummer K3 surface, a glued, hand-built geometry is proved, with interval arithmetic, to lie within an explicit distance of the true Ricci-flat one for every bubble size up to 0.03 (at most 0.121974 at 0.03), making Kobayashi's qualitative 1990 estimate explicit.",
+   "cff_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice",
+   "zenodo_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice",
+   "abstract": "A K3 surface carries a Ricci-flat metric that exists by Yau's theorem but has no formula. For the Kummer K3 surface of the Hurwitz (D4) lattice, glued from a flat torus and 16 Eguchi-Hanson bubbles of size a, we prove with interval arithmetic that (1+d)^-1 omega_a <= omega_CY <= (1-d)^-1 omega_a for every a in (0, 0.03], with d(0.01) <= 2.851e-3, d(0.03) <= 0.121974 and limsup d/a^3 <= 2269.27. The qualitative estimate is due to Kobayashi (1990) and Lye (2023); new are the explicit certified constants and interval. Conditional on a floating-point layer assumption and standard facts listed in the paper. Every sealed test, including 3 FAILED, is listed. Code, data and Lean files included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.24216647",
+   "cff_doi": "10.5281/zenodo.24216647",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "The Ricci-flat metric on one Kummer K3 surface pinned against an explicit glued metric for every bubble size up to 0.03: closeness $`d \\le 0.002851`$ at size 0.01 and $`d \\le 0.121974`$ at 0.03, the true metric lying between $`(1+d)^{-1}`$ and $`(1-d)^{-1}`$ times the glued one (conditional on a floating-point assumption and cited standard facts).",
+   "summary": "A computer-certified closeness bound between a glued metric and the true Ricci-flat (Calabi-Yau) metric on one Kummer K3 surface (Hurwitz lattice), for every bubble size up to 0.03: closeness d <= 0.002851 at size 0.01 and d <= 0.121974 at 0.03 (true metric between 1/(1+d) and 1/(1-d) times the glued one). CONDITIONAL on a floating-point layer assumption and cited standard facts. Not the first certified K3 metric and not the first explicit gluing bound (both credited). 15 sealed tests listed, 3 FAILED, 4 VOID.",
+   "status_words": [
+    "CONDITIONAL"
+   ],
+   "sealed_line": "15 sealed tests listed, 3 FAILED, 4 VOID.",
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "K3 surface",
+    "Kummer surface",
+    "Calabi-Yau metric",
+    "Ricci-flat metric",
+    "Eguchi-Hanson",
+    "complex Monge-Ampere equation",
+    "continuity method",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "differential geometry",
+    "rigorous numerics"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A K3 surface is a four-dimensional shape that carries a perfectly balanced geometry, a Ricci-flat metric. Yau proved in 1978 that this geometry exists, but nobody can write it down by a formula.",
+    "The Kummer construction gets close by hand. Take a flat four-dimensional torus built on a very symmetric grid (the Hurwitz lattice), fold it in half, and smooth each of the 16 sharp corner points with a small, known bubble of size a (an Eguchi-Hanson metric). Since 1990 it has been known that the perfect geometry is close to the glued one \"if a is small enough\". How small, and how close, was never computed.",
+    "**The idea in one picture.** A tailor's suit and a perfect fit. Earlier work proved that the suit fits well when the bubbles are small. We give the measurement, with a guarantee, for every bubble size up to 0.03. **Where the picture breaks.** The fit is checked at every point and in every direction at once, and the guarantee comes from a proof, not from measuring."
+   ],
+   "hero": {
+    "src": "figures/closeness-bound.svg",
+    "alt": "A staircase on a log scale: the certified closeness bound d rises from about 2 millionths at the smallest bubbles to 0.122 at bubble size 0.03",
+    "caption_md": "How close is the hand-built K3 geometry to the perfect one? For each bubble size a, the perfect (Ricci-flat) geometry lies between (1 + d)⁻¹ and (1 − d)⁻¹ times the glued one, at every point and in every direction. The bound d is proved on 30 intervals of width 0.001 covering (0, 0.03]; each step is an upper bound for every a under it, so the true d(a) lies on or below the step (shaded; log scale). At a = 0.01, d ≤ 0.002851 (under 0.3 percent); at a = 0.03, d ≤ 0.121974. Bubble sizes above 0.03 are not covered.",
+    "bytes": 45607,
+    "file": "closeness-bound.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
+   "zenodo": "https://zenodo.org/records/24216647",
+   "newest_rank": 12
+  },
+  {
+   "repo": "certified-chen-lebrun-weber",
+   "title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric",
+   "claim_md": "The Chen-LeBrun-Weber metric, a solution of Einstein's equations known since 2008 only as an existence theorem, now has an explicit computed version and a proof that the true metric lies within about 5.5 parts in 100 million of it (conditional on cited results).",
+   "cff_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric",
+   "zenodo_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric",
+   "abstract": "The Chen-LeBrun-Weber metric is a special shape of a four-dimensional space, of the kind that solves Einstein's equations in empty space with a cosmological constant. Its existence was proved in 2008, but nobody can write it down by a formula. A computer-assisted, interval-arithmetic location of the Chen-LeBrun-Weber Einstein metric on CP2#2(-CP2): an explicit degree-84 polynomial potential with a certified H^6 radius of 7.568e-10 for the conformally related extremal Kähler metric and a pointwise bound d_h <= 5.504e-8 for the Einstein metric, conditional on cited inputs (one a preprint). Corollary: exactly one scalar Laplace eigenvalue in (0, 2 Lambda). Every sealed test, including 16 FAILED, is listed. Data and code included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.24188065",
+   "cff_doi": "10.5281/zenodo.24188065",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "An Einstein metric known since 2008 only as an existence theorem, now located: an explicit approximation and a proof that the true metric lies within about 5.5 parts in 100 million of it (conditional on cited results).",
+   "summary": "A certified approximation of the Chen-LeBrun-Weber Einstein metric. The metric was known since 2008 only as an existence theorem; here is an explicit computed version with a proof that the true metric lies within about 5.5 parts in 100 million of it. CONDITIONAL on cited results, one of them a preprint. 30 sealed tests listed, 16 FAILED, 1 VOID.",
+   "status_words": [
+    "CONDITIONAL"
+   ],
+   "sealed_line": "30 sealed tests listed, 16 FAILED, 1 VOID.",
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Chen-LeBrun-Weber metric",
+    "Einstein metric",
+    "extremal Kähler metric",
+    "Abreu equation",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Newton-Kantorovich",
+    "Laplace eigenvalues",
+    "general relativity",
+    "differential geometry",
+    "rigorous numerics"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "The Chen-LeBrun-Weber (CLW) metric is a special shape of a four-dimensional space: an Einstein metric, the kind of geometry that solves Einstein's equations in empty space with a cosmological constant (a curved space with no time direction). It lives on the manifold $`\\mathbb{CP}^2\\#2\\overline{\\mathbb{CP}^2}`$. Its existence was proved in 2008, but nobody can write it down by a formula.",
+    "We computed a very accurate approximate version of it on a computer. Then we used interval-style arithmetic (every number carries a guaranteed error bar) to prove that the true metric sits within a tiny, explicit distance of our computed one. At every point, the two metrics differ by a factor of at most $`1 \\pm 5.504\\times10^{-8}`$ (about 5.5 parts in 100 million). This proof assumes several published results that we cite (listed in Section 7 of the paper). One of them, the one that names the metric as CLW, is a preprint. An earlier caveat about one boundary-condition step was withdrawn on 2026-11-17 (Section 7, item 5 of the paper)."
+   ],
+   "hero": {
+    "src": "figures/checked-patch-by-patch.svg",
+    "alt": "A pentagon divided into 80 patches, each coloured by a certified bound on how far the computed metric misses its equation; every patch is below 3.81 × 10⁻¹⁷",
+    "caption_md": "The computed metric, checked patch by patch. The space is drawn as a pentagon: each inside point stands for a doughnut surface (2-torus) of points in the 4-dimensional space, so covering the pentagon covers the whole space. The proof splits it into 80 patches; each colour is a certified upper bound on how far the scalar curvature of the computed metric misses the value its equation demands (log scale, lighter = larger). Every patch is below 3.81 × 10⁻¹⁷. From such bounds the proof concludes that the true CLW Einstein metric lies within a factor 1 ± 5.504 × 10⁻⁸ of the rescaled computed one at every point (conditional on the cited results, one of them a preprint).",
+    "bytes": 169637,
+    "file": "checked-patch-by-patch.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
+   "zenodo": "https://zenodo.org/records/24188065",
+   "newest_rank": 13
+  },
+  {
+   "repo": "airy-edge-hydrodynamics",
+   "title": "The Airy edge: where the fluid picture of a black-hole plasma stops working",
+   "claim_md": "The fluid picture of a black-hole plasma stops working at a point that, followed from 3 to 32768 dimensions, creeps towards a fixed spot as one over the cube root of the dimension, with an Airy-function coefficient (formal result, no error bounds).",
+   "cff_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS_{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192",
+   "zenodo_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS_{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192",
+   "abstract": "Holography is a way of modelling a hot plasma with a black hole in one extra dimension. Stirred gently, such a plasma flows like a fluid, and physicists write that fluid behaviour as a series. Large-d law for the critical point that limits shear hydrodynamics of the AdS black brane: approach to (-2, i) as d^(-1/3) with a coefficient from the first zero of Ai'^2 - U Ai^2 (formal matched asymptotics), a no-fit forward test at d = 8192-32768, and a numerical radius bound at d = 512, 1024 and 8192. Data, code and sealed-test records included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23942230",
+   "cff_doi": "10.5281/zenodo.23942230",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "Where the fluid description of a holographic plasma stops working, followed from 3 to 32768 dimensions: it approaches a fixed point as one over the cube root of the dimension, with an Airy-function coefficient (formal, no error bounds; the forward test was not strictly blind).",
+   "summary": "Where the fluid description of a holographic black-hole plasma stops working. The limiting point, followed from 3 to 32768 dimensions, approaches a fixed spot as one over the cube root of the dimension, with an Airy-function coefficient. Formal derivation with no error bounds; the headline forward test was not strictly blind.",
+   "status_words": [],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "large D",
+    "holography",
+    "hydrodynamics",
+    "radius of convergence",
+    "quasinormal modes",
+    "Airy function",
+    "black holes",
+    "AdS/CFT",
+    "large-D expansion",
+    "level crossing",
+    "black brane",
+    "pole skipping",
+    "pre-registered tests"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "Holography is a way of modelling a hot plasma with a black hole in one extra dimension (here a flat \"black brane\" in anti-de Sitter space, a curved space-time that acts like a box with a boundary). Stir such a plasma gently, with long, slow ripples, and it flows like a fluid. Physicists write that fluid behaviour as a series: one term per power of the ripple's wavenumber (how tightly packed the ripples are).",
+    "Like many series, this one only converges up to some size of wavenumber. Past that size, adding terms no longer helps. In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what sets the size: a point where the slow fluid ripple collides with one of the plasma's other, faster-decaying ripples. For a plasma in our 3 + 1 dimensional world (d = 4) they located that point; for d = 3 it was located in 2022."
+   ],
+   "hero": {
+    "src": "figures/c0-track.svg",
+    "alt": "The trouble spot c0 in the plane of complex wavenumber squared, tracked from d = 3 to d = 32768: it arcs over the top of the plane and settles towards the fixed spot -2, where a zoom shows it following the Airy law",
+    "caption_md": "The trouble spot c0 (the collision point that limits the fluid series wherever a full search was made) in the plane of complex wavenumber squared, followed continuously from d = 3 to d = 32768. The line joins the computed points; it is a tracked continuation, checked by a full search for trouble spots only at d = 4 (by others), 256, 512, 1024 and 8192. As d grows, c0 creeps towards the fixed spot qfr^2 = -2 (white ring), which was known before. The zoom shows the end of the track with the leading Airy law -2 + A d^(-1/3) (blue), derived without fitting by an approximation method that gives no error bounds, and drawn for d >= 256; the law is a large-d statement and is not meant to work at small d.",
+    "bytes": 35517,
+    "file": "c0-track.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
+   "zenodo": "https://zenodo.org/records/23942230",
+   "newest_rank": 14
+  },
+  {
+   "repo": "large-d-gregory-laflamme",
+   "title": "When a black string cracks: the Gregory-Laflamme threshold to order 1/n^12",
+   "claim_md": "The exact large-dimension recipe for when a black string starts to break apart, pushed from five terms to thirteen; with 38 numerical terms and a standard resummation it predicted a hot plasma's screening mass to 9 and 15 digits at two untuned dimensions.",
+   "cff_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses",
+   "zenodo_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses",
+   "abstract": "A black string is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up. Exact large-dimension series of the black-string Gregory-Laflamme threshold to order 1/n^12 (multiple zeta values including zeta(5,3) and zeta(3,5,3)), a large-order law for its divergence, and its resummation, continued to n = -d, to the static screening masses of the AdS black brane. Data, code and sealed-test records included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23940227",
+   "cff_doi": "10.5281/zenodo.23940227",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "The large-dimension series for when a black string starts to break apart, pushed from five exact terms to thirteen; resummed with 38 numerical terms, it predicted a holographic plasma's screening mass to about 9 and 15 digits at two untuned dimensions.",
+   "summary": "The point at which a black string starts to break apart (the Gregory-Laflamme threshold), as an exact large-dimension series pushed from five terms to thirteen, derived within standard large-D matched asymptotics (formal). Resummed, it predicted a holographic plasma's screening mass to about 9 and about 15 digits at two untuned test dimensions. NUMERICAL evidence that the series diverges.",
+   "status_words": [
+    "NUMERICAL"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Gregory-Laflamme instability",
+    "large D",
+    "multiple zeta values",
+    "AdS/Ricci-flat correspondence",
+    "screening mass",
+    "Pade resummation",
+    "black holes",
+    "general relativity",
+    "large-D expansion",
+    "black strings",
+    "resurgence",
+    "holography",
+    "pre-registered tests"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "Many black-hole questions are hard to solve exactly in our four dimensions. They become simple when the number of dimensions is very large. The price is that every answer comes as an endless list of corrections, one per power of 1/D.",
+    "A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up."
+   ],
+   "hero": {
+    "src": "figures/blind-test.svg",
+    "alt": "Sealed predictions of the plasma's screening mass against blind 40-digit answers: every error sits far below its pass line, from about 1e-7 at d = 2.25 to about 1e-23 at d = 13.3",
+    "caption_md": "Each mark is one sealed prediction of the plasma's screening mass, scored against a value computed separately to 40 digits by a seat that could not see the prediction. Height is the relative error (log scale: each step down is a factor 100 smaller). The grey dash above each mark is the pass line set before the answer existed. Filled marks are fresh dimensions the method had never been tuned on; hollow marks are not fresh: data at or near that dimension already existed (unseen by the predictor; d = 2.5 was partly touched). At the fresh point d = 3.25 the error is 5.8e-10 (about 9 digits right); at d = 6.5 it is 1.2e-15 (about 15 digits). Squares: the first test, which also used a fitted pole law; circles: the later test with a plain Padé fraction only.",
+    "bytes": 36290,
+    "file": "blind-test.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
+   "zenodo": "https://zenodo.org/records/23940227",
+   "newest_rank": 15
+  },
+  {
+   "repo": "debruijn-newman-degree-two",
+   "title": "A heat dial for zeros: proven bounds below 1/2 in degree two",
+   "claim_md": "For the L-function of the modular form η(z)η(23z) we proved that a \"heat dial\" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; nothing here bears on the Riemann hypothesis).",
+   "cff_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions",
+   "zenodo_title": "Explicit de Bruijn-Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions",
+   "abstract": "",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23794431",
+   "cff_doi": "10.5281/zenodo.23794431",
+   "door": "Numbers and Ramanujan",
+   "door_slug": "numbers-and-ramanujan",
+   "map_door": "Numbers and Ramanujan",
+   "hook_md": "The de Bruijn-Newman constant of an L-function, bounded by 0.449938 for the modular form $`\\eta(z)\\eta(23z)`$, where classical theory gives 1/2; we found no earlier bound below 1/2 in degree 2. Nothing here bears on the Riemann hypothesis.",
+   "summary": "PROVED bounds below the classical 1/2 for the de Bruijn-Newman constant of two degree-2 L-functions (0.449938 for the L-function of the modular form eta(z)eta(23z)). AI-reviewed, not yet by a human expert. Nothing here bears on the Riemann hypothesis.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "de Bruijn-Newman constant",
+    "heat flow",
+    "L-functions of degree 2",
+    "eta products",
+    "Dedekind zeta functions",
+    "stable polynomials",
+    "interval arithmetic",
+    "ball arithmetic",
+    "certified winding number",
+    "number theory",
+    "zeros of L-functions",
+    "L-functions",
+    "modular forms",
+    "Dedekind zeta function",
+    "Laguerre-Polya class",
+    "computer-assisted proof"
+   ],
+   "paper": "NOTE.md",
+   "pdfs": [],
+   "plain_md": [
+    "Number theorists study **L-functions**: functions built from whole numbers, the best known being the Riemann zeta function 1 + 1/2^s + 1/3^s + 1/4^s + ... . The places where such a function equals zero, its **zeros**, are where the famous questions live. The Riemann hypothesis, and its \"generalised\" version for other L-functions, are statements about where those zeros sit.",
+    "Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is known that Λ ≥ 0, and classical theory gives Λ ≤ 1/2 for free. The generalised Riemann hypothesis for that L-function says Λ ≤ 0."
+   ],
+   "hero": {
+    "src": "figures/heat-dial-ceiling.svg",
+    "alt": "The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 it reaches the line at 0.449938 for η(z)η(23z), and at 0.489938 for η(2z)η(22z)",
+    "caption_md": "The heat dial t runs left to right; the height is a proven ceiling on how far any zero can sit from the line (not where the zeros actually are). Grey dashed: the classical rule, which starts at distance 1 and reaches the line at t = 1/2. Blue, for the L-function of η(z)η(23z): follow the same rule to t = 0.38, where the ceiling is 0.4899; a computer proof shows there are no zeros between 0.374 and 0.4899, so the ceiling drops to 0.374; the same rule then reaches the line at t = 0.449938. Orange, for η(2z)η(22z): the same steps at t = 0.42, reaching the line at t = 0.489938. So the de Bruijn-Newman constant of each function is at most that value (it is at least 0). The proofs were checked by independent AI reviewers, not yet by a human expert, and nothing here bears on the Riemann hypothesis.",
+    "bytes": 23363,
+    "file": "heat-dial-ceiling.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
+   "zenodo": "https://zenodo.org/records/23794431",
+   "newest_rank": 16
+  },
+  {
+   "repo": "ramanujan-septic-galois",
+   "title": "Ramanujan's blank pieces, at every odd prime",
+   "claim_md": "Ramanujan left three pieces of a formula blank in his lost notebook and Rebák filled them in in 2023; we found the pieces at the primes 11 and 13, computed them below 100, and proved most of their rules (AI-reviewed, not yet by a human expert).",
+   "cff_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units",
+   "zenodo_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units",
+   "abstract": "",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23790015",
+   "cff_doi": "10.5281/zenodo.23790015",
+   "door": "Numbers and Ramanujan",
+   "door_slug": "numbers-and-ramanujan",
+   "map_door": "Numbers and Ramanujan",
+   "hook_md": "Ramanujan left three pieces of a formula blank on page 206 of his lost notebook; Rebák filled them in in 2023. We found the pieces at the primes 11 and 13, computed them for every prime below 100, and proved most of the rules that govern them.",
+   "summary": "Ramanujan left three pieces of a theta-function identity blank in his lost notebook; Rebák filled them in in 2023. This project finds the same pieces at the primes 11 and 13, computes them for every prime below 100, and proves most of the rules they obey. Proofs AI-reviewed, not yet checked by a human expert.",
+   "status_words": [],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Ramanujan lost notebook",
+    "theta dissection",
+    "complex multiplication",
+    "idoneal numbers",
+    "ring class fields",
+    "Stark units",
+    "continued fractions",
+    "Ramanujan",
+    "theta functions",
+    "Galois theory",
+    "number theory",
+    "Shimura reciprocity",
+    "Rogers-Ramanujan continued fraction",
+    "cubic continued fraction",
+    "Goellnitz-Gordon continued fraction",
+    "ball arithmetic"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "One of Ramanujan's tools was the theta function φ(q) = 1 + 2q + 2q⁴ + 2q⁹ + 2q¹⁶ + ... , a sum of q raised to the square numbers. On page 206 of his \"lost notebook\" he wrote that φ at one special point (it comes from q = e^(-π/√7)) equals a simple factor times **1 plus three further pieces**, and he left the three pieces blank. **Rebák filled them in in 2023**, with cosines of angles that are multiples of π/7. The credit for that step, and for correcting Ramanujan's exponent, is his.",
+    "The same split exists for every odd prime p, with 1 plus (p-1)/2 pieces. For p = 7 that gives Ramanujan's three. We found explicit formulas for the pieces at p = 11 and p = 13, computed them for every prime below 100, and proved rules that govern all of them. (The pieces as *functions*, before one plugs in the special point, were studied for every prime by Gallouin in 2026. Our results are about the *numbers* one gets at the special point.)"
+   ],
+   "hero": {
+    "src": "figures/norms-mod8.svg",
+    "alt": "Tiles for every prime from 5 to 97 in four columns by remainder on division by 8: every norm is a power of 2, and in the remainder-7 column every norm is exactly 1",
+    "caption_md": "For every prime p from 5 to 97, the norm of the first piece b₁ = u₁^p: the product of b₁ and all its twins, read off the certified equation of b₁. Each tile is one prime, placed in a column by the remainder p leaves on division by 8. Every norm is a power of 2, up to sign, so the only prime hiding inside a piece is 2. In the right-hand column (remainder 7) the norm is exactly 1: those pieces are units, as the rule proved in the paper says (its written proof was checked by independent AI reviewers; no human expert has checked it yet). The exponents are exact; for example the norm at p = 13 is −2⁷⁸, the constant term of the degree-12 equation in the worked example.",
+    "bytes": 25269,
+    "file": "norms-mod8.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
+   "zenodo": "https://zenodo.org/records/23790015",
+   "newest_rank": 17
+  },
+  {
+   "repo": "laser-chaos",
+   "title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof",
+   "claim_md": "The standard equations of a laser whose losses are wobbled provably contain chaotic motions, yet in our long simulations at the same settings the laser settles into a rhythm that repeats every 16 wobbles (a numerical observation, not proved).",
+   "cff_title": "A chaotic invariant set in the loss-modulated class-B laser - a computer-assisted proof",
+   "zenodo_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof",
+   "abstract": "In 1982 a group in Florence drove a CO2 laser into chaos by periodically wobbling how much light leaks out of it. Lasers of this kind are described by two equations, which a 2025 review studies by simulation. The class-B laser rate equations with modulated losses (Oppo 2025, arXiv:2510.18472, Eq. 27), a two-variable description of loss-modulated lasers such as the 1982 Florence CO2 laser, have no rigorous chaos proof that we could find; their chaos rests on simulations. At the review's own parameters (mu = 2, eps = 0.04, omega = 1.1, m = 0.0608) we prove, with rigorous interval-arithmetic integration (CAPD), 25 covering relations for the once-per-modulation map on 24 disjoint sets built along a period-6 saddle orbit and a homoclinic excursion. Hence the map has a compact invariant chaotic set: it carries infinitely many periodic orbits and topological entropy at least 0.0537 per modulation period, and P^24 has a full two-symbol shift on part of it. Numerically (not proved), the long-run motion at these parameters is a stable period-16 cycle in the last steps of the period-doubling cascade, so the proved chaos coexists with a periodic attractor. Two independently written checkers, positive and negative controls, review-seat cross-checks and a one-command reproduction are included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23422901",
+   "cff_doi": "10.5281/zenodo.23422901",
+   "door": "Chaos you can prove",
+   "door_slug": "chaos-you-can-prove",
+   "map_door": "Chaos you can prove",
+   "hook_md": "The CO2-laser chaos model provably contains a chaotic set, yet long simulations at the same settings settle into a rhythm that repeats every 16 modulation periods (the rhythm is numerical, not proved).",
+   "summary": "The equations of a loss-modulated class-B laser (the CO2-laser chaos model) are PROVED to contain a chaotic set of motions. In long simulations at the same parameters the laser settles into a rhythm that repeats every 16 modulation periods (NUMERICAL, not proved).",
+   "status_words": [
+    "PROVED",
+    "NUMERICAL"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "keywords": [
+    "class-B laser",
+    "modulated losses",
+    "CO2 laser",
+    "laser rate equations",
+    "chaos",
+    "topological entropy",
+    "covering relations",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "CAPD",
+    "laser dynamics",
+    "nonlinear dynamics"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "In 1982 a group in Florence drove a CO2 laser into chaos by periodically modulating its cavity losses: wobbling how much light leaks out of it. Lasers of this kind (class-B lasers) are described by two equations, one for the light intensity and one for the population inversion (the stock of excited molecules ready to emit). A 2025 review by Oppo writes them, with the wobble, as its Eq. (27), and studies them by simulation.",
+    "As far as we could find, nobody had proved that these equations have chaotic dynamics. This repository proves it at the review's own parameters. Inside the laser's possible states there is a set of motions that is provably chaotic: it carries infinitely many periodic orbits and positive topological entropy."
+   ],
+   "hero": {
+    "src": "figures/laser-proof-boxes-and-rhythm.svg",
+    "alt": "Strobe picture of the laser: 24 proof-box markers along an arc, the 16 green rings of the simulated rhythm (numerical, not proved) beside them, and a zoom showing two boxes at true size",
+    "caption_md": "The laser seen once per wobble of its losses, at the review's setting m = 76/1250. Blue diamonds and orange squares mark where the 24 proof boxes sit (6 on the short loop A0-A5, 18 on the long detour C18-C35); they are far too small to see at this scale, so the right panel shows A0 and C18 at true size. Green rings: the 16 strobe points of the stable rhythm that long simulations settle into (numerical, not part of the theorem). The proof says the boxes carry chaotic motions; it does not say which motion a simulation will show.",
+    "bytes": 45141,
+    "file": "laser-proof-boxes-and-rhythm.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/laser-chaos",
+   "zenodo": "https://zenodo.org/records/23422901",
+   "newest_rank": 18
+  },
+  {
+   "repo": "certified-qubit-peel",
+   "title": "How close does a published qubit-building search get to the best answer?",
+   "claim_md": "Re-running a published qubit-building search with its authors' own notebook: against proven best splits it scores 2 to 3.4 times the best on the four largest splits, finds the best on the six smaller ones, and its headline result holds.",
+   "cff_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\"",
+   "zenodo_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\"",
+   "abstract": "A 2026 paper by Cao, Friedrich, Girard, Loizeau and Singh asks whether a lattice of qubits, the basic units of quantum information, can be built from nothing but a random list of energies. Their method splits off, step by step, the one qubit that interacts least with everything else. Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004) factorise a Hamiltonian into qubits by iterated minimum-interaction splits, selecting at each step the split with the smallest Tr(H_int^2)/Tr(H_q^2) from a grid of qubit energies optimised by BFGS. With the qubit frozen, the optimum of their sorted-level loss is a minimum-weight perfect matching of the levels. We solve this exactly with an LP-dual certificate, validated against an exact blossom solver and an independent implementation. Running the authors' published notebook unmodified on the matrix of their figures, the first split has ratio 0.012477 against the certified optimum 0.0062026 (+101%), on a different Bessel peak; over all ten splits the certified optimum beats their split by 101% to 237% at the four largest sizes and coincides with it from d = 128 down. The certified optima lie within 1% of E_q = 2 pi/x_i (zeros of J1), the first-pole condition of their Eq. (43); their printed Eq. (47) states a gap twice as large. Their leftover-interaction figure survives (about 2-3% at d = 2048).",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23293218",
+   "cff_doi": "10.5281/zenodo.23293218",
+   "door": "Quantum systems and their parts",
+   "door_slug": "quantum-systems-and-their-parts",
+   "map_door": "Quantum systems and their parts",
+   "hook_md": "A published qubit-building search, re-run with its authors' own notebook against certified best splits: 2 to 3.4 times the best on the four largest splits, the best on the six smaller ones, and its headline result (a leftover interaction of about 2.9 percent) holds.",
+   "summary": "A re-run of a published qubit-building search (arXiv:2606.10004) with its authors' own notebook, against certified best splits. It scores 2 to 3.4 times the best on the four largest splits, finds the best on the six smaller ones, and its headline result holds. The authors never claimed a global optimum.",
+   "status_words": [],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "quantum mereology",
+    "tensor product structure",
+    "minimal interaction",
+    "qubit factorization",
+    "perfect matching",
+    "certified optimization",
+    "Edmonds matching polytope",
+    "reproducibility",
+    "qubits"
+   ],
+   "paper": "NOTE.md",
+   "pdfs": [],
+   "plain_md": [
+    "Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004, \"Wave packets from the spectrum\") ask: can you build a lattice of qubits, the basic units of quantum information, out of nothing but a random list of energies? Their method works step by step. At each step it splits off the one qubit that interacts least with everything else, using a grid search over the qubit's energy followed by local optimisation. They published their code as a notebook.",
+    "We asked a narrow question about one part of that work: how close does the search get to the best split under its own selection rule? To answer it we wrote a solver that finds the best split for the kind of qubit their code builds and returns a **mathematical certificate** that nothing better exists in that search, so nobody has to trust our code. A second solver, written separately, agrees with it. Then we ran the authors' notebook, unchanged, on the exact random matrix behind their paper (10.7 hours, all ten splits)."
+   ],
+   "hero": {
+    "src": "figures/gap_per_split.svg",
+    "alt": "Bar chart: for each of ten splits, the published search's ratio divided by the certified optimum; 2.01, 3.37, 2.48 and 2.15 for the four largest, 1.00 for the rest",
+    "caption_md": "The published qubit-building search (the authors' notebook, unchanged, on the matrix behind their paper) against the certified optimum of its own selection rule (for the kind of qubit their code builds), for each of its ten splits. Each bar is their selection ratio divided by the certified best for the same input, so 1 means they found the best. On the four largest splits (2,048 down to 256 levels) their split is 2.01, 3.37, 2.48 and 2.15 times the optimum; from 128 levels down it matches the optimum to within 0.01 %. Their search is a local method (a grid of trial energies, then local optimisation), and they never claimed a global optimum; their headline result, a leftover interaction of about 2.9 %, holds either way (2.88 % with their notebook, 2.90 % with the exact optimum at each step).",
+    "bytes": 20582,
+    "file": "gap_per_split.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
+   "zenodo": "https://zenodo.org/records/23293218",
+   "newest_rank": 19
+  },
+  {
+   "repo": "moment-map-local-maxima",
+   "title": "Splitting a quantum system into parts: an exact test for the stable splits",
+   "claim_md": "A quantum system does not come with built-in parts; for a simple spectrum (no two energy levels equal) we prove an exact test for which ways of splitting it are stable, and it explains counts McConnell and Jennings had found by computer.",
+   "cff_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles",
+   "zenodo_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles",
+   "abstract": "A quantum system is described by its list of energy levels and how they are arranged. Nothing in that description says 'this is part A and that is part B'. Let H be a Hermitian matrix with simple spectrum, K a compact connected subgroup of U(d) acting on the unitary orbit of H by conjugation, and P the orthogonal projection onto the Hermitian part of Lie(K) plus the scalars. Minimising the minimal-interaction cost ||H' - P(H')||^2 over the orbit is maximising ||P(H')||^2, the squared norm of the moment map. Critical points satisfy [P(H'), H'] = 0 (Kirwan, Ness); at a local maximum the K-orbit is symplectic and the stabiliser of the point equals that of its moment-map image (Biliotti); the one-line consequence that the point is fixed by a maximal torus T is recorded here. We prove that a T-fixed point D is a local maximum if and only if P(D) orders the eigenvalues of D strictly as D does across distinct T-weight spaces, and that it is then a strict local maximum modulo an explicit critical set (the K-orbit of D when the weights are multiplicity-free). The proof is a root-by-root Hessian analysis with a variance identity, an exact tie formula and a slice argument. The same test, with P(D) replaced by the gradient of F, holds for every C^2 K-invariant functional F(P(H')) with positive-definite second derivative, including minus the sum of the marginal entropies. For two parties this gives the local minima of mutual information on the unitary orbit of a full-rank state with simple spectrum: the classical states whose probabilities are ordered like the product of their own marginals. Those orders are Klyachko's cubicles (realizable standard Young tableaux). Every cubicle is the unique global-minimiser class on a nonempty open set of spectra, for both functionals; combined with the classical global minimum of mutual information (Jevtic, Jennings, Rudolph), this identifies McConnell and Jennings's numerical class counts 1, 5, 14, 42, 18 (shapes 2x2, 2x3, 2x4, 2x5, 3x3) with cubicle counts. The six non-realizable 3x3 tableaux carry exact Farkas certificates. Degenerate spectra are left open. The repository also contains the exact algorithms, independent implementations and the full numerical ledger. Version 1.1 adds two addenda. (C) Not all realms can be local minima at one spectrum: an exact LP with integer Gordan certificates shows that the cubicle bound is not attained at 4x4 (3,330), 2x6, 2x8, 3x4, nor the coherent-order bound at five qubits (516); it is attained at 2x2-2x5, 3x3 and three or four qubits; at 4x4 the maximum lies in [1,209, 2,845], and an explicit pair of realms never coexists. (D) For a Gibbs state, the mutual information of a tableau arrangement decays like exp(-beta X), X = min(e_11, e_10 + e_01); hence at low temperature the least-correlated arrangement maximises X, with maximum min(e_{m+n-1}, e_1 + e_{max(m,n)}); a leading-order tie-break is tested exactly on 500 instances.",
+   "version": "1.1.1",
+   "doi": "10.5281/zenodo.23275890",
+   "cff_doi": "10.5281/zenodo.23275890",
+   "door": "Quantum systems and their parts",
+   "door_slug": "quantum-systems-and-their-parts",
+   "map_door": "Quantum systems and their parts",
+   "hook_md": "Which ways of splitting a quantum system into parts are stable (locally least-interacting)? For a simple spectrum, an exact classification with complete proofs, which explains class counts McConnell and Jennings had computed numerically; degenerate spectra stay open.",
+   "summary": "Which ways of splitting a quantum system into parts are stable (locally least-interacting)? For a simple spectrum (no two energy levels equal), a PROVED exact test, which explains counts McConnell and Jennings had found by computer. Degenerate spectra are open.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-29",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "moment map",
+    "norm square of the moment map",
+    "Kirwan-Ness",
+    "local maxima",
+    "unitary orbit",
+    "quantum mereology",
+    "tensor product structure",
+    "minimal interaction",
+    "mutual information",
+    "Klyachko cubicles",
+    "standard Young tableaux",
+    "coherent Boolean term orders",
+    "Farkas certificate",
+    "McConnell-Jennings counts",
+    "simultaneous realizability",
+    "Gordan certificate",
+    "thermal state",
+    "low-temperature limit",
+    "quantum subsystems",
+    "symplectic geometry"
+   ],
+   "paper": "paper.md",
+   "pdfs": [],
+   "plain_md": [
+    "A quantum system is described by its **Hamiltonian**: the list of its energy levels (its **spectrum**) and how they are arranged. Nothing in that description says \"this is part A and that is part B\". **Quantum mereology** asks whether the Hamiltonian alone singles out a split into subsystems. A widely used rule is **minimal interaction**: choose the split whose parts interact the least.",
+    "That rule has many local winners: splits that cannot be improved by any small change. We call them **stable** here; the paper says \"local optima\". In symplectic geometry (a branch of geometry whose language the paper uses), the interaction cost is smallest exactly where a related quantity, the squared size of a \"moment map\", is largest (both terms are in \"Words you will meet\"). So the question becomes: where are the local maxima of that quantity?"
+   ],
+   "hero": {
+    "src": "figures/grids_3x3.svg",
+    "alt": "All 42 rankings of a 3 x 3 grid: 36 outlined in blue can be stable splits, 6 outlined in orange never can",
+    "caption_md": "All 42 ways to rank the energies of a 9-level system in a 3 x 3 grid (1 = lowest; every row and column increases). By the paper's test, a ranking can be a stable split only if some \"row number + column number\" puts the cells in the same order. That works for 36 grids (blue) and fails for 6 (orange), each failure proved by a short certificate. A grid and its mirror image describe the same split, so the 36 give 18 kinds of stable split: the count McConnell and Jennings had found numerically. This holds for spectra with no two energies equal.",
+    "bytes": 190625,
+    "file": "grids_3x3.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
+   "zenodo": "https://zenodo.org/records/23275890",
+   "newest_rank": 20
+  },
+  {
+   "repo": "ueda-chaos",
+   "title": "Ueda's oscillator is chaotic: a computer-assisted proof",
+   "claim_md": "Ueda's oscillator, a damped spring pushed back and forth and called chaotic for decades on the strength of simulations, is proved to have chaotic motions, with two independently written rigorous checkers.",
+   "cff_title": "Ueda's oscillator is chaotic - a computer-assisted proof",
+   "zenodo_title": "Ueda's oscillator is chaotic: a computer-assisted proof",
+   "abstract": "Ueda's oscillator is a spring with a cubic restoring force and a little friction, pushed back and forth at a steady beat. It became one of the founding examples of chaos. Ueda's forced cubic oscillator x'' + 0.05 x' + x^3 = 7.5 cos t, the case Ueda calls his 'representative' chaotic attractor, has been called chaotic on numerical evidence only. We prove, with rigorous interval-arithmetic integration (CAPD), covering relations A => A, A => C0 => C1 => C2 => C3 => A for its time-2pi map on five disjoint sets built around the saddle fixed point D and a numerically computed homoclinic loop. Consequently every itinerary of one-period stays near D and five-period excursions is realised by a true solution, there are infinitely many periodic orbits, and the topological entropy of the map is at least ln of the plastic number (about 0.2812 per period). The claim concerns a chaotic invariant set, not the whole observed attractor. Two independently written checkers, positive and negative controls and a one-command reproduction are included.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23172757",
+   "cff_doi": "10.5281/zenodo.23172757",
+   "door": "Chaos you can prove",
+   "door_slug": "chaos-you-can-prove",
+   "map_door": "Chaos you can prove",
+   "hook_md": "Ueda's forced oscillator, $`\\ddot x + 0.05\\dot x + x^3 = 7.5\\cos t`$, called chaotic for decades on the strength of simulations, proved to have chaotic motions with two independently written rigorous checkers.",
+   "summary": "Ueda's oscillator (a damped spring with a cubic force, pushed back and forth) is PROVED to have chaotic motions, with two independently written rigorous checkers. The proof concerns a chaotic set, not the whole attractor seen in simulations.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "keywords": [
+    "Ueda attractor",
+    "Duffing equation",
+    "forced oscillator",
+    "chaos",
+    "symbolic dynamics",
+    "topological entropy",
+    "covering relations",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "CAPD",
+    "nonlinear dynamics"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "Yoshisuke Ueda, at Kyoto University, studied a spring with a cubic restoring force and a little friction, pushed back and forth once every 2π units of time. Written out, it is x'' + 0.05 x' + x^3 = 7.5 cos t. It became one of the founding examples of chaos. Ueda's own account calls this setting the \"representative\" Ueda chaotic attractor.",
+    "For decades it was called chaotic on the strength of pictures and simulations. As far as we could find, nobody had proved it. The usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small friction do not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced damped pendulum."
+   ],
+   "hero": {
+    "src": "figures/ueda-proof-boxes-on-attractor.svg",
+    "alt": "Ueda's attractor in grey with five small coloured proof-box markers, and a zoom showing boxes A and C0 at true size",
+    "caption_md": "Ueda's oscillator x'' + 0.05 x' + x^3 = 7.5 cos t, seen once per push of the forcing. Grey: the familiar picture of Ueda's attractor, recomputed by simulation (an illustration, not part of the proof). Coloured marks: the five proof boxes; the proved route is A to A, or A to C0, C1, C2, C3 and back to A. Right: A and C0 at true size, exactly as defined in `proof/design_chain.txt`. The theorem does not say the attractor contains these boxes.",
+    "bytes": 565693,
+    "file": "ueda-proof-boxes-on-attractor.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/ueda-chaos",
+   "zenodo": "https://zenodo.org/records/23172757",
+   "newest_rank": 21
+  },
+  {
+   "repo": "moki-julio-wifi-ris-cell",
+   "title": "One switch, three Wi-Fi bands: a smart-mirror cell designed in simulation",
+   "claim_md": "One 15 mm \"smart mirror\" cell for Wi-Fi whose single on/off setting serves 2.4 GHz and 5.15-7.125 GHz, meeting a 2 dB loss budget at every simulated angle but one, with the strict phase target met only in part: simulation only, nothing built or measured.",
+   "cff_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)",
+   "zenodo_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)",
+   "abstract": "One 15 mm \"smart mirror\" cell (a 1-bit reconfigurable intelligent surface cell) for Wi-Fi whose single on/off setting serves 2.4 GHz and 5.15-7.125 GHz, meeting a 2 dB loss budget at every simulated angle but one (45 degrees along the cell diagonal), with the strict phase target met only in part. Status: simulation only (Palace 0.18.1 full-wave FEM + exact network algebra). Nothing has been built or measured.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.23165406",
+   "cff_doi": "10.5281/zenodo.23165406",
+   "door": "Measuring real devices",
+   "door_slug": "measuring-real-devices",
+   "map_door": "Measuring real devices",
+   "hook_md": "A \"smart mirror\" cell for Wi-Fi, 15 mm across, whose single 1-bit state serves 2.4 GHz and the full 5.15-7.125 GHz span within a 2 dB loss budget at every simulated angle but one; the strict phase target is met only in part. Simulation only.",
+   "summary": "SIMULATION only, nothing built or measured. One 15 mm \"smart mirror\" cell for Wi-Fi whose single on/off setting serves 2.4 GHz and 5.15-7.125 GHz, within a 2 dB loss budget at every simulated angle but one; the strict phase target is met only in part.",
+   "status_words": [
+    "SIMULATION"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "keywords": [
+    "reconfigurable intelligent surface",
+    "RIS",
+    "reflectarray",
+    "Wi-Fi 6E",
+    "Wi-Fi 7",
+    "PIN diode",
+    "polarisation rotation",
+    "metasurface",
+    "Palace FEM",
+    "smart surface",
+    "Wi-Fi",
+    "tri-band",
+    "simulation"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "Wi-Fi often has dead zones: behind a wall, around a corner. A reconfigurable intelligent surface (RIS) is a flat panel of small cells that can each flip the radio wave they reflect. Set the right pattern of flips and the panel steers Wi-Fi into the dead zone, with no radio or amplifier of its own.",
+    "The problem we started from was named in the PARISO paper (Sekharan et al. 2026): a cell's switched phase drifts between the 2.4, 5 and 6 GHz Wi-Fi bands, so a pattern that works in one band fails in another. We designed one cell whose one switch state serves 2.4-2.4835 GHz and the full 5.15-7.125 GHz span. We did not find a published reflecting cell that covers both with one shared bit; a transmitting two-layer cell that does (Guo et al. 2024) is listed in TECHNICAL.md; \"not found\" is not proof."
+   ],
+   "hero": {
+    "src": "figures/loss_by_angle.svg",
+    "alt": "Simulated worst-case loss against frequency for five wave directions, with the Wi-Fi bands shaded and a 2 dB budget line",
+    "caption_md": "Simulation only: worst-case loss of the designed cell against frequency, for five directions of the incoming wave, over the whole parts box (diode spread, inductor tolerance, mounting capacitance), with all cells in the same state. Shaded: the Wi-Fi bands 2.4-2.4835 GHz and 5.15-7.125 GHz; the frequency axis is cut between 2.6 and 5.0 GHz. Every direction stays under the 2 dB budget in both bands except 45 degrees along the cell diagonal (up to 2.21 dB at 2.4 GHz and 2.28 dB at 5-7 GHz). Three of the 2.4 GHz runs have only two frequencies (dots).",
+    "bytes": 38146,
+    "file": "loss_by_angle.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
+   "zenodo": "https://zenodo.org/records/23165406",
+   "newest_rank": 22
+  },
+  {
+   "repo": "rikitake-chaos",
+   "title": "Rikitake's dynamo is chaotic: a computer-assisted proof",
+   "claim_md": "Rikitake's two-disc dynamo, the simplest mechanical model of a planet's magnetic field flipping and called chaotic since 1980, is proved to have chaotic motions at three parameter settings.",
+   "cff_title": "Rikitake's two-disc dynamo is chaotic - a computer-assisted proof",
+   "zenodo_title": "Rikitake's two-disc dynamo is chaotic: a computer-assisted proof",
+   "abstract": "A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. The Rikitake two-disc dynamo (1958), the classic minimal model of geomagnetic polarity reversals, has been called chaotic since Ito's 1980 numerical study but its chaos had not been proved. For three parameter values we prove, with rigorous interval-arithmetic Poincare maps (CAPD), covering relations for the symmetry-reduced return map to a plane section. Consequently every reversal pattern with no two consecutive non-reversal loops is realised by a true solution, there are infinitely many periodic orbits, and the return map has topological entropy at least log of the golden ratio. Two independently written checkers, a known-result control and a negative control are included.",
+   "version": "1.1.1",
+   "doi": "10.5281/zenodo.23041182",
+   "cff_doi": "10.5281/zenodo.23041182",
+   "door": "Chaos you can prove",
+   "door_slug": "chaos-you-can-prove",
+   "map_door": "Chaos you can prove",
+   "hook_md": "Rikitake's 1958 two-disc dynamo, a model of a planet's magnetic field flipping, proved chaotic at three parameter settings.",
+   "summary": "Rikitake's two-disc dynamo (1958), the simplest mechanical model of a planet's magnetic field flipping, is PROVED to have chaotic motions at three parameter settings. Nothing is proved about most starting points.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Rikitake dynamo",
+    "geomagnetic reversals",
+    "chaos",
+    "symbolic dynamics",
+    "topological entropy",
+    "covering relations",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "CAPD",
+    "geodynamo",
+    "nonlinear dynamics"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. Three equations describe it, and in simulations its polarity reverses at irregular, apparently random moments.",
+    "Since Ito's numerical study of 1980 the model has been called chaotic, and it is used as a stock chaotic system in hundreds of papers. Its relatives have been proved chaotic: the Lorenz equations, and the Rössler equations (in 1997), among others. As far as we could find, Rikitake's dynamo never was. This repository proves it for three parameter settings."
+   ],
+   "hero": {
+    "src": "figures/rikitake-polarity-flips.svg",
+    "alt": "The current in the first disc over time, switching sign at irregular moments",
+    "caption_md": "The current x in the first disc (mu = 1, a = 2; a simulation, not proved). Its sign is the field's polarity, so each crossing of the zero line is a reversal, and the reversals come at irregular moments. The theorem proves that motions with chaotic flip patterns exist, not that this simulated run is one of them.",
+    "bytes": 45196,
+    "file": "rikitake-polarity-flips.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/rikitake-chaos",
+   "zenodo": "https://zenodo.org/records/23041182",
+   "newest_rank": 23
+  },
+  {
+   "repo": "szilassi-12",
+   "title": "Szilassi polyhedra: two computer-assisted theorems",
+   "claim_md": "Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two computer-assisted proofs with proof files an independent checker reads.",
+   "cff_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates)",
+   "zenodo_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates)",
+   "abstract": "Szilassi's polyhedron is a ring-shaped solid made of seven flat hexagons, each sharing an edge with all the others. Part A (v1.1): every acoptic polyhedral torus with seven hexagonal faces and no overarching faces has exactly one convex face, so Conjecture 5.7 of Grünbaum and Szilassi (2009), that every hexangulation of the torus has at least six non-convex faces, holds with equality in this case. Two independently written oriented-matroid SAT encodings give UNSAT for \"at least two convex faces\" and for \"no convex face\", each with a DRAT proof verified by drat-trim; Szilassi's published coordinates are checked exactly. Part B (v1.0): no polyhedron with 12 faces in which every two faces share exactly one edge has a non-trivial symmetry (36 SAT instances, all UNSAT with verified DRAT proofs).",
+   "version": "1.1.1",
+   "doi": "10.5281/zenodo.23003257",
+   "cff_doi": "10.5281/zenodo.23003257",
+   "door": "Puzzles and shapes",
+   "door_slug": "puzzles-and-shapes",
+   "map_door": "Puzzles and shapes",
+   "hook_md": "Szilassi's polyhedron is a ring of seven hexagons in which every face touches every other. Such a ring (without \"overarching\" faces) always has exactly one un-dented face, and the next possible solid of this kind, with twelve faces, cannot have any symmetry. Proof files an independent checker reads.",
+   "summary": "Two computer-assisted theorems (PROVED, with proof files an independent checker reads). Every ring of seven hexagons in which each face shares an edge with every other, and no two faces overarch, has exactly one un-dented face. And a 12-face solid of the same kind cannot have any non-trivial symmetry; whether an asymmetric one exists is open.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Szilassi polyhedron",
+    "polyhedral torus",
+    "hexangulation",
+    "convex faces",
+    "neighbourly polyhedra",
+    "oriented matroids",
+    "SAT",
+    "DRAT proof",
+    "computer-assisted proof",
+    "polyhedra",
+    "discrete geometry"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "Most solids you know have faces that touch only a few others. A cube's top face never touches its bottom. Only two polyhedra are known in which **every** face shares exactly one edge with every other face: the tetrahedron, with 4 triangles, and Szilassi's polyhedron (1977), a ring-shaped solid, like a lumpy bagel, made of 7 hexagons. (If some pairs of faces may share two edges, two eight-faced examples are also known: Mizhaev 2020 and Röst and Vígh 2026.)",
+    "Szilassi's hexagons are mostly dented: they have corners that point inwards. In 2009 Grünbaum and Szilassi conjectured that every ring-shaped polyhedron built only from hexagons has at least six dented faces. **Part A** settles the seven-hexagon case for rings in which no two faces are \"overarching\", that is, no two faces meet in more than one place. This is a separate condition from each face sharing an edge with every other; for seven hexagons the two pick out the same rings (see \"Some words\" below). The search covers every possible shape of that kind, not just Szilassi's model. Every one has exactly one un-dented face: never two, never none."
+   ],
+   "hero": {
+    "src": "figures/szilassi-polyhedron.svg",
+    "alt": "Szilassi's polyhedron in three views: seven coloured hexagonal faces, a see-through hole, and the one un-dented face labelled",
+    "caption_md": "Szilassi's polyhedron, drawn from the published exact coordinates: seven flat hexagons, one colour each. Every two of them share an edge (21 shared edges in all), and the solid is a ring with a hole you can see through. Six faces are dented, with one or two corners pointing inwards; face 7, the small face in the plane z = 4 (seen in the view from below), is the one un-dented face.",
+    "bytes": 37942,
+    "file": "szilassi-polyhedron.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/szilassi-12",
+   "zenodo": "https://zenodo.org/records/23003257",
+   "newest_rank": 24
+  },
+  {
+   "repo": "moki-julio-circle-packing",
+   "title": "Packing equal circles, spheres and hyperspheres: record packings with exact certificates",
+   "claim_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still the best known on 2026-10-18.",
+   "cff_title": "New best-known packings of equal circles, spheres and hyperspheres in twenty-one Packomania containers (6,071 released; 4,063 still best-known on 2026-10-18)",
+   "zenodo_title": "New best-known packings of equal circles, spheres and hyperspheres (Packomania tables), each with an exact certificate",
+   "abstract": "Take N equal coins and a tray of a fixed shape, and make the coins as large as possible without overlapping each other or the edge. 6,071 packings that improved the best-known records of Packomania's tables when released (2,008 of them have since been beaten or tied by others and are no longer claimed; see SUPERSEDED.csv): equal circles in the isosceles right triangle (crt), the circular quadrant (ccq), eight fixed rectangles (crc_100 to crc_800), the semicircle (csc), the unit square (csq) and the regular pentagon (cpt), hexagon (chx), 15-gon (cpd) and 16-gon (cxd), equal spheres in the unit cube (scu) and in the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by two independently written exact checkers. Results already surpassed in the literature (including spherical-code constructions) are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a computer-assisted proof, checked by two independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal (proofs/triangle16).",
+   "version": "2.7.1",
+   "doi": "10.5281/zenodo.22981305",
+   "cff_doi": "10.5281/zenodo.22981305",
+   "door": "Puzzles and shapes",
+   "door_slug": "puzzles-and-shapes",
+   "map_door": "Puzzles and shapes",
+   "hook_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two independent exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still best known on 2026-10-18.",
+   "summary": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers. Others have since beaten or tied 2,008 of them; 4,063 were still the best known on 2026-10-18. Plus a computer-assisted proof that a 1995 packing of 16 circles in an equilateral triangle is optimal (the proof does not say which of the two known arrangements).",
+   "status_words": [],
+   "sealed_line": null,
+   "date_published": "2026-11-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "circle packing",
+    "equal circles",
+    "Packomania",
+    "best-known packings",
+    "exact certificates",
+    "optimality proof",
+    "computer-assisted proof",
+    "equilateral triangle",
+    "exact arithmetic",
+    "sphere packing",
+    "hypersphere packing",
+    "packing problems",
+    "discrete geometry",
+    "global optimization",
+    "exact verification"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "Take N equal coins and a tray of a fixed shape. Make the coins as large as possible without overlapping each other or the edge. Proofs of the best answer exist only for some small or special N (for the equilateral triangle: N <= 15 and the triangular numbers, and N = 16 in this repository), so mathematicians keep a public scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).",
+    "We searched with a computer and found packings that beat 6,071 entries across 21 of those tables. Then others moved the frontier: by 2026-10-18 others had published better packings for 1,974 of them (sometimes a packing with more circles, minus the extras) and tied 34. We no longer claim those 2,008; each one, with its source, is listed in [SUPERSEDED.csv](SUPERSEDED.csv). That leaves **4,063** still best-known on that date."
+   ],
+   "hero": {
+    "src": "figures/packing_gallery.svg",
+    "alt": "Six record packings of equal circles in a rectangle, a right triangle, a quarter circle, a half circle, a regular pentagon and a regular 15-gon",
+    "caption_md": "Six of the record packings that were still the best known on 2026-10-18, one per container shape, drawn from the certificates in this repository. In each, equal circles are as large as possible without overlapping each other or the edge. The percentage is how much larger the radius is than the published record it beat. Most gains are small (here 0.014 % to 0.37 %); the pictures show new arrangements, not new kinds of packing.",
+    "bytes": 278548,
+    "file": "packing_gallery.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
+   "zenodo": "https://zenodo.org/records/22981305",
+   "newest_rank": 25
+  },
+  {
+   "repo": "kinect-v1-depth-levels",
+   "title": "Kinect v1 as a measuring instrument",
+   "claim_md": "Our Xbox 360 Kinect cannot report just any distance: between 1 and 4 metres it has exactly 259 possible answers, and a formula its chip maker published lists every one of them, with nothing fitted.",
+   "cff_title": "Kinect v1 as a measuring instrument - the depth lattice, the three noise populations, and the Xbox 360 sensor's capabilities",
+   "zenodo_title": "Kinect v1 as a measuring instrument (depth lattice, noise populations, capabilities)",
+   "abstract": "The Kinect is a depth camera made for the Xbox 360: point it at a room and every pixel comes back with a distance in millimetres. Measurements of one Xbox 360 Kinect (PrimeSense PS1080) through Kinect for Windows SDK 1.8 with a direct ctypes/COM binding. The SDK's depth output is exactly PrimeSense's published shift-to-depth table at phase 0 (259 values between 1 and 4 m, 345 in the 0.8-4 m window, matching a 2014 census), whereas libfreenect and OpenNI sit at phase 0.5, so the drivers' value sets interleave by half a step. The SDK's calibration blob, read through documented calls only, contains the PrimeSense registration block; the SDK uses it only for depth-to-colour registration (mirrored, parallax evaluated at min(z, 2047 mm)), while its 3-D coordinates use a nominal pinhole. Also: per-pixel temporal noise as three range-dependent populations (the worst 1 % of pixels carry 95 % of the variance); a short-range temporal correlation (detrended ACF ~0.15 at lags 1-8, gone by ~3 s); warm-up drift; capability confirmations (an un-demosaiced GRBG 1280x960 Bayer mosaic at 10.22 fps; 10-bit IR at 640x480 via the SDK; near mode, projector-off and colour-camera settings unavailable on Xbox hardware; extended depth below the 800 mm clamp; 4-channel audio; accelerometer counts/819); and a lateral-scale check against a factory-sized reference (+0.45 % to +1.74 %; no verdict by its sealed rule). Scripts, retractions and controls included.",
+   "version": "2.1",
+   "doi": "10.5281/zenodo.22984914",
+   "cff_doi": "10.5281/zenodo.22984914",
+   "door": "Measuring real devices",
+   "door_slug": "measuring-real-devices",
+   "map_door": "Measuring real devices",
+   "hook_md": "Our Xbox 360 Kinect cannot report just any distance: between 1 and 4 metres it has exactly 259 possible answers, all on one published table. Also three kinds of noisy pixel, warm-up drift, and a map of what the hardware can and cannot do.",
+   "summary": "One Xbox 360 Kinect MEASURED as an instrument. Between 1 and 4 metres its depth output takes exactly 259 values, all listed by a table PrimeSense published; about 1 % of pixels carry 95 % of the noise. One unit only.",
+   "status_words": [
+    "MEASURED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-09-27",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-11-13",
+   "branch": "main",
+   "license": [
+    "MIT"
+   ],
+   "keywords": [
+    "Kinect",
+    "Kinect v1",
+    "Xbox 360 Kinect",
+    "structured light",
+    "depth sensor",
+    "depth quantisation",
+    "sensor noise",
+    "metrology",
+    "PrimeSense",
+    "calibration",
+    "depth camera"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "The Kinect is a depth camera made for the Xbox 360. Point it at a room and every pixel comes back with a distance in millimetres. We took one unit and measured it the way a lab measures an instrument: every claim has the script that produced it, its number and its status.",
+    "The first question was plain. How many different distances can it actually report? If it measured smoothly, the answer would be \"as many as there are millimetres\". It is not. Between 1 and 4 m this unit can report **259** values, and in the software's 0.8-4 m window, **345**. In the standard depth stream, no capture, warm or cold, has produced a value outside one published table."
+   ],
+   "hero": {
+    "src": "brand/hero-kinect-ladder.svg",
+    "alt": "The Kinect depth ladder: the sensor reports only fixed rungs, which get further apart with distance",
+    "caption_md": null,
+    "bytes": 6753,
+    "file": "hero-kinect-ladder.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
+   "zenodo": "https://zenodo.org/records/22984914",
+   "newest_rank": 26
+  }
+ ],
+ "problems": []
+}
