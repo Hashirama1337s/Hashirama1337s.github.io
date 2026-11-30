@@ -464,7 +464,7 @@
    "sealed_line": null,
    "date_published": "2026-11-23",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -487,8 +487,8 @@
    "paper": null,
    "pdfs": [],
    "plain_md": [
-    "A phone line, a Wi-Fi link or a hard drive can all be thought of as a channel: it takes the symbols you send and hands a damaged copy to the other end. The most important number about a channel is its capacity, the most information per symbol that can get through reliably with the best possible code. Simple channels have a formula for it. Channels with memory, where what comes out depends on what you sent a moment before, often do not; for the three here, only ranges were known. We trap the capacity (without feedback) of three such channels, the dicode erasure channel and the erasure and flip versions of the no-two-ones channel, between a proven floor and a proven ceiling. One rule we study, never send two 1s in a row, is used in magnetic recording. Our windows are between 8.1e-13 and 1.2e-4 bits per use wide; the narrowest is less than a trillionth of a bit. The proven ranges we compared with in the literature are a few ten-thousandths to a few hundredths wide. Every ceiling comes with a certificate that a separate program re-checks in seconds, and every floor can be recomputed in about a minute with its rounding error bounded in writing, so you do not have to take our word for it.",
-    "We study three such channels, each at five noise levels:"
+    "**The big question.** A phone line, a Wi-Fi link or a hard drive is a **channel**: it takes the symbols you send and hands a damaged copy to the other end. Its **capacity** (here without feedback) is the most information per symbol that can get through reliably with the best possible code. Simple channels have a formula for it. Channels with **memory**, where what comes out depends on what you sent a moment before, often do not. We take three classic ones, described below the figure.",
+    "**The picture.** Packing a suitcase. How much can it hold with the best packing? Pack it one clever way and count: that is a **floor**, since the best packing holds at least that much. Show that no packing at all can hold more: a **ceiling**. The answer is trapped between them, though nobody knows the best packing. Our floor is one explicit way of choosing what to send, with a proven lower bound on its rate and every rounding error bounded in writing. **Where the picture breaks.** The ceiling does not come from measuring space. It comes from a table of predictions about each output, given the previous few: a theorem says that if no input can beat that table by more than r bits per symbol, the capacity is at most r. We check every case exactly, rounding upward."
    ],
    "hero": {
     "src": "figures/window_widths.svg",
@@ -610,9 +610,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics. He also listed many surfaces that come close, but only as lattice data: a table of how their conics meet one another, with no equation.",
-    "One of those surfaces, with 656 conics, is the real record: all 656 conics are real curves that you could draw, the most known on any real quartic. Degtyarev's theorem leaves the true real maximum somewhere between 656 and 718. For most of his surfaces no equation was known (none found at our search floor, 20-21 November 2026). In 1994 Barth and Bauer had proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.",
-    "**A picture.** Degtyarev's tables are like a floor plan that proves a building exists and says what rooms it has, but gives no street address. We found an address (an equation) for six of the buildings, walked in, and counted every room. **Where the picture breaks.** A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface, the match between our equation and Degtyarev's floor plan is by summary numbers, not room by room."
+    "**The big question.** A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth ones contain **conics**: ellipses, parabolas and hyperbolas lying entirely inside the surface. How many can one surface hold, and how many can be real curves you could draw? In 2024 Alex Degtyarev proved the answer is at most 800, and that the most real conics a real quartic can hold lies between 656 and 718.",
+    "**The picture.** Degtyarev's record surfaces came as floor plans without street addresses. His tables (**lattice data**) list the rooms (the conics) and which rooms connect (how the conics meet one another). That proves the building exists, but with no equation nobody could walk in. We found addresses for six of the buildings, walked in, wrote down every room exactly and proved no room is hidden. **Where the picture breaks.** A surface has no single address: any change of coordinates gives another equation for the same surface. And for the 664 surface our equation matches Degtyarev's plan by summary numbers, not room by room."
    ],
    "hero": {
     "src": "figures/conic-counts.svg",
@@ -672,9 +671,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A quartic surface is everything that satisfies one polynomial equation of degree 4 in three-dimensional space. Some of these smooth curved surfaces contain perfectly straight lines lying in them from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic can hold at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates; it is called Y56. (With complex lines allowed, the record is 64.)",
-    "This atlas writes out everything Y56 carries: all 56 lines in exact coordinates using only whole numbers and $`\\sqrt2`$, its 188 curved conics, its 32 symmetries, and the six different \"real faces\" the same equation shows when \"real\" is read in different ways.",
-    "**A picture.** Think of the dial as a radio tuner: 40 lines are on air at every setting, and 16 more come in at exactly one station. **Where the picture breaks.** The tuner also has special settings of its own: at $`s = 0`$ the surface is the Fermat quartic in disguise (the same surface over the complex numbers; its real points differ), where the line count jumps to 48, and at $`s = 2`$ it pinches at 8 points."
+    "**The big question.** How many straight lines can lie on a curved surface? Take every point in space that satisfies one polynomial equation of degree 4, a **quartic surface**; some smooth ones contain straight lines from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic holds at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates. It is called **Y56**.",
+    "**The picture.** A combination lock. Free one number in Y56's equation and it becomes a dial. Forty lines ride along the whole way. Sixteen more must satisfy three equations in only two unknowns, like three tumblers that line up only at special numbers, so they click into place at one setting, Y56, and vanish together the moment you turn away. **Where the picture breaks.** The dial has a few other special settings, where the line count changes for other reasons; they are listed under \"What we found\"."
    ],
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
@@ -731,9 +729,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "If dark matter is an ultralight particle, it can settle into a ball that its own gravity holds together, with a weak push between the particles. Such balls are discussed as the dense cores at the centres of dark-matter halos. The lowest-energy ball is well understood. The next one up has a single hollow shell inside it: the field changes sign once on the way out. Shelled balls like this are usually unstable.",
-    "In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window of central densities in which the one-shell ball survives every small shake ([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). We found no earlier proof of this at any point of the window (search of arXiv to 16 November, INSPIRE and Zenodo to 17-18 November 2026).",
-    "**The idea in one picture.** A spinning top with a pendulum hanging from it: both wobble, but one wobble carries negative energy, so the two cannot feed each other until their frequencies meet. **Where the picture breaks.** Here the \"wobbles\" are infinitely many field modes coupled through gravity, and the counting has to be done for every shape at once."
+    "**The big question.** If dark matter (the unseen mass that holds galaxies together) is an ultralight particle, it can settle into a ball held together by its own gravity, with a weak push between the particles, a candidate for the dense cores of dark-matter halos. The next ball up from the simplest has a hollow shell inside (its field changes sign once on the way out), and shelled balls are usually unstable. Can one survive every small shake?",
+    "**The picture.** A hotel with a \"no vacancy\" sign. A shake can only grow if it finds a free room: a \"downhill\" direction of the ball's energy. There are only a few rooms. Some wobbles that do not grow carry negative energy, and by a known counting rule each takes two rooms. If the wobbles fill every room, no shake can grow. **Where the picture breaks.** Shakes come in infinitely many shapes, so the rooms are counted shape by shape, and only small shakes are covered."
    ],
    "hero": {
     "src": "figures/band-map.svg",
@@ -793,9 +790,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the starting push decides its fate: it becomes a black hole or it flies apart. Exactly on the dividing line sits a special collapse that keeps its shape while it shrinks, the **Evans-Coleman critical solution**. In earlier work we proved that it exists and that it has exactly one way to fall ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)).",
-    "That proof used Einstein's gravity alone, with no Planck's constant ħ. In the real world, quantum fields live on the collapsing ball and add a small extra stress. Most of that stress depends on the quantum state the fields are in, which nobody knows here. One piece does not. It is fixed by the shape of spacetime alone, and it grows slowly but without limit as the collapse goes on.",
-    "**The idea in one picture.** A fingerprint pressed onto a shrinking balloon: every quantum field uses the same finger and only presses harder or softer. **Where the picture breaks.** The finger also depends on a quantum state, which we assume is itself self-similar. Nobody has proved that such a state exists on this background."
+    "**The big question.** When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the starting push decides whether it becomes a black hole or flies apart. On the dividing line sits a collapse that keeps its shape while it shrinks, the **Evans-Coleman critical solution**, which our earlier work proved exists ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)) using Einstein's gravity alone. Quantum fields add a small extra push. Which way does it push?",
+    "**The picture.** A tide table and a storm surge. The water at a harbour wall is the tide, fixed by the Moon and Sun and printable a year ahead, plus a surge that depends on the weather. The quantum push splits the same way: one part depends on the fields' quantum state (the weather), unknown here; the other is fixed by the shape of spacetime alone (the tide). We computed the tide. **Where the picture breaks.** This \"tide\" never ebbs: it grows slowly but without limit as the collapse goes on. And we assume the weather shrinks in step with the ball (a self-similar quantum state), which nobody has proved exists."
    ],
    "hero": {
     "src": "figures/bach-profile.svg",
@@ -853,9 +849,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A black hole is not perfectly black. Stephen Hawking showed in 1974 that it glows faintly, and slowly evaporates. Our work is about the bookkeeping of that glow, counted in **entropy**: a measure of how many hidden ways a thing can be arranged, the physicist's word for missing information.",
-    "A black hole has an entropy fixed by the area of its surface. As it shrinks, that entropy goes down; the radiation it sends out carries entropy away, and the radiation's entropy goes up faster. How much faster is one number, β: for every unit of entropy the black hole loses, the radiation carries about 1.4847 units.",
-    "**The idea in one picture.** Two bank accounts: the black hole's entropy and the radiation's. Every withdrawal from the first deposits 1.4847 times as much into the second, so the two balances cross at a fixed fraction of the black hole's life. **Where the picture breaks.** The radiation's \"deposit\" is coarse-grained entropy, which ignores the quantum links between the radiation and the hole. Whether the true (fine-grained) entropy really turns around at the Page time, the information paradox, is a question about quantum gravity that this work does not touch."
+    "**The big question.** A black hole is not perfectly black: Stephen Hawking showed in 1974 that it glows faintly and slowly evaporates. If quantum theory is right that information is never destroyed, what fell in must start coming back out. Don Page pinned down the moment: when the glow holds more **entropy** (a count of hidden arrangements, the physicist's measure of missing information) than the black hole has left. That is the **Page time**, when a black hole stops being a one-way door. When does it come?",
+    "**The picture.** An hourglass whose sand fluffs up as it lands. The top bulb holds the black hole's entropy, the bottom the glow's. Every grain that leaves the top takes about 1.4847 grains' worth of room at the bottom, so the bottom pile overtakes the top at a fixed moment. That ratio, β, sets the clock. **Where the picture breaks.** The sand runs faster as the top empties (a black hole gets hotter as it shrinks), so at the crossing, 53.81% of the way through its life, the hole still has 77% of its mass. And the bottom pile counts the glow on its own, ignoring its quantum links to the hole, so whether information really comes out then is not touched here."
    ],
    "hero": {
     "src": "figures/page-time.svg",
@@ -1032,9 +1027,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A K3 surface is a four-dimensional shape that carries a perfectly balanced geometry, a Ricci-flat metric. Yau proved in 1978 that this geometry exists, but nobody can write it down by a formula.",
-    "The Kummer construction gets close by hand. Take a flat four-dimensional torus built on a very symmetric grid (the Hurwitz lattice), fold it in half, and smooth each of the 16 sharp corner points with a small, known bubble of size a (an Eguchi-Hanson metric). Since 1990 it has been known that the perfect geometry is close to the glued one \"if a is small enough\". How small, and how close, was never computed.",
-    "**The idea in one picture.** A tailor's suit and a perfect fit. Earlier work proved that the suit fits well when the bubbles are small. We give the measurement, with a guarantee, for every bubble size up to 0.03. **Where the picture breaks.** The fit is checked at every point and in every direction at once, and the guarantee comes from a proof, not from measuring."
+    "**The big question.** A K3 surface is a four-dimensional shape that can carry a perfectly balanced geometry, a **Ricci-flat metric** (a space that solves Einstein's equations with nothing in it, with no time direction). Yau proved in 1978 that it exists, but nobody can write it down. How close can we get by hand, and can we prove how close?",
+    "**The picture.** A fitted sheet on a mattress. The hand-built version (the **Kummer construction**) folds a flat four-dimensional doughnut in half, leaving 16 sharp corners, and sews a small, known rounded pocket of size a (an Eguchi-Hanson \"bubble\") into each. That glued geometry is the sheet; the perfect one is the mattress. Since 1990 (Kobayashi) the sheet has been known to fit \"if the pockets are small enough\". **Where the picture breaks.** This mattress cannot be measured, only proved to exist. So the fit is proved: the sheet is bent into the mattress step by step under control (the continuity method), at every point and in every direction."
    ],
    "hero": {
     "src": "figures/closeness-bound.svg",
@@ -1092,8 +1086,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "The Chen-LeBrun-Weber (CLW) metric is a special shape of a four-dimensional space: an Einstein metric, the kind of geometry that solves Einstein's equations in empty space with a cosmological constant (a curved space with no time direction). It lives on the manifold $`\\mathbb{CP}^2\\#2\\overline{\\mathbb{CP}^2}`$. Its existence was proved in 2008, but nobody can write it down by a formula.",
-    "We computed a very accurate approximate version of it on a computer. Then we used interval-style arithmetic (every number carries a guaranteed error bar) to prove that the true metric sits within a tiny, explicit distance of our computed one. At every point, the two metrics differ by a factor of at most $`1 \\pm 5.504\\times10^{-8}`$ (about 5.5 parts in 100 million). This proof assumes several published results that we cite (listed in Section 7 of the paper). One of them, the one that names the metric as CLW, is a preprint. An earlier caveat about one boundary-condition step was withdrawn on 2026-11-17 (Section 7, item 5 of the paper)."
+    "**The big question.** Some shapes of space solve Einstein's equations exactly. The **Chen-LeBrun-Weber (CLW) metric** is one: a curved four-dimensional space with no time direction and a built-in curvature constant Λ. Its existence was proved in 2008, but nobody can write it down. Can we say, with proof, where it is?",
+    "**The picture.** A spirit level on a picture frame. You hang the frame by eye and the bubble sits a hair off centre. Because the bubble moves steadily with the tilt, its offset tells you how far the frame is from level. Our computed shape is the frame, how badly it misses its equation is the offset, and the true CLW metric is \"level\". **Where the picture breaks.** The offset is checked all over a four-dimensional space, patch by patch, and the steadiness is proved, not assumed: one number, x, must stay below 1 (it is 0.18)."
    ],
    "hero": {
     "src": "figures/checked-patch-by-patch.svg",
@@ -1151,8 +1145,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Holography is a way of modelling a hot plasma with a black hole in one extra dimension (here a flat \"black brane\" in anti-de Sitter space, a curved space-time that acts like a box with a boundary). Stir such a plasma gently, with long, slow ripples, and it flows like a fluid. Physicists write that fluid behaviour as a series: one term per power of the ripple's wavenumber (how tightly packed the ripples are).",
-    "Like many series, this one only converges up to some size of wavenumber. Past that size, adding terms no longer helps. In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what sets the size: a point where the slow fluid ripple collides with one of the plasma's other, faster-decaying ripples. For a plasma in our 3 + 1 dimensional world (d = 4) they located that point; for d = 3 it was located in 2022."
+    "**The big question.** Holography models a hot plasma with a black hole in one extra dimension (here a \"black brane\", a black hole stretched flat into a sheet, in anti-de Sitter space, a curved space-time that acts like a box). Stir the plasma gently and it flows like a fluid. Physicists write that flow as a series, one term per power of the wavenumber (how tightly packed the ripples are). How far can that series be trusted?",
+    "**The picture.** A goat tethered to a stake. The rope must stop short of the nearest bramble bush in any direction, or the goat gets tangled, so it grazes a circle; a bush off to the side of the path still limits how far along the path it gets. The series is the goat, zero wavenumber the stake, and the bush a trouble spot at a *complex* wavenumber (a + bi, where i times i is -1), off the line of real wavenumbers. **Where the picture breaks.** \"The circle ends at the nearest trouble spot\" is a theorem about series, not rope; and we checked that ours is the nearest only at a few dimensions."
    ],
    "hero": {
     "src": "figures/c0-track.svg",
@@ -1212,8 +1206,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Many black-hole questions are hard to solve exactly in our four dimensions. They become simple when the number of dimensions is very large. The price is that every answer comes as an endless list of corrections, one per power of 1/D.",
-    "A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up."
+    "**The big question.** A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up. At exactly what length does the trouble start? That one number is the **Gregory-Laflamme threshold**.",
+    "**The picture.** A thin stream of water from a tap, which beads into drops once it is long enough. **Where the picture breaks.** There is no water and no surface tension here, only the geometry of space and time, and we compute only the point where the trouble *starts*, not what happens after."
    ],
    "hero": {
     "src": "figures/blind-test.svg",
@@ -1276,8 +1270,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Number theorists study **L-functions**: functions built from whole numbers, the best known being the Riemann zeta function 1 + 1/2^s + 1/3^s + 1/4^s + ... . The places where such a function equals zero, its **zeros**, are where the famous questions live. The Riemann hypothesis, and its \"generalised\" version for other L-functions, are statements about where those zeros sit.",
-    "Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is known that Λ ≥ 0, and classical theory gives Λ ≤ 1/2 for free. The generalised Riemann hypothesis for that L-function says Λ ≤ 0."
+    "**The big question.** Number theorists study **L-functions**, built from whole numbers (the Riemann zeta function is one), and above all where they equal zero. Each one has a **heat dial**: turning it up smooths the function and herds its zeros onto one line. How far must the dial turn before every zero is on the line? We prove new upper limits for two L-functions of **degree 2**, one family up from zeta.",
+    "**The picture.** A storm warning calls the fishing boats back to the harbour wall. A rule (de Bruijn, 1950) says how long the stragglers can take: the farther out the farthest boat might be, the longer the wait, and from the outermost buoy that means a dial setting of 1/2. Instead of waiting, we look once: partway through, a computer sails round an outer strip of sea watching a needle that would spin once for every boat inside. It never spins, and a written estimate covers the strip's endless far end. With the farthest boat now closer in, the countdown restarts shorter. **Where the picture breaks.** The boats are zeros on a flat map of numbers, the wall is a straight line on that map, and the rule is a proven worst case, not any zero's course."
    ],
    "hero": {
     "src": "figures/heat-dial-ceiling.svg",
@@ -1338,8 +1332,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "One of Ramanujan's tools was the theta function φ(q) = 1 + 2q + 2q⁴ + 2q⁹ + 2q¹⁶ + ... , a sum of q raised to the square numbers. On page 206 of his \"lost notebook\" he wrote that φ at one special point (it comes from q = e^(-π/√7)) equals a simple factor times **1 plus three further pieces**, and he left the three pieces blank. **Rebák filled them in in 2023**, with cosines of angles that are multiples of π/7. The credit for that step, and for correcting Ramanujan's exponent, is his.",
-    "The same split exists for every odd prime p, with 1 plus (p-1)/2 pieces. For p = 7 that gives Ramanujan's three. We found explicit formulas for the pieces at p = 11 and p = 13, computed them for every prime below 100, and proved rules that govern all of them. (The pieces as *functions*, before one plugs in the special point, were studied for every prime by Gallouin in 2026. Our results are about the *numbers* one gets at the special point.)"
+    "**The big question.** On page 206 of his \"lost notebook\", Ramanujan wrote that his theta function, at one special point, equals a simple factor times **1 plus three further pieces**, and left the three pieces blank. **Rebák filled them in in 2023** and corrected Ramanujan's exponent; that credit is his. The same split exists for every odd prime p, with (p-1)/2 pieces. What are the pieces at other primes, and what rules do they obey?",
+    "**The picture.** A pinwheel. Its blades point different ways, but one click of rotation carries each blade to the next, and enough clicks visit them all. Ramanujan's pieces behave the same way: one symmetry rule (a **Galois** rule) carries the first piece to every other. **Where the picture breaks.** The click is not a turn in space. It swaps numbers that no equation with whole-number coefficients can tell apart, the way √2 and -√2 both solve x² = 2, and a piece can have more such twins than there are blades."
    ],
    "hero": {
     "src": "figures/norms-mod8.svg",
@@ -1400,8 +1394,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "In 1982 a group in Florence drove a CO2 laser into chaos by periodically modulating its cavity losses: wobbling how much light leaks out of it. Lasers of this kind (class-B lasers) are described by two equations, one for the light intensity and one for the population inversion (the stock of excited molecules ready to emit). A 2025 review by Oppo writes them, with the wobble, as its Eq. (27), and studies them by simulation.",
-    "As far as we could find, nobody had proved that these equations have chaotic dynamics. This repository proves it at the review's own parameters. Inside the laser's possible states there is a set of motions that is provably chaotic: it carries infinitely many periodic orbits and positive topological entropy."
+    "**The big question.** In 1982 a group in Florence drove a CO2 laser into chaos by wobbling, over and over, how much light leaks out of it. Two equations describe such a laser: one for the light, one for the stock of excited molecules ready to emit. A 2025 review by Oppo writes them as its Eq. (27) and studies them by simulation. Do the equations themselves contain chaos?",
+    "**The picture.** A model railway laid out as a figure-eight: a short loop and a long loop, joined at one junction. Write down any endless timetable of \"short\" and \"long\", and some train runs exactly that. Here the track is 24 tiny boxes of laser states, and each wobble moves a train on one box. Each piece of track is a proved fact: one wobble stretches each box right across the next, overhanging both ends. **Where the picture breaks.** Nobody switches the track: where a train starts fixes its whole timetable, and the proof shows only that some starting state fits each timetable. And a train set down at any of the 25 places we tried ends up, in simulation, circling a different track altogether."
    ],
    "hero": {
     "src": "figures/laser-proof-boxes-and-rhythm.svg",
@@ -1455,8 +1449,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004, \"Wave packets from the spectrum\") ask: can you build a lattice of qubits, the basic units of quantum information, out of nothing but a random list of energies? Their method works step by step. At each step it splits off the one qubit that interacts least with everything else, using a grid search over the qubit's energy followed by local optimisation. They published their code as a notebook.",
-    "We asked a narrow question about one part of that work: how close does the search get to the best split under its own selection rule? To answer it we wrote a solver that finds the best split for the kind of qubit their code builds and returns a **mathematical certificate** that nothing better exists in that search, so nobody has to trust our code. A second solver, written separately, agrees with it. Then we ran the authors' notebook, unchanged, on the exact random matrix behind their paper (10.7 hours, all ten splits)."
+    "**The big question.** Can you build a lattice of qubits, the basic units of quantum information, out of nothing but a random list of energies? Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004) showed a way: at each step, a fast search splits off the qubit that interacts least with everything else. We asked: how close does that search get to the best split under its own rule?",
+    "**The picture.** A school dance. With the qubit's energy fixed, a split pairs up the energy levels like students paired by a fixed height gap, and the score measures how far the gaps stray from that gap. There are far too many pairings to try, so we prove which is best. The key fact is Edmonds' (1965): any group with an odd number of students must send someone outside the group for a partner. Facts like that add up to a guaranteed floor under the score, a **certificate**; when our pairing reaches it, nothing better exists. **Where the picture breaks.** The students are energy levels, and the gap itself must be chosen too, with the same certified care."
    ],
    "hero": {
     "src": "figures/gap_per_split.svg",
@@ -1523,8 +1517,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A quantum system is described by its **Hamiltonian**: the list of its energy levels (its **spectrum**) and how they are arranged. Nothing in that description says \"this is part A and that is part B\". **Quantum mereology** asks whether the Hamiltonian alone singles out a split into subsystems. A widely used rule is **minimal interaction**: choose the split whose parts interact the least.",
-    "That rule has many local winners: splits that cannot be improved by any small change. We call them **stable** here; the paper says \"local optima\". In symplectic geometry (a branch of geometry whose language the paper uses), the interaction cost is smallest exactly where a related quantity, the squared size of a \"moment map\", is largest (both terms are in \"Words you will meet\"). So the question becomes: where are the local maxima of that quantity?"
+    "**The big question.** A quantum system does not come with labelled parts: its description never says \"this is part A and that is part B\". A widely used rule picks the split whose parts interact least, but it has many local winners, splits that no small change can improve. We call them **stable**. Which splits are stable?",
+    "**The picture.** A hotel with three floors and three wings has nine rooms. Split a 9-level system into two 3-level parts and give each energy a room: its floor is the state of the first part, its wing the state of the second. Now ask an accountant to explain the energies as simply as possible, as a surcharge per floor plus a surcharge per wing. Our test: the split is stable **exactly when that best fit ranks the rooms in the same order as the energies**. Some orders no surcharges can ever produce, and three inequalities that add up to \"something < itself\" prove it. **Where the picture breaks.** Quantum states can be mixed together, not just handed rooms; a known result of Biliotti, with a one-line consequence in the paper, shows every stable split is a room assignment once each part's own states are suitably mixed."
    ],
    "hero": {
     "src": "figures/grids_3x3.svg",
@@ -1583,8 +1577,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Yoshisuke Ueda, at Kyoto University, studied a spring with a cubic restoring force and a little friction, pushed back and forth once every 2π units of time. Written out, it is x'' + 0.05 x' + x^3 = 7.5 cos t. It became one of the founding examples of chaos. Ueda's own account calls this setting the \"representative\" Ueda chaotic attractor.",
-    "For decades it was called chaotic on the strength of pictures and simulations. As far as we could find, nobody had proved it. The usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small friction do not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced damped pendulum."
+    "**The big question.** Yoshisuke Ueda, at Kyoto University, studied a spring that stiffens as it stretches, with a little friction, pushed back and forth once every 2π units of time: x'' + 0.05 x' + x^3 = 7.5 cos t. His own account calls this setting the \"representative\" Ueda chaotic attractor (the shape long simulations settle onto), one of the founding examples of chaos. Does the equation provably contain chaos?",
+    "**The picture.** Kneading dough, one fold per push. A baker stretches the dough long and lays it back across itself, so crumbs that start side by side end up on completely different routes. Here the dough is the set of possible states of the spring (where it is and how fast it moves), and each push of the forcing is one fold. We proved that one push stretches each of five thin boxes of states right across the next one on a route map, overhanging both ends: from the home box, stay home for one push or go round a five-push loop. So every route through the map is followed by a real motion. **Where the picture breaks.** A baker mixes all the dough; we prove the stretching only for five thin boxes. The theorem says nothing about most starting points, what a typical simulation settles into, or how fast nearby states separate (no Lyapunov exponents)."
    ],
    "hero": {
     "src": "figures/ueda-proof-boxes-on-attractor.svg",
@@ -1645,8 +1639,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Wi-Fi often has dead zones: behind a wall, around a corner. A reconfigurable intelligent surface (RIS) is a flat panel of small cells that can each flip the radio wave they reflect. Set the right pattern of flips and the panel steers Wi-Fi into the dead zone, with no radio or amplifier of its own.",
-    "The problem we started from was named in the PARISO paper (Sekharan et al. 2026): a cell's switched phase drifts between the 2.4, 5 and 6 GHz Wi-Fi bands, so a pattern that works in one band fails in another. We designed one cell whose one switch state serves 2.4-2.4835 GHz and the full 5.15-7.125 GHz span. We did not find a published reflecting cell that covers both with one shared bit; a transmitting two-layer cell that does (Guo et al. 2024) is listed in TECHNICAL.md; \"not found\" is not proof."
+    "**The big question.** Wi-Fi has dead zones, behind a wall or round a corner. A reconfigurable intelligent surface (RIS) is a flat panel of small cells, each able to flip the radio wave it reflects; the right pattern of flips steers Wi-Fi into the dead zone, with no radio or amplifier of its own. Can one cell, with one switch, do this in the 2.4, 5 and 6 GHz Wi-Fi bands at once?",
+    "**The picture.** A stadium card stunt. Each fan holds a card with a different colour on each side; flip the right cards and the stand shows a picture. Each cell is such a card, and the pattern of flips decides where the reflected wave goes. The hard part: the two sides must still look different when the floodlights change colour, because the same card has to work in all three bands. **Where the picture breaks.** A radio \"colour\" is a frequency, a flip is a half-wave shift, and a small part of each reflection does not flip at all (a \"leak\" towards the mirror direction)."
    ],
    "hero": {
     "src": "figures/loss_by_angle.svg",
@@ -1704,8 +1698,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. Three equations describe it, and in simulations its polarity reverses at irregular, apparently random moments.",
-    "Since Ito's numerical study of 1980 the model has been called chaotic, and it is used as a stock chaotic system in hundreds of papers. Its relatives have been proved chaotic: the Lorenz equations, and the Rössler equations (in 1997), among others. As far as we could find, Rikitake's dynamo never was. This repository proves it for three parameter settings."
+    "**The big question.** A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. In simulations its polarity reverses at irregular, apparently random moments. Is that truly chaos?",
+    "**The picture.** A telegraph that can tap out any message. Its alphabet has two letters, \"flip\" (the next loop of the motion reverses the polarity) and \"keep\", and one spelling rule: never two keeps in a row. For every endless message spelled this way, a real motion of the dynamo taps it out. Each letter rests on a proved fact about two thin boxes of states, one for each letter: one loop stretches each box right across the boxes it may lead to, overhanging both ends. **Where the picture breaks.** Nobody taps the key: the starting state fixes the whole message, and the proof shows only that some starting state taps out each allowed message. The spelling rule limits only the messages these two boxes can prove; simulated runs often keep the polarity several loops in a row. And the proof says nothing about most starting points, what a typical simulation settles into, or how fast nearby states separate (no Lyapunov exponents)."
    ],
    "hero": {
     "src": "figures/rikitake-polarity-flips.svg",
@@ -1763,8 +1757,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Most solids you know have faces that touch only a few others. A cube's top face never touches its bottom. Only two polyhedra are known in which **every** face shares exactly one edge with every other face: the tetrahedron, with 4 triangles, and Szilassi's polyhedron (1977), a ring-shaped solid, like a lumpy bagel, made of 7 hexagons. (If some pairs of faces may share two edges, two eight-faced examples are also known: Mizhaev 2020 and Röst and Vígh 2026.)",
-    "Szilassi's hexagons are mostly dented: they have corners that point inwards. In 2009 Grünbaum and Szilassi conjectured that every ring-shaped polyhedron built only from hexagons has at least six dented faces. **Part A** settles the seven-hexagon case for rings in which no two faces are \"overarching\", that is, no two faces meet in more than one place. This is a separate condition from each face sharing an edge with every other; for seven hexagons the two pick out the same rings (see \"Some words\" below). The search covers every possible shape of that kind, not just Szilassi's model. Every one has exactly one un-dented face: never two, never none."
+    "**The big question.** Can a solid have every face share exactly one edge with every other face? A cube cannot: its top never touches its bottom. Only two are known: the tetrahedron (4 triangles) and Szilassi's polyhedron (1977), a lumpy ring of 7 hexagons. The next possible one would have 12 faces, and whether it exists has been open since the 1970s.",
+    "**The picture.** Proving a sudoku has no solution, and handing in your working: not every filling tried, but a chain of deductions ending in a contradiction that anyone can mark line by line. Here the squares are yes/no facts about the shape (which side of each face's plane each corner lies on), and the rules say faces may not cross. A **SAT solver**, a program that hunts for a filling that obeys every rule, does the deducing; a separate small program marks its working. **Where the picture breaks.** Sudoku rules are exact. Ours are conditions every real solid must meet, written by us as code, so the proof is only as good as that translation. We tested it against exact geometry and, for Part A, wrote it twice, independently. Extra fillings would be harmless (they might not be real shapes); \"no filling\" is the answer that counts."
    ],
    "hero": {
     "src": "figures/szilassi-polyhedron.svg",
@@ -1824,8 +1818,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Take N equal coins and a tray of a fixed shape. Make the coins as large as possible without overlapping each other or the edge. Proofs of the best answer exist only for some small or special N (for the equilateral triangle: N <= 15 and the triangular numbers, and N = 16 in this repository), so mathematicians keep a public scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).",
-    "We searched with a computer and found packings that beat 6,071 entries across 21 of those tables. Then others moved the frontier: by 2026-10-18 others had published better packings for 1,974 of them (sometimes a packing with more circles, minus the extras) and tied 34. We no longer claim those 2,008; each one, with its source, is listed in [SUPERSEDED.csv](SUPERSEDED.csv). That leaves **4,063** still best-known on that date."
+    "**The big question.** Take N equal coins and a tray of a fixed shape. How large can the coins be without overlapping each other or the edge? The best answer is proved only for some small or special N, so mathematicians keep a public scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).",
+    "**The picture.** A speedrun leaderboard. A record goes up with a replay, two moderators check it, later runners beat some records, and an honest board keeps the beaten ones listed with who beat them. Our replay is a **certificate**: the radius plus the centre of every circle. Our moderators are two separately written programs that judge it with exact arithmetic (fractions, whole numbers, or guaranteed bounds for curved walls), so rounding cannot fool them. **Where the picture breaks.** A run is scored by time, a packing by the size of its circles. And proving that no better packing exists at all is a different kind of work from setting a record."
    ],
    "hero": {
     "src": "figures/packing_gallery.svg",
@@ -1883,8 +1877,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "The Kinect is a depth camera made for the Xbox 360. Point it at a room and every pixel comes back with a distance in millimetres. We took one unit and measured it the way a lab measures an instrument: every claim has the script that produced it, its number and its status.",
-    "The first question was plain. How many different distances can it actually report? If it measured smoothly, the answer would be \"as many as there are millimetres\". It is not. Between 1 and 4 m this unit can report **259** values, and in the software's 0.8-4 m window, **345**. In the standard depth stream, no capture, warm or cold, has produced a value outside one published table."
+    "**The big question.** The Kinect is a depth camera made for the Xbox 360: every pixel comes back with a distance in millimetres. We measured one unit the way a lab measures an instrument, starting with a plain question. How many different distances can it actually report?",
+    "**The picture.** The thumb-jump trick. Hold up a thumb and wink one eye, then the other: a near thumb jumps a lot against the background, a far one only a little. The Kinect judges distance the same way, from how far its projected infrared dots shift sideways, but it counts the shift in whole steps of an eighth of a pixel. So near distances come out fine and far ones coarse: the allowed distances, the rungs below, are about 3 mm apart at 1 m and 26 mm apart at 3 m. **Where the picture breaks.** The Kinect compares its dots with a stored picture of the pattern, not with a second eye. And noise can make a pixel hop to the next rung."
    ],
    "hero": {
     "src": "brand/hero-kinect-ladder.svg",
