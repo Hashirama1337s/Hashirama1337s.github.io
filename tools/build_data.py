@@ -122,7 +122,8 @@ def parse_profile():
     m = re.search(r"^\*\*(.+?)\*\*\s*\n(.+?)\n\n", head, re.M | re.S)
     lab["statement_md"] = " ".join(m.group(1).split())
     lab["statement_more_md"] = " ".join(m.group(2).split())
-    lab["licence_line_md"] = re.search(r"^Moki & Julio · .+$", head, re.M).group(0)
+    # its own line, or the tail of the "Website" line since the profile linked the site
+    lab["licence_line_md"] = re.search(r"(?:^|· )(Moki & Julio · .+)$", head, re.M).group(1)
     lab["doors_caption_md"] = re.sub(r"<[^>]+>", "", re.search(r"<sub>(.+?)</sub>", head).group(1))
     lab["doors"] = []
     for slug, svg, alt in re.findall(r'href="#user-content-([a-z0-9-]+)"><img src="(brand/door-[a-z]+\.svg)"[^>]*alt="([^"]+)"', head):
@@ -260,8 +261,10 @@ def repo_record(name, llms, hooks, door_of_map, order_row, order_index):
     for k in list(cff.get("keywords") or []) + list(zen.get("keywords") or []):
         if k.lower() not in {x.lower() for x in kws}:
             kws.append(k)
-    papers = [p for p in ("paper.md", "PAPER.md", "NOTE.md") if (d / p).exists()]
-    pdfs = sorted(str(p.relative_to(d)).replace("\\", "/") for p in d.rglob("*.pdf") if ".git" not in p.parts)
+    names = set(git(d, "ls-files").splitlines())  # exact, case-sensitive names as GitHub serves them
+    papers = [p for p in ("paper.md", "PAPER.md", "NOTE.md") if p in names]
+    # the typeset paper (tools/make_pdf.py in each repository); only a committed paper.pdf counts
+    pdfs = ["paper.pdf"] if "paper.pdf" in names else []
     llm = llms.get(name, "")
     words = status_words(llm) or status_words(re.sub(r"`", "", claim))
     sealed = re.search(r"((?:\d+|[A-Z][a-z]+(?:-[a-z]+)?) sealed tests?[^.]*\.)", llm)

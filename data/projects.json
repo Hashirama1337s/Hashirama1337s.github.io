@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "156eca9 2026-11-29",
+ "profile_commit": "5e58615 2026-11-29",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous bounds with replayable certificates, and finite steps checked in Lean.",
@@ -274,7 +274,7 @@
    "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
    "date_published": "2026-11-30",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -297,7 +297,9 @@
     "conductor 11"
    ],
    "paper": "NOTE.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Number theorists study **L-functions**: functions built from whole numbers. The places where such a function equals zero, its **zeros**, are where the famous questions live. One of the most studied L-functions belongs to the **elliptic curve** y² + y = x³ − x² − 10x − 20, the curve 11a1, of the smallest possible \"conductor\" (11); its two isogenous companions share this L-function.",
     "Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is known that Λ ≥ 0 (Dobner 2020), and classical theory gives Λ ≤ 1/2 for free. As far as our dated search found (below), numbers below 1/2 were known only for \"degree 1\" L-functions (the Riemann zeta function and, since October 2026, real Dirichlet characters) and, in our own earlier record, for two weight-1 modular forms.",
@@ -337,7 +339,7 @@
    "sealed_line": "20 sealed tests: 9 HOLD, 11 FAILED.",
    "date_published": "2026-11-29",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -358,7 +360,9 @@
     "rigorous numerics"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Stand on a mountain pass. To the left and right the ground rises; in front and behind it falls away. That falling direction is what makes the spot a pass and not the bottom of a valley, and a pass has exactly one of them.",
     "Physicists who study the quantum behaviour of a universe like ours, one with a positive cosmological constant, add up contributions from all possible closed shapes of space and (imaginary) time. A few special shapes dominate the bookkeeping: the balance points, called saddles or instantons. The round four-sphere is one. In 1978 Don Page found another, lumpier one. For each saddle the first question is the mountain-pass question: **in how many independent ways can the shape be deformed so that it slides downhill?** The answer is not a detail. In the published formalism of Shi and Turiaci it decides whether the saddle's contribution to the sum is a positive number, a negative number or an imaginary one."
@@ -397,7 +401,7 @@
    "sealed_line": "Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID.",
    "date_published": "2026-11-28",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -419,7 +423,9 @@
     "information theory"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A channel takes the symbols you send and hands a damaged version to the receiver. Its capacity C is the most information per symbol that can get through reliably. For channels with memory, where what comes out depends on what you sent before, C is usually unknown, and people prove ceilings: C is at most this much.",
     "A standard way to get a ceiling is a prediction table. The table guesses each output symbol from the previous k output symbols (k is the **order**). Think of a toll road: every round trip the sender can drive through the graph of recent inputs pays an average toll set by the table, and the ceiling is the dearest round trip. The best table of order k makes several round trips cost exactly the same, and \"these trips cost the same\" is a polynomial equation. That is why, for the channels here with rational noise levels, the best order-k ceiling, which we call $`U_k`$, is not just a decimal: $`2^{-U_k}`$ is the root of a polynomial with whole-number coefficients (Theorem A below; a proof draft)."
@@ -514,7 +520,7 @@
    "sealed_line": null,
    "date_published": "2026-11-22",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -536,8 +542,10 @@
     "interval arithmetic",
     "rigorous numerics"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A box holds one ball, black or white. You drop a ball in, and one of the two balls inside falls out at random. Someone watching the balls fall out tries to read your message. The capacity C is the most bits per drop you can get across. Nobody knows its exact value.",
     "We give a number that C cannot be below (the floor) and a number that C cannot be above (the ceiling). The floor is the performance of one explicit recipe for choosing balls, with every rounding error of the computation bounded. The ceiling is a table of predictions about the falling balls; a theorem from 2019 and 2023 work says that if no input can surprise the table by more than r bits per drop, then C is at most r, and we check every case in exact arithmetic, rounding upward."
@@ -574,7 +582,7 @@
    "sealed_line": null,
    "date_published": "2026-11-21",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -593,8 +601,10 @@
     "computer algebra",
     "Lean 4"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A quartic surface is the set of points in space that satisfy one polynomial equation of degree 4. Some smooth quartic surfaces contain conics: ellipses, parabolas and hyperbolas lying entirely inside the surface. In 2024 Alex Degtyarev proved that a smooth quartic holds at most 800 conics. He also listed many surfaces that come close, but only as lattice data: a table of how their conics meet one another, with no equation.",
     "One of those surfaces, with 656 conics, is the real record: all 656 conics are real curves that you could draw, the most known on any real quartic. Degtyarev's theorem leaves the true real maximum somewhere between 656 and 718. For most of his surfaces no equation was known (none found at our search floor, 20-21 November 2026). In 1994 Barth and Bauer had proved that quartics with 16 disjoint conics exist, and wrote that they did not find their equations.",
@@ -632,7 +642,7 @@
    "sealed_line": null,
    "date_published": "2026-11-20",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -652,8 +662,10 @@
     "Mathlib",
     "computer algebra"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A quartic surface is everything that satisfies one polynomial equation of degree 4 in three-dimensional space. Some of these smooth curved surfaces contain perfectly straight lines lying in them from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic can hold at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates; it is called Y56. (With complex lines allowed, the record is 64.)",
     "This atlas writes out everything Y56 carries: all 56 lines in exact coordinates using only whole numbers and $`\\sqrt2`$, its 188 curved conics, its 32 symmetries, and the six different \"real faces\" the same equation shows when \"real\" is read in different ways.",
@@ -685,7 +697,7 @@
    "sealed_line": null,
    "date_published": "2026-11-19",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -708,8 +720,10 @@
     "convexity cover",
     "Newton-Kantorovich"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "If dark matter is an ultralight particle, it can settle into a ball that its own gravity holds together, with a weak push between the particles. Such balls are discussed as the dense cores at the centres of dark-matter halos. The lowest-energy ball is well understood. The next one up has a single hollow shell inside it: the field changes sign once on the way out. Shelled balls like this are usually unstable.",
     "In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window of central densities in which the one-shell ball survives every small shake ([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). We found no earlier proof of this at any point of the window (search of arXiv to 16 November, INSPIRE and Zenodo to 17-18 November 2026).",
@@ -748,7 +762,7 @@
    "sealed_line": "5 sealed tests listed: 1 HOLD, 4 FAILED by item.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -768,7 +782,9 @@
     "general relativity"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the starting push decides its fate: it becomes a black hole or it flies apart. Exactly on the dividing line sits a special collapse that keeps its shape while it shrinks, the **Evans-Coleman critical solution**. In earlier work we proved that it exists and that it has exactly one way to fall ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)).",
     "That proof used Einstein's gravity alone, with no Planck's constant ħ. In the real world, quantum fields live on the collapsing ball and add a small extra stress. Most of that stress depends on the quantum state the fields are in, which nobody knows here. One piece does not. It is fixed by the shape of spacetime alone, and it grows slowly but without limit as the collapse goes on.",
@@ -806,7 +822,7 @@
    "sealed_line": "2 sealed tests listed, 1 FAILED.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -825,7 +841,9 @@
     "general relativity"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A black hole is not perfectly black. Stephen Hawking showed in 1974 that it glows faintly, and slowly evaporates. Our work is about the bookkeeping of that glow, counted in **entropy**: a measure of how many hidden ways a thing can be arranged, the physicist's word for missing information.",
     "A black hole has an entropy fixed by the area of its surface. As it shrinks, that entropy goes down; the radiation it sends out carries entropy away, and the radiation's entropy goes up faster. How much faster is one number, β: for every unit of entropy the black hole loses, the radiation carries about 1.4847 units.",
@@ -863,7 +881,7 @@
    "sealed_line": "9 sealed tests listed, 3 FAILED, 2 VOID.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -882,7 +900,9 @@
     "general relativity"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "When radiation (a gas of light) collapses under its own gravity, a small change in the starting push decides between two fates: a black hole, or a cloud that disperses. Exactly on the dividing line, simulations since 1994 show a special collapse that keeps its shape while it shrinks: the Evans-Coleman solution. Physicists computed it numerically and found that it has one unstable direction, whose rate sets the famous \"critical exponent\" γ ≈ 0.3558 of black-hole formation. But there was no checkable proof that this solution exists, and no proof that it has only one unstable direction.",
     "We certified both. Every number in the proof is stored with an error radius, and every step rounds outward, so what comes out is a theorem, not an estimate. One program follows the solution with Taylor models and closes it with a fixed-point test. A second program, written blind with Chebyshev series and a sign-change theorem, proves it again. Then we counted the growing disturbances: exactly one, for every round push that is smooth where the fluid moves at the speed of sound.",
@@ -920,7 +940,7 @@
    "sealed_line": "17 sealed tests listed, 1 FAILED (re-tested).",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -940,7 +960,9 @@
     "general relativity"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A spinning black hole has a mass M and an angular momentum J. Einstein's theory allows J/M² up to 1 for a black hole that has settled down. Computer simulations need a starting snapshot of the black hole, and a common recipe for a spinning one, due to Bowen and York, cannot reach 1. Numerical work since 1990 pointed to a ceiling near 0.928 (first printed in 2002), and a 2008 study gave 0.928200.",
     "We certified the ceiling. For every setting up to j ≈ 12,000 we trapped the mass between guaranteed bounds, and beyond that we bounded the spin from above, so every bound is a proof, not an estimate. The spin ratio grows as one parameter, the \"bare mass\", shrinks, but no setting reaches the top. In the limit the black hole becomes an infinitely long throat. We measured that limit directly: J/M² lies between 0.92820045875619 and 0.92820045878266.",
@@ -978,7 +1000,7 @@
    "sealed_line": "15 sealed tests listed, 3 FAILED, 4 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -997,7 +1019,9 @@
     "rigorous numerics"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A K3 surface is a four-dimensional shape that carries a perfectly balanced geometry, a Ricci-flat metric. Yau proved in 1978 that this geometry exists, but nobody can write it down by a formula.",
     "The Kummer construction gets close by hand. Take a flat four-dimensional torus built on a very symmetric grid (the Hurwitz lattice), fold it in half, and smooth each of the 16 sharp corner points with a small, known bubble of size a (an Eguchi-Hanson metric). Since 1990 it has been known that the perfect geometry is close to the glued one \"if a is small enough\". How small, and how close, was never computed.",
@@ -1035,7 +1059,7 @@
    "sealed_line": "30 sealed tests listed, 16 FAILED, 1 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1054,7 +1078,9 @@
     "rigorous numerics"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "The Chen-LeBrun-Weber (CLW) metric is a special shape of a four-dimensional space: an Einstein metric, the kind of geometry that solves Einstein's equations in empty space with a cosmological constant (a curved space with no time direction). It lives on the manifold $`\\mathbb{CP}^2\\#2\\overline{\\mathbb{CP}^2}`$. Its existence was proved in 2008, but nobody can write it down by a formula.",
     "We computed a very accurate approximate version of it on a computer. Then we used interval-style arithmetic (every number carries a guaranteed error bar) to prove that the true metric sits within a tiny, explicit distance of our computed one. At every point, the two metrics differ by a factor of at most $`1 \\pm 5.504\\times10^{-8}`$ (about 5.5 parts in 100 million). This proof assumes several published results that we cite (listed in Section 7 of the paper). One of them, the one that names the metric as CLW, is a preprint. An earlier caveat about one boundary-condition step was withdrawn on 2026-11-17 (Section 7, item 5 of the paper)."
@@ -1089,7 +1115,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1110,7 +1136,9 @@
     "pre-registered tests"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Holography is a way of modelling a hot plasma with a black hole in one extra dimension (here a flat \"black brane\" in anti-de Sitter space, a curved space-time that acts like a box with a boundary). Stir such a plasma gently, with long, slow ripples, and it flows like a fluid. Physicists write that fluid behaviour as a series: one term per power of the ripple's wavenumber (how tightly packed the ripples are).",
     "Like many series, this one only converges up to some size of wavenumber. Past that size, adding terms no longer helps. In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what sets the size: a point where the slow fluid ripple collides with one of the plasma's other, faster-decaying ripples. For a plasma in our 3 + 1 dimensional world (d = 4) they located that point; for d = 3 it was located in 2022."
@@ -1147,7 +1175,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1168,7 +1196,9 @@
     "pre-registered tests"
    ],
    "paper": "paper.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Many black-hole questions are hard to solve exactly in our four dimensions. They become simple when the number of dimensions is very large. The price is that every answer comes as an endless list of corrections, one per power of 1/D.",
     "A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up."
@@ -1205,7 +1235,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1229,7 +1259,9 @@
     "computer-assisted proof"
    ],
    "paper": "NOTE.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Number theorists study **L-functions**: functions built from whole numbers, the best known being the Riemann zeta function 1 + 1/2^s + 1/3^s + 1/4^s + ... . The places where such a function equals zero, its **zeros**, are where the famous questions live. The Riemann hypothesis, and its \"generalised\" version for other L-functions, are statements about where those zeros sit.",
     "Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is known that Λ ≥ 0, and classical theory gives Λ ≤ 1/2 for free. The generalised Riemann hypothesis for that L-function says Λ ≤ 0."
@@ -1264,7 +1296,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1287,8 +1319,10 @@
     "Goellnitz-Gordon continued fraction",
     "ball arithmetic"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "One of Ramanujan's tools was the theta function φ(q) = 1 + 2q + 2q⁴ + 2q⁹ + 2q¹⁶ + ... , a sum of q raised to the square numbers. On page 206 of his \"lost notebook\" he wrote that φ at one special point (it comes from q = e^(-π/√7)) equals a simple factor times **1 plus three further pieces**, and he left the three pieces blank. **Rebák filled them in in 2023**, with cosines of angles that are multiples of π/7. The credit for that step, and for correcting Ramanujan's exponent, is his.",
     "The same split exists for every odd prime p, with 1 plus (p-1)/2 pieces. For p = 7 that gives Ramanujan's three. We found explicit formulas for the pieces at p = 11 and p = 13, computed them for every prime below 100, and proved rules that govern all of them. (The pieces as *functions*, before one plugs in the special point, were studied for every prime by Gallouin in 2026. Our results are about the *numbers* one gets at the special point.)"
@@ -1326,7 +1360,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1347,7 +1381,9 @@
     "nonlinear dynamics"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "In 1982 a group in Florence drove a CO2 laser into chaos by periodically modulating its cavity losses: wobbling how much light leaks out of it. Lasers of this kind (class-B lasers) are described by two equations, one for the light intensity and one for the population inversion (the stock of excited molecules ready to emit). A 2025 review by Oppo writes them, with the wobble, as its Eq. (27), and studies them by simulation.",
     "As far as we could find, nobody had proved that these equations have chaotic dynamics. This repository proves it at the review's own parameters. Inside the laser's possible states there is a set of motions that is provably chaotic: it carries infinitely many periodic orbits and positive topological entropy."
@@ -1382,7 +1418,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1399,7 +1435,9 @@
     "qubits"
    ],
    "paper": "NOTE.md",
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004, \"Wave packets from the spectrum\") ask: can you build a lattice of qubits, the basic units of quantum information, out of nothing but a random list of energies? Their method works step by step. At each step it splits off the one qubit that interacts least with everything else, using a grid search over the qubit's energy followed by local optimisation. They published their code as a notebook.",
     "We asked a narrow question about one part of that work: how close does the search get to the best split under its own selection rule? To answer it we wrote a solver that finds the best split for the kind of qubit their code builds and returns a **mathematical certificate** that nothing better exists in that search, so nobody has to trust our code. A second solver, written separately, agrees with it. Then we ran the authors' notebook, unchanged, on the exact random matrix behind their paper (10.7 hours, all ten splits)."
@@ -1436,7 +1474,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1463,8 +1501,10 @@
     "quantum subsystems",
     "symplectic geometry"
    ],
-   "paper": "paper.md",
-   "pdfs": [],
+   "paper": "PAPER.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A quantum system is described by its **Hamiltonian**: the list of its energy levels (its **spectrum**) and how they are arranged. Nothing in that description says \"this is part A and that is part B\". **Quantum mereology** asks whether the Hamiltonian alone singles out a split into subsystems. A widely used rule is **minimal interaction**: choose the split whose parts interact the least.",
     "That rule has many local winners: splits that cannot be improved by any small change. We call them **stable** here; the paper says \"local optima\". In symplectic geometry (a branch of geometry whose language the paper uses), the interaction cost is smallest exactly where a related quantity, the squared size of a \"moment map\", is largest (both terms are in \"Words you will meet\"). So the question becomes: where are the local maxima of that quantity?"
@@ -1501,7 +1541,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1521,7 +1561,9 @@
     "nonlinear dynamics"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Yoshisuke Ueda, at Kyoto University, studied a spring with a cubic restoring force and a little friction, pushed back and forth once every 2π units of time. Written out, it is x'' + 0.05 x' + x^3 = 7.5 cos t. It became one of the founding examples of chaos. Ueda's own account calls this setting the \"representative\" Ueda chaotic attractor.",
     "For decades it was called chaotic on the strength of pictures and simulations. As far as we could find, nobody had proved it. The usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small friction do not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced damped pendulum."
@@ -1558,7 +1600,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1580,7 +1622,9 @@
     "simulation"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Wi-Fi often has dead zones: behind a wall, around a corner. A reconfigurable intelligent surface (RIS) is a flat panel of small cells that can each flip the radio wave they reflect. Set the right pattern of flips and the panel steers Wi-Fi into the dead zone, with no radio or amplifier of its own.",
     "The problem we started from was named in the PARISO paper (Sekharan et al. 2026): a cell's switched phase drifts between the 2.4, 5 and 6 GHz Wi-Fi bands, so a pattern that works in one band fails in another. We designed one cell whose one switch state serves 2.4-2.4835 GHz and the full 5.15-7.125 GHz span. We did not find a published reflecting cell that covers both with one shared bit; a transmitting two-layer cell that does (Guo et al. 2024) is listed in TECHNICAL.md; \"not found\" is not proof."
@@ -1617,7 +1661,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1636,7 +1680,9 @@
     "nonlinear dynamics"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. Three equations describe it, and in simulations its polarity reverses at irregular, apparently random moments.",
     "Since Ito's numerical study of 1980 the model has been called chaotic, and it is used as a stock chaotic system in hundreds of papers. Its relatives have been proved chaotic: the Lorenz equations, and the Rössler equations (in 1997), among others. As far as we could find, Rikitake's dynamo never was. This repository proves it for three parameter settings."
@@ -1673,7 +1719,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1692,7 +1738,9 @@
     "discrete geometry"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Most solids you know have faces that touch only a few others. A cube's top face never touches its bottom. Only two polyhedra are known in which **every** face shares exactly one edge with every other face: the tetrahedron, with 4 triangles, and Szilassi's polyhedron (1977), a ring-shaped solid, like a lumpy bagel, made of 7 hexagons. (If some pairs of faces may share two edges, two eight-faced examples are also known: Mizhaev 2020 and Röst and Vígh 2026.)",
     "Szilassi's hexagons are mostly dented: they have corners that point inwards. In 2009 Grünbaum and Szilassi conjectured that every ring-shaped polyhedron built only from hexagons has at least six dented faces. **Part A** settles the seven-hexagon case for rings in which no two faces are \"overarching\", that is, no two faces meet in more than one place. This is a separate condition from each face sharing an edge with every other; for seven hexagons the two pick out the same rings (see \"Some words\" below). The search covers every possible shape of that kind, not just Szilassi's model. Every one has exactly one un-dented face: never two, never none."
@@ -1727,7 +1775,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-29",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1750,7 +1798,9 @@
     "exact verification"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "Take N equal coins and a tray of a fixed shape. Make the coins as large as possible without overlapping each other or the edge. Proofs of the best answer exist only for some small or special N (for the equilateral triangle: N <= 15 and the triangular numbers, and N = 16 in this repository), so mathematicians keep a public scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).",
     "We searched with a computer and found packings that beat 6,071 entries across 21 of those tables. Then others moved the frontier: by 2026-10-18 others had published better packings for 1,974 of them (sometimes a packing with more circles, minus the extras) and tied 34. We no longer claim those 2,008; each one, with its source, is listed in [SUPERSEDED.csv](SUPERSEDED.csv). That leaves **4,063** still best-known on that date."
@@ -1787,7 +1837,7 @@
    "sealed_line": null,
    "date_published": "2026-09-27",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-13",
+   "last_commit": "2026-11-30",
    "branch": "main",
    "license": [
     "MIT"
@@ -1806,7 +1856,9 @@
     "depth camera"
    ],
    "paper": null,
-   "pdfs": [],
+   "pdfs": [
+    "paper.pdf"
+   ],
    "plain_md": [
     "The Kinect is a depth camera made for the Xbox 360. Point it at a room and every pixel comes back with a distance in millimetres. We took one unit and measured it the way a lab measures an instrument: every claim has the script that produced it, its number and its status.",
     "The first question was plain. How many different distances can it actually report? If it measured smoothly, the answer would be \"as many as there are millimetres\". It is not. Between 1 and 4 m this unit can report **259** values, and in the software's 0.8-4 m window, **345**. In the standard depth stream, no capture, warm or cold, has produced a value outside one published table."

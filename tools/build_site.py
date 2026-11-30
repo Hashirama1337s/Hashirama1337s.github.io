@@ -587,6 +587,8 @@ def build_project(p):
     ver = f" · version {ESC(p['version'])}" if p["version"] else ""
     paper = (f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/{p["paper"]}" rel="noopener">Read the {"paper" if p["paper"].lower() == "paper.md" else "note"} ({p["paper"]})</a></li>'
              if p["paper"] else "")
+    paper += "".join(f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/{pdf}" rel="noopener" type="application/pdf">PDF ({pdf})</a></li>'
+                     for pdf in p["pdfs"])
     body = f"""<article class="wrap project">
 <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">{LABH}</a></li><li><a href="/doors/#{p["door_slug"]}">{ESC(p["door"])}</a></li><li aria-current="page">{ESC(repo)}</li></ol></nav>
 <h1>{md(p["title"], repo, False)}</h1>

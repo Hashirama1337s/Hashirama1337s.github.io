@@ -12,6 +12,7 @@
    independently of data/projects.json.
 """
 import json
+import subprocess
 import re
 import sys
 from html.parser import HTMLParser
@@ -165,8 +166,21 @@ def main():
             for k in ("citation_title", "citation_author", "citation_publication_date", "citation_doi"):
                 if not c.meta.get(k):
                     fails.append(f"{rel}: missing {k}")
+            repo = rel.split("/")[2]
             for u in c.meta.get("citation_pdf_url", []):
-                fails.append(f"{rel}: citation_pdf_url present ({u}); check that the PDF exists")
+                m = re.fullmatch(r"https://raw\.githubusercontent\.com/Hashirama1337s/([^/]+)/main/(paper\.pdf)", u)
+                if not m or m.group(1) != repo:
+                    fails.append(f"{rel}: citation_pdf_url {u} is not this repository's main/paper.pdf")
+                    continue
+                pdf = PUSH / repo / "paper.pdf"
+                tracked = subprocess.run(["git", "-C", str(PUSH / repo), "ls-files", "--error-unmatch", "paper.pdf"],
+                                         capture_output=True).returncode == 0
+                if not pdf.is_file() or pdf.read_bytes()[:5] != b"%PDF-" or not tracked:
+                    fails.append(f"{rel}: citation_pdf_url {u} but no committed PDF at {repo}/paper.pdf")
+                else:
+                    counts["pdf"] = counts.get("pdf", 0) + 1
+            if (PUSH / repo / "paper.pdf").is_file() and not c.meta.get("citation_pdf_url"):
+                fails.append(f"{rel}: {repo}/paper.pdf exists but the page has no citation_pdf_url")
         if not c.ld and rel != "/404.html":
             fails.append(f"{rel}: no JSON-LD")
         for block in c.ld:
@@ -255,7 +269,7 @@ def main():
     og = sorted({c.meta["og:image"][0].replace(BASE + "/", "") for c in parsed.values()})
     print(f"qa_site: {len(pages)} pages; {counts['internal']} internal links ({counts['fragment']} with fragments) "
           f"resolve; {counts['external']} external links not fetched; {counts['jsonld']} JSON-LD blocks parse; "
-          f"{len(locs)} sitemap URLs")
+          f"{len(locs)} sitemap URLs; {counts.get('pdf', 0)} citation_pdf_url point to a committed paper.pdf")
     print("qa_site: claim spot-check " + ", ".join(f"{r} {'MATCH' if ok else 'MISMATCH'}" for r, ok in spot))
     print(f"qa_site: og:image files expected from the social seat ({len(og)}): " + " ".join(og))
     missing = [o for o in og if not (SITE / o).is_file()]
