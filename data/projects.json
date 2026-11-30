@@ -400,7 +400,8 @@
    "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
-    "CC-BY-4.0"
+    "CC-BY-4.0",
+    "MIT"
    ],
    "keywords": [
     "channel capacity",
@@ -516,7 +517,8 @@
    "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
-    "CC-BY-4.0"
+    "CC-BY-4.0",
+    "MIT"
    ],
    "keywords": [
     "trapdoor channel",
@@ -572,7 +574,7 @@
    "sealed_line": null,
    "date_published": "2026-11-21",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-22",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -602,7 +604,7 @@
     "src": "figures/conic-counts.svg",
     "alt": "Bar chart: exact conic counts of the six surfaces (656, 664, 704, 736, 660, 640) and the most real conics with real points on a computed real form: all 656 for the 656 surface, 36, 40, 28 and 44 for four others, the 704 surface untested; a dashed line marks the ceiling of 800",
     "caption_md": "Exact conic counts of the six surfaces (blue) and, for each, the most real conics with real points on any real form we computed (orange). Of the five surfaces whose real forms were computed, only the 656 surface has every conic real and drawable, the real record. Real forms here are those induced by projective maps; the 704 surface's real model is untested. The dashed line is Degtyarev's ceiling of 800 conics on a smooth quartic, reached by the Mukai quartic (800 in our counter's calibration run). Drawn from the shipped transcripts by [figures/make_figures.py](figures/make_figures.py); sources in [figures/CAPTIONS.md](figures/CAPTIONS.md).",
-    "bytes": 18574,
+    "bytes": 18635,
     "file": "conic-counts.svg"
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
@@ -630,7 +632,7 @@
    "sealed_line": null,
    "date_published": "2026-11-20",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-22",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1324,7 +1326,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1499,7 +1501,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1556,7 +1558,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1615,7 +1617,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1671,7 +1673,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1725,7 +1727,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-17",
+   "last_commit": "2026-11-29",
    "branch": "main",
    "license": [
     "CC-BY-4.0"

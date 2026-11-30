@@ -335,8 +335,8 @@ def page(path, title, description, body, ld=None, og_image=OG_DEFAULT, og_type="
 <meta property="og:description" content="{ESC(description)}" />
 <meta property="og:url" content="{ESC(url)}" />
 <meta property="og:image" content="{BASE}/{og_image}" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
 <meta property="og:locale" content="en" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{ESC(title)}" />
