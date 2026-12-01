@@ -308,7 +308,7 @@ def chips(words):
 
 
 CUR = ' aria-current="page"'
-NAV = [("/", "Home"), ("/doors/", "Doors"), ("/projects/", "All projects")]
+NAV = [("/", "Home"), ("/doors/", "Doors"), ("/projects/", "All projects"), ("/for-human-reviewers/", "For reviewers")]
 
 
 def page(path, title, description, body, ld=None, og_image=OG_DEFAULT, og_type="website", extra_head="", active=None):
@@ -633,6 +633,47 @@ def build_project(p):
                                                og_image=f"social/{repo}.png", og_type="article", extra_head=extra))
 
 
+def build_reviewers():
+    """/for-human-reviewers/: rendered from data/for-human-reviewers.md (one page, headings, paragraphs, lists)."""
+    src = (SITE / "data" / "for-human-reviewers.md").read_text(encoding="utf-8").splitlines()
+    out, lst, para, title = [], None, [], ""
+    def flush_para():
+        nonlocal para
+        if para:
+            out.append("<p>" + md(" ".join(para)) + "</p>")
+            para = []
+    def flush_list():
+        nonlocal lst
+        if lst:
+            tag, items = lst
+            out.append(f"<{tag}>" + "".join(f"<li>{md(i)}</li>" for i in items) + f"</{tag}>")
+            lst = None
+    for line in src:
+        t = line.strip()
+        if t.startswith("# "):
+            flush_para(); flush_list(); title = t[2:]; out.append(f"<h1>{ESC(title)}</h1>")
+        elif t.startswith("## "):
+            flush_para(); flush_list(); out.append(f"<h2>{ESC(t[3:])}</h2>")
+        elif re.match(r"\d+\. ", t):
+            flush_para()
+            if not lst or lst[0] != "ol": flush_list(); lst = ("ol", [])
+            lst[1].append(re.sub(r"^\d+\. ", "", t))
+        elif t.startswith("- "):
+            flush_para()
+            if not lst or lst[0] != "ul": flush_list(); lst = ("ul", [])
+            lst[1].append(t[2:])
+        elif not t:
+            flush_para(); flush_list()
+        else:
+            flush_list(); para.append(t)
+    flush_para(); flush_list()
+    body = '<div class="wrap narrow">' + chr(10) + chr(10).join(out) + chr(10) + "</div>"
+    desc = "An open invitation to human experts: four 30-minute ways to check this lab's results, and how a review is noticed and credited without any inbox."
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "url": BASE + "/for-human-reviewers/", "name": f"For human reviewers | {LAB}", "description": desc, "isPartOf": {"@id": BASE + "/#site"}}]}
+    write("for-human-reviewers/index.html", page("/for-human-reviewers/", f"For human reviewers | {LAB}", desc, body, ld, active="/for-human-reviewers/"))
+
+
 def build_404():
     body = f"""<div class="wrap narrow">
 <h1>Page not found</h1>
@@ -650,7 +691,7 @@ def build_404():
 
 def build_sitemap():
     newest = max(p["last_commit"] for p in PROJECTS)
-    urls = [("/", newest, "1.0"), ("/doors/", newest, "0.8"), ("/projects/", newest, "0.8")]
+    urls = [("/", newest, "1.0"), ("/doors/", newest, "0.8"), ("/projects/", newest, "0.8"), ("/for-human-reviewers/", newest, "0.8")]
     urls += [(f"/projects/{p['repo']}/", p["last_commit"], "0.9") for p in PROJECTS]
     urls += [(f"/papers/{p['repo']}.pdf", p["last_commit"], "0.7") for p in PROJECTS if p["pdfs"]]
     body = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, d, pr in urls)
@@ -666,6 +707,7 @@ def main():
     build_projects_index()
     for p in PROJECTS:
         build_project(p)
+    build_reviewers()
     build_404()
     build_sitemap()
     pages = sorted(str(f.relative_to(SITE)).replace("\\", "/") for f in SITE.rglob("*.html") if ".git" not in f.parts)
