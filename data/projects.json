@@ -1,12 +1,12 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "5e58615 2026-11-29",
+ "profile_commit": "e2aed3a 2026-12-05",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous bounds with replayable certificates, and finite steps checked in Lean.",
   "statement_more_md": "Every project ships its code and data and states what was and was not shown; most also ship pre-registered tests, failures included.",
   "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
-  "doors_caption_md": "Seven doors, twenty-seven projects. Click a door to jump to its projects.",
+  "doors_caption_md": "Seven doors, twenty-eight projects. Click a door to jump to its projects.",
   "doors": [
    {
     "slug": "puzzles-and-shapes",
@@ -39,9 +39,9 @@
    {
     "slug": "quantum-systems-and-their-parts",
     "name": "Quantum systems and their parts",
-    "count_label": "2 projects",
+    "count_label": "3 projects",
     "tile": "brand/door-quantum.svg",
-    "alt": "Quantum systems and their parts: 2 projects"
+    "alt": "Quantum systems and their parts: 3 projects"
    },
    {
     "slug": "measuring-real-devices",
@@ -131,7 +131,7 @@
    [
     "ul",
     [
-     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says so in its first line. An expert reading is the real bar.",
+     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says so in its first line. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.",
      "\"We found no earlier ...\" is a search floor (a dated search of named sources), not a clearance.",
      "Computer-assisted proofs trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point, and some are conditional on cited results. Each repository names its assumptions.",
      "A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.",
@@ -254,6 +254,67 @@
  },
  "projects": [
   {
+   "repo": "time-blind-twin",
+   "title": "Time-blind data cannot see past a quantum split's mirror image",
+   "claim_md": "Moki & Julio (AI-assisted)** · 2026 · version 1.0 (released 2026-12-05) · paper: [PAPER.md](PAPER.md) · DOI: [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) ## In plain words A quantum world is an energy operator H and a state psi; nothing in that pair says how the world is cut into parts. If you probe it only with \"time-blind\" test states (real-number recipes, which cannot tell a film run forwards from the same film run backwards), you can never tell the true cut from a mirror-image cut, the *twin*, which is the same world with the film run backwards. For two qubits, and for almost every three-qubit world (computer-assisted), that is the only thing you miss: you recover the parts except for this one exchange. The mirror is an explicit matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...). **Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into a third impostor. **Ceiling line.** \"Up to the twin\" is the best possible: the twin always fits. Open: an explicit description of the exceptional three-qubit worlds, a proof for qutrit cuts, and the stray count 2d(d-1) for general d. ## What is proved | result | status | |---|---| | Lemma 1 / Theorem 1 (Mirror): unique antiunitary theta fixing (H, psi); W = C theta = conj(B) B^-1 symmetric unitary; twin reproduces every conjugation-even reading of real snapshots and reads history backwards | PROVED | | Theorem 2: twin trivial iff a local (x site-permutation) antiunitary fixes (H, psi); trivial worlds are null | PROVED | | Theorem 3: time-blind conjugation-even data never remove the twin; one forward reading generically does | PROVED | | Theorem 4: two qubits, every admissible world, twin-only (19 generic readings, citing [DG] / 35 fixed readings) | PROVED | | Theorem C: generic three-qubit worlds are twin-only for real-snapshot single-qubit purities | PROVED (computer-assisted: trusts Singular std/kbase/reduce; 1 of 168 Check-A charts independently replicated) | | Theorem B and Corollary: twin-only under checkable conditions (G1)-(G3); world 6001 twin-only | PROVED (CERTIFIED inputs) | | Intersection number 2d(d-1) for stray solutions at a 2 x d cut (with multiplicity, under stated hypotheses) | PROVED; generic count CONJECTURED (exact evidence d = 3..6) | ## Figures ![Stray-solution counts 12, 24, 40, 60 at d = 3 to 6 lie on the proved curve 2d(d-1)](figures/stray_count.svg) *Stray solutions per case at a 2 x d cut. Dashed line and hollow markers: the intersection number 2d(d-1) (proved, with multiplicity, under the hypotheses of PAPER.md Section 5). Filled markers: exact counts mod a prime, every run agreeing: 12 at d = 3 (20 runs), 24 at d = 4 (10 runs), 40 at d = 5 and 60 at d = 6 (3 runs each). The d = 2 marker is the formula value only. Sources: figures/CAPTIONS.md.* ![Time-blind differences between the true split and its twin sit near 1e-14; forward differences are at least 0.082](figures/time_blind.svg) *Sealed check M4: largest difference between the readings of the true split and of its twin, 20 two-qubit and 20 qubit-qutrit worlds, log scale. Time-blind data: at most 2.5e-14 (rounding noise). Forward data: at least 0.082.* ## What is in this folder - PAPER.md, README.md: the paper and this file. - SCORECARD.md, SCORECARD.svg: every sealed test the paper relies on, with its verdict, written from the seal ledger. - figures/: make_figures.py (draws both figures from shipped result files), the SVGs and CAPTIONS.md. - tools/: check_pins.py (checks every pin and MANIFEST.sha256), make_manifest.py, canon.py (compares a re-run log or JSON with the shipped one, ignoring run times and folder names), pathpatch.py (unused here: path_patch.json is empty), pins.json (49 pins: the shipped sha256 and, for scrubbed files, the ledger pin of the lab original). - lean/TwinWitness.lean: six short Lean 4 theorems that check arithmetic and algebra identities only (the Theorem 3(iii) witness value 24, the combination 2d(d-1) and its values 4..60, the counts 19, 10 and 35). Lean does not check Theorem C, any other theorem, or the general-d count (PAPER.md Section 9). Build files: lean/lean-toolchain, lean/lakefile.toml, lean/lake-manifest.json (Mathlib revision 9d581dfff2e41de989072ea63abf3daf69311520). - PATCHES.md: what scrub.py changed, and why nothing is redacted. MANIFEST.sha256: sha256 of every file. - LICENSE (CC BY 4.0, text and figures), LICENSE-CODE (MIT, code/, tools/, lean/, figures/make_figures.py, scrub.py), CITATION.cff, .zenodo.json, ENV.txt. - HASHES.md: for every shipped file, the pinned sha256 of the lab original (from the seal ledger or PAPER.md Section 9), the sha256 of the original at staging, and the sha256 of the release copy; plus the sha256 of scrub.py. - LEDGER-EXCERPT.md: the seal, amendment, pin, go and settle rows, with timestamps, for every seal the paper cites (0480214231 + 682cea2eee MIRROR; 02eaf74b49 + 914ddeb60b GAP3; 6f1bfb264d SNAP; e65ab9a2c4 + 1abc8ee3cb, c19a7a1c51, 51e647eaba C3FIN; eecb132a19 COUNT56). - scrub.py: the deterministic transformer that made the release copies from the lab originals (repository-relative paths, configurable Singular call, neutral role words; nothing else). scrub_manifest.json lists its output hashes. - code/: the repository tree. Every path below is relative to code/. - theory/mirror-proof/, theory/snap-proof/, theory/gap3-proof/: proofs, referee reports, reports, certificates (theory/gap3-proof/PROOF-GAP3-v4.md, with the earlier versions PROOF-GAP3-v2.md and -v3.md that it cites). - theory/BAR-*.md, theory/gap3-proof/BAR-C3FIN-AMEND{2,3}.md, theory/verdict_*.py: sealed bars, amendments, verdicts. - probe/mirror/, probe/reviewerB_snap/: the MIRROR sealed test and the independent two-qubit search it imports. - probe/gap3/: the three-qubit sealed test (G1-G3). - theory/gap3-proof/scripts/, sing/: the C3FIN certificates and their records (the six 168-chart .prog files, Zset records, K1 control records, cached W(6001) at both primes). - theory/gap3-proof/referee/, referee2/, posthoc_shared_a/, posthoc_W6001/, count56/: referee re-implementations and controls, POST HOC checks, counts at d = 5, 6. Not shipped: lab-internal running logs, the seal ledger itself (its relevant rows are in LEDGER-EXCERPT.md), briefs, development scratch. ## Environment Versions that ran the scripts: Python 3.11.9 (64-bit), numpy 2.4.4, scipy 1.17.1, mpmath 1.3.0, python-flint 0.9.0, sympy 1.14.0 (referee/count2d.py only); Singular 4.4.1 (x86_64-Linux build 44105, FLINT 3.6.0), run under WSL Ubuntu. pip install numpy==2.4.4 scipy==1.17.1 mpmath==1.3.0 python-flint==0.9.0 sympy==1.14.0 pip install matplotlib==3.11.0 # figures only Singular is called through the environment variable SINGULAR_CMD (default `Singular`). On Linux or macOS put Singular on PATH. On Windows with Singular inside WSL use for example `SINGULAR_CMD=\"wsl -d Ubuntu -- Singular\"` (paths are translated with wslpath; the memory cap runs inside WSL). ## How to check First, from the repository root: `python tools/check_pins.py` (expect \"check_pins: ALL MATCH\") and `python figures/make_figures.py` (redraws both figures). Then run every command below from code/. Commands marked (rerun) rewrite the shipped output next to them; compare with the copy in this release (or with the lab record named). Times are on a desktop PC. **MIRROR (Section 3)",
+   "cff_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits",
+   "zenodo_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits",
+   "abstract": "Let H be a Hermitian operator with simple spectrum on a finite tensor product Hilbert space and psi a state with nonzero overlap on every eigenvector. There is a unique antiunitary theta with theta H = H theta and theta psi = psi; it is complex conjugation in the Krylov basis of (H, psi), and W = C theta = conj(B) B^-1, with B the Krylov matrix, is a symmetric unitary. The twin split theta(T) reproduces every conjugation-even reading, in particular every reduced spectrum, of every real-coefficient snapshot R(H) psi, and reads the history psi(s) backwards. Real coefficients therefore cannot separate a split from its twin; a choice of i (equivalently a time orientation) is needed. For two qubits, real-coefficient purity data fix the split exactly up to the twin for every admissible world. For generic three-qubit worlds, outside a proper Zariski-closed set of twin matrices (a Lebesgue-null set of worlds), real-snapshot single-qubit purities determine the split up to its twin and nothing else; the proof is computer-assisted (exact computations mod a prime of Z[i] at one world, transferred to characteristic zero). We also prove an intersection number 2d(d-1) for the stray solutions at a 2 x d cut and give exact evidence for it as a generic count for d = 3..6.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24868500",
+   "cff_doi": "10.5281/zenodo.24868500",
+   "door": "Quantum systems and their parts",
+   "door_slug": "quantum-systems-and-their-parts",
+   "map_door": "Quantum systems and their parts",
+   "hook_md": "Probe a quantum world with test states built from real numbers only, which cannot tell a film run forwards from the same film run backwards, and you can never tell the true split into parts from its mirror image, the twin, an explicit matrix built from the energy and the state. Proved for two qubits and, computer-assisted, for almost every three-qubit world; the twin is then the only thing missed.",
+   "summary": "Time-blind data (test states built from real numbers only, which cannot tell a film run forwards from the same film run backwards) cannot separate a quantum split into parts from its mirror image, the twin: for an energy operator H and state psi there is an explicit symmetric unitary W = conj(B) B^-1, B the Krylov matrix of (H, psi), and the twin split reproduces every conjugation-even reading. PROVED for two qubits and, computer-assisted (exact computations modulo a prime, transferred to characteristic zero; trusts Singular), for generic three-qubit worlds; an intersection number 2d(d-1) for stray solutions at a 2 x d cut is PROVED with multiplicity under stated hypotheses, while its generic count is a CONJECTURE (exact evidence d = 3..6). Six short Lean 4 identities are kernel-checked; Lean does not check the theorems. Five sealed tests listed, including two FAILED. Internal AI referees, not external peer review.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "Five sealed tests listed, including two FAILED.",
+   "date_published": "2026-12-05",
+   "date_source": "git tag v1.0",
+   "last_commit": "2026-12-05",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "quantum mereology",
+    "tensor product structure",
+    "subsystem decomposition",
+    "time reversal",
+    "antiunitary symmetry",
+    "complex conjugation",
+    "Krylov basis",
+    "real-coefficient data",
+    "twin-only reconstruction",
+    "conjugate split retrieval",
+    "three qubits",
+    "computer-assisted proof",
+    "Groebner basis",
+    "pencil of quadrics",
+    "intersection number"
+   ],
+   "paper": "PAPER.md",
+   "pdfs": [],
+   "plain_md": [
+    "A quantum world is an energy operator H and a state psi; nothing in that pair says how the world is cut into parts. If you probe it only with \"time-blind\" test states (real-number recipes, which cannot tell a film run forwards from the same film run backwards), you can never tell the true cut from a mirror-image cut, the *twin*, which is the same world with the film run backwards. For two qubits, and for almost every three-qubit world (computer-assisted), that is the only thing you miss: you recover the parts except for this one exchange. The mirror is an explicit matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...).",
+    "**Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into a third impostor."
+   ],
+   "hero": {
+    "src": "figures/stray_count.svg",
+    "alt": "Stray-solution counts 12, 24, 40, 60 at d = 3 to 6 lie on the proved curve 2d(d-1)",
+    "caption_md": null,
+    "bytes": 19363,
+    "file": "stray_count.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/time-blind-twin",
+   "zenodo": "https://zenodo.org/records/24868500",
+   "newest_rank": 0,
+   "pdf_title": null
+  },
+  {
    "repo": "debruijn-newman-elliptic-curve",
    "title": "A heat dial for zeros: a proven bound below 1/2 for an elliptic curve",
    "claim_md": "For the L-function of the elliptic curve of conductor 11 we proved that a \"heat dial\" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).",
@@ -313,7 +374,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 0,
+   "newest_rank": 1,
    "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
   {
@@ -376,7 +437,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 1,
+   "newest_rank": 2,
    "pdf_title": "The Page instanton has exactly one unstable direction"
   },
   {
@@ -440,7 +501,7 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 2,
+   "newest_rank": 3,
    "pdf_title": "Exact ceilings for channels with memory"
   },
   {
@@ -499,7 +560,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 3,
+   "newest_rank": 4,
    "pdf_title": null
   },
   {
@@ -562,7 +623,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 4,
+   "newest_rank": 5,
    "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
   {
@@ -622,7 +683,7 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 5,
+   "newest_rank": 6,
    "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
   {
@@ -677,7 +738,7 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 6,
+   "newest_rank": 7,
    "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
   {
@@ -741,7 +802,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 7,
+   "newest_rank": 8,
    "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
   {
@@ -802,7 +863,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 8,
+   "newest_rank": 9,
    "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
   {
@@ -861,7 +922,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 9,
+   "newest_rank": 10,
    "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
   {
@@ -920,7 +981,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 10,
+   "newest_rank": 11,
    "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
   {
@@ -980,7 +1041,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 11,
+   "newest_rank": 12,
    "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
   {
@@ -1039,7 +1100,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 12,
+   "newest_rank": 13,
    "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
   {
@@ -1098,7 +1159,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 13,
+   "newest_rank": 14,
    "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
   {
@@ -1157,7 +1218,7 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 14,
+   "newest_rank": 15,
    "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
   {
@@ -1218,7 +1279,7 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 15,
+   "newest_rank": 16,
    "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
   {
@@ -1282,7 +1343,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 16,
+   "newest_rank": 17,
    "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
   {
@@ -1344,7 +1405,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 17,
+   "newest_rank": 18,
    "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
   {
@@ -1406,7 +1467,7 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 18,
+   "newest_rank": 19,
    "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof"
   },
   {
@@ -1428,7 +1489,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1461,7 +1522,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 19,
+   "newest_rank": 20,
    "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
   {
@@ -1485,7 +1546,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1529,7 +1590,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 20,
+   "newest_rank": 21,
    "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
   {
@@ -1589,7 +1650,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 21,
+   "newest_rank": 22,
    "pdf_title": "Ueda's oscillator is chaotic: a computer-assisted proof"
   },
   {
@@ -1651,7 +1712,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 22,
+   "newest_rank": 23,
    "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
   {
@@ -1710,7 +1771,7 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 23,
+   "newest_rank": 24,
    "pdf_title": "Rikitake's dynamo is chaotic: a computer-assisted proof"
   },
   {
@@ -1769,7 +1830,7 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 24,
+   "newest_rank": 25,
    "pdf_title": "Szilassi polyhedra: two computer-assisted theorems"
   },
   {
@@ -1830,7 +1891,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 25,
+   "newest_rank": 26,
    "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
   {
@@ -1889,7 +1950,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 26,
+   "newest_rank": 27,
    "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
  ],
