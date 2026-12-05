@@ -265,6 +265,21 @@ def main():
     if not (SITE / ".nojekyll").is_file() or (SITE / ".nojekyll").stat().st_size:
         fails.append(".nojekyll missing or not empty")
 
+    # every project page: the claim is one sentence-sized paragraph (12-05: an author line was read as the claim), and
+    # display text names no tools (12-05 "quiet labels": say how it was checked once, on the home/reviewers' pages)
+    LOUD = re.compile(r"computer[- ]assisted|\bAI\b|AI-[a-z]+", re.I)
+    for rel, c in parsed.items():
+        if not re.fullmatch(r"/projects/[a-z0-9-]+/index\.html", rel):
+            continue
+        claim = " ".join("".join(c.claim).split())
+        if not claim or len(claim) > 900 or claim.startswith("Moki & Julio") or "## " in claim:
+            fails.append(f"claim looks wrong on {rel} ({len(claim)} chars): {claim[:120]}")
+        if LOUD.search(claim):
+            fails.append(f"tool label in claim on {rel}: add a pair to tools/quiet.py or reword the README claim")
+        h1 = re.search(r"<h1>(.*?)</h1>", (SITE / rel.lstrip("/")).read_text(encoding="utf-8"), re.S)
+        if h1 and LOUD.search(h1.group(1)):
+            fails.append(f"tool label in title on {rel}: extend TITLE_TAGS in build_site.py")
+
     # claims verbatim
     spot = []
     for repo in SPOT:
