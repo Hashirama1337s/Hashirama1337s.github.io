@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "ba65df5 2026-12-05",
+ "profile_commit": "df861af 2026-12-05",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",

@@ -246,7 +246,10 @@ def repo_record(name, llms, hooks, door_of_map, order_row, order_index):
     cff = yaml.safe_load(read(d / "CITATION.cff"))
     zen = json.loads(read(d / ".zenodo.json")) if (d / ".zenodo.json").exists() else {}
     h1 = re.search(r"^# (.+)$", readme, re.M).group(1).strip()
-    m = re.search(r"^# .+?\n\s*\n\*\*(.+?)\*\*\s*\n", readme, re.S)
+    # the bold paragraph directly under the title, never crossing a blank line; an author line is not a claim (12-05)
+    m = re.search(r"^# [^\n]+\n\s*\n\*\*((?:(?!\n\s*\n).)+?)\*\*\s*\n", readme, re.M | re.S)
+    if not m or m.group(1).lstrip().startswith("Moki & Julio"):
+        raise SystemExit(f"build_data: {d.name}/README.md has no one-line bold claim under its title (house layout)")
     claim = " ".join(m.group(1).split())
     version = str(cff.get("version") or zen.get("version") or "")
     cff_doi = str(cff.get("doi") or "")
