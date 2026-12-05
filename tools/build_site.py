@@ -26,6 +26,22 @@ OG_DEFAULT = "social/lab.png"
 
 DATA = json.loads((SITE / "data" / "projects.json").read_text(encoding="utf-8"))
 PROJECTS = DATA["projects"]
+# Display titles drop the method tag some archived titles end with; citations keep the archived title.
+TITLE_TAGS = (": a computer-assisted proof", " - a computer-assisted proof")
+QUIET_KEYWORDS = {"computer-assisted proof", "computer-assisted proofs"}
+for _p in PROJECTS:
+    _p["archived_title"] = _p["title"]
+    for _t in TITLE_TAGS:
+        if _p["title"].endswith(_t):
+            _p["title"] = _p["title"][:-len(_t)]
+    _p["title"] = _p["title"].replace("two computer-assisted theorems", "two theorems")
+# Display text says each review caveat without naming the tools; every caveat itself is kept (tools/quiet.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quiet import quiet  # noqa: E402
+for _p in PROJECTS:
+    for _k in ("claim_md", "plain_md", "summary", "abstract", "hook_md", "status_words"):
+        if isinstance(_p.get(_k), str):
+            _p[_k] = quiet(_p[_k])
 BYREPO = {p["repo"]: p for p in PROJECTS}
 LABD = DATA["lab"]
 DOOR_SLUG = {d["name"]: d["slug"] for d in LABD["doors"]}
@@ -316,6 +332,8 @@ def page(path, title, description, body, ld=None, og_image=OG_DEFAULT, og_type="
     nav = "".join(
         f'<li><a href="{h}"{CUR if h == active else ""}>{t}</a></li>' for h, t in NAV)
     nav += f'<li><a href="{GH}" rel="noopener">GitHub</a></li>'
+    # the preparation note is stated once, on the home page and the reviewers' page, not in every footer
+    prep = f'<p class="muted">{md(LABD["footer_md"])}</p>' if path in ("/", "/for-human-reviewers/") else ""
     head = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -358,7 +376,7 @@ def page(path, title, description, body, ld=None, og_image=OG_DEFAULT, og_type="
 <footer class="site">
 <div class="wrap">
 <p>{md(LABD["licence_line_md"])}</p>
-<p class="muted">{md(LABD["footer_md"])}</p>
+{prep}
 <p class="muted">This site is generated from the repositories themselves; every claim links to its repository and archived DOI.</p>
 </div>
 </footer>
@@ -490,7 +508,7 @@ def build_projects_index():
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/projects/{p['repo']}/",
                                "name": plain(p["title"])} for i, p in enumerate(PROJECTS)]}
     write("projects/index.html", page("/projects/", f"All projects | {LAB}",
-                                      clip(f"All {len(PROJECTS)} projects of {LAB}, newest first: computer-assisted proofs, certified bounds, exact objects and measurements, each with code, data and a DOI.", 200),
+                                      clip(f"All {len(PROJECTS)} projects of {LAB}, newest first: proofs, certified bounds, exact objects and measurements, each with code, data and a DOI.", 200),
                                       body, ld, active="/projects/"))
 
 
@@ -557,7 +575,7 @@ def build_project(p):
     ld = {"@context": "https://schema.org", "@graph": [work, dataset, crumbs]}
 
     # citation_title is the title printed in the PDF (Scholar matches the two); the page H1 stays the README title
-    hw = [("citation_title", p.get("pdf_title") or title_txt), ("citation_author", LAB),
+    hw = [("citation_title", p.get("pdf_title") or plain(p["archived_title"])), ("citation_author", LAB),
           ("citation_publication_date", p["date_published"].replace("-", "/")),
           ("citation_online_date", p["date_published"].replace("-", "/")),
           ("citation_doi", p["doi"]), ("citation_publisher", "Zenodo"), ("citation_language", "en"),
@@ -583,7 +601,7 @@ def build_project(p):
     plainw = "".join(f"<p>{md(x, repo)}</p>" for x in p["plain_md"])
     sealed = f'<p><strong>Sealed tests.</strong> {ESC(p["sealed_line"])}</p>' if p["sealed_line"] else ""
     rel = "".join(project_card(q) for q in related(p))
-    kw = "".join(f"<li>{ESC(k)}</li>" for k in p["keywords"])
+    kw = "".join(f"<li>{ESC(k)}</li>" for k in p["keywords"] if k.lower() not in QUIET_KEYWORDS)
     lic = ", ".join(f'<a href="{SPDX.get(l, "#")}" rel="noopener license">{LICENCE_NAME.get(l, l)}</a>' for l in p["license"])
     ver = f" · version {ESC(p['version'])}" if p["version"] else ""
     paper = (f'<li><a class="btn" href="{p["github"]}/blob/{p["branch"]}/{p["paper"]}" rel="noopener">Read the {"paper" if p["paper"].lower() == "paper.md" else "note"} ({p["paper"]})</a></li>'

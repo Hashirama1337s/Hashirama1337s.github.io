@@ -20,6 +20,8 @@ from pathlib import Path
 from urllib.parse import urlparse, unquote
 
 import pymupdf
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quiet import quiet  # noqa: E402
 from lxml import etree
 
 SITE = Path(__file__).resolve().parents[1]
@@ -268,7 +270,7 @@ def main():
     for repo in SPOT:
         c = parsed.get(f"/projects/{repo}/index.html")
         shown = " ".join("".join(c.claim).split()) if c else None
-        want = readme_claim(repo)
+        want = quiet(readme_claim(repo))
         want_plain = " ".join(re.sub(r"\*\*|`", "", want).split())
         ok = shown == want_plain
         spot.append((repo, ok))
