@@ -1661,10 +1661,10 @@
   },
   {
    "repo": "ueda-chaos",
-   "title": "Ueda's oscillator is chaotic: a computer-assisted proof",
+   "title": "Ueda's oscillator is chaotic: a certified proof",
    "claim_md": "Ueda's oscillator, a damped spring pushed back and forth and called chaotic for decades on the strength of simulations, is proved to have chaotic motions, with two independently written rigorous checkers.",
-   "cff_title": "Ueda's oscillator is chaotic - a computer-assisted proof",
-   "zenodo_title": "Ueda's oscillator is chaotic: a computer-assisted proof",
+   "cff_title": "Ueda's oscillator is chaotic - a certified proof",
+   "zenodo_title": "Ueda's oscillator is chaotic: a certified proof",
    "abstract": "Ueda's oscillator is a spring with a cubic restoring force and a little friction, pushed back and forth at a steady beat. It became one of the founding examples of chaos. Ueda's forced cubic oscillator x'' + 0.05 x' + x^3 = 7.5 cos t, the case Ueda calls his 'representative' chaotic attractor, has been called chaotic on numerical evidence only. We prove, with rigorous interval-arithmetic integration (CAPD), covering relations A => A, A => C0 => C1 => C2 => C3 => A for its time-2pi map on five disjoint sets built around the saddle fixed point D and a numerically computed homoclinic loop. Consequently every itinerary of one-period stays near D and five-period excursions is realised by a true solution, there are infinitely many periodic orbits, and the topological entropy of the map is at least ln of the plastic number (about 0.2812 per period). The claim concerns a chaotic invariant set, not the whole observed attractor. Two independently written checkers, positive and negative controls and a one-command reproduction are included.",
    "version": "1.0.1",
    "doi": "10.5281/zenodo.23172757",
@@ -1717,7 +1717,7 @@
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
    "newest_rank": 23,
-   "pdf_title": "Ueda's oscillator is chaotic: a computer-assisted proof"
+   "pdf_title": "Ueda's oscillator is chaotic: a certified proof"
   },
   {
    "repo": "moki-julio-wifi-ris-cell",
@@ -1905,7 +1905,7 @@
    "claim_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still the best known on 2026-10-18.",
    "cff_title": "New best-known packings of equal circles, spheres and hyperspheres in twenty-one Packomania containers (6,071 released; 4,063 still best-known on 2026-10-18)",
    "zenodo_title": "New best-known packings of equal circles, spheres and hyperspheres (Packomania tables), each with an exact certificate",
-   "abstract": "Take N equal coins and a tray of a fixed shape, and make the coins as large as possible without overlapping each other or the edge. 6,071 packings that improved the best-known records of Packomania's tables when released (2,008 of them have since been beaten or tied by others and are no longer claimed; see SUPERSEDED.csv): equal circles in the isosceles right triangle (crt), the circular quadrant (ccq), eight fixed rectangles (crc_100 to crc_800), the semicircle (csc), the unit square (csq) and the regular pentagon (cpt), hexagon (chx), 15-gon (cpd) and 16-gon (cxd), equal spheres in the unit cube (scu) and in the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by two independently written exact checkers. Results already surpassed in the literature (including spherical-code constructions) are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a computer-assisted proof, checked by two independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal (proofs/triangle16).",
+   "abstract": "Take N equal coins and a tray of a fixed shape, and make the coins as large as possible without overlapping each other or the edge. 6,071 packings that improved the best-known records of Packomania's tables when released (2,008 of them have since been beaten or tied by others and are no longer claimed; see SUPERSEDED.csv): equal circles in the isosceles right triangle (crt), the circular quadrant (ccq), eight fixed rectangles (crc_100 to crc_800), the semicircle (csc), the unit square (csq) and the regular pentagon (cpt), hexagon (chx), 15-gon (cpd) and 16-gon (cxd), equal spheres in the unit cube (scu) and in the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by two independently written exact checkers. Results already surpassed in the literature (including spherical-code constructions) are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a proof by exact search, checked by two independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal (proofs/triangle16).",
    "version": "2.7.1",
    "doi": "10.5281/zenodo.22981305",
    "cff_doi": "10.5281/zenodo.22981305",
