@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "0caee45 2026-12-08",
+ "profile_commit": "347678a 2026-12-08",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",
@@ -66,6 +66,12 @@
   ],
   "selected": [
    {
+    "repo": "kerr-proca-twin-tunnel",
+    "result_md": "**The twin tunnel.** A dark-photon cloud around a spinning black hole leaks through two tunnels, not one: the second is weaker by the horizon's Hawking factor $`e^{-\\lvert\\omega - m\\Omega_H\\rvert/T_H}`$ (matched to 0.02%) and subtracts from the first, on both sides of the superradiant threshold (spin 0.9, two tested points). A blind second solver agrees, and the result converts to the physical growth and decay rate. [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel)",
+    "status_md": "![NUMERICAL](brand/chips/numerical.svg) high precision, not certified; 5 sealed tests HOLD, 2 FAILED, 1 VOID",
+    "archive_md": "[10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)"
+   },
+   {
     "repo": "time-blind-twin",
     "result_md": "**Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \\overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin)",
     "status_md": "![PROVED](brand/chips/proved.svg) for two qubits and generic three-qubit worlds (the three-qubit step trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured",
@@ -100,12 +106,6 @@
     "result_md": "**Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\\gamma \\in [0.3558019224 \\pm 6.97\\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman)",
     "status_md": "![PROVED](brand/chips/proved.svg)",
     "archive_md": "[10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)"
-   },
-   {
-    "repo": "certified-bowen-york-spin",
-    "result_md": "**Spin ceiling of Bowen-York black holes.** $`\\sup J/M_{\\mathrm{ADM}}^2 \\in [0.9282004538, 0.9282004687]`$, not attained; it equals the spin of the extreme ($`\\mu = 0`$) data, certified in an interval $`2.6\\times 10^{-11}`$ wide. [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin)",
-    "status_md": "![PROVED](brand/chips/proved.svg)",
-    "archive_md": "[10.5281/zenodo.24233955](https://doi.org/10.5281/zenodo.24233955)"
    }
   ],
   "plain_words": [
