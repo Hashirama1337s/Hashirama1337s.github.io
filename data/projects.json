@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "0ba5247 2026-12-08",
+ "profile_commit": "0fe1b2d 2026-12-08",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",
@@ -67,7 +67,7 @@
   "selected": [
    {
     "repo": "kerr-proca-twin-tunnel",
-    "result_md": "**The twin tunnel.** A dark-photon cloud around a spinning black hole leaks through two tunnels, not one: the second is weaker by the horizon's Hawking factor $`e^{-\\|\\omega - m\\Omega_H\\rvert/T_H}`$ (matched to 0.02%) and subtracts from the first, on both sides of the superradiant threshold (spin 0.9, two tested points). A blind second solver agrees, and the result converts to the physical growth and decay rate. [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel)",
+    "result_md": "**The twin tunnel.** A dark-photon cloud around a spinning black hole leaks through two tunnels, not one: the second is weaker by the horizon's Hawking factor, the Boltzmann factor at the black hole's temperature (matched to 0.02%) and subtracts from the first, on both sides of the superradiant threshold (spin 0.9, two tested points). A blind second solver agrees, and the result converts to the physical growth and decay rate. [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel)",
     "status_md": "![NUMERICAL](brand/chips/numerical.svg) high precision, not certified; 5 sealed tests HOLD, 2 FAILED, 1 VOID",
     "archive_md": "[10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)"
    },
