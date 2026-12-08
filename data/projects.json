@@ -446,7 +446,7 @@
   {
    "repo": "certified-page-instanton",
    "title": "The Page instanton has exactly one unstable direction",
-   "claim_md": "A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved \"at least one\" and computed \"exactly one\"; the missing half, that there is no second, is a computer-assisted proof here, with two separately written certificates (the second covers the four hardest cells; limits on their independence below) that anyone can re-run in minutes.",
+   "claim_md": "A curved four-dimensional space found by Don Page in 1978, one of the special shapes that enter the quantum sum over universes with a positive cosmological constant, is proved to have exactly one way to slide downhill. Earlier work proved \"at least one\" and computed \"exactly one\"; the missing half, that there is no second, is proved here, with two separately written certificates (the second covers the four hardest cells; limits on their independence below) that anyone can re-run in minutes.",
    "cff_title": "The Page instanton has exactly one unstable direction",
    "zenodo_title": "The Page instanton has exactly one unstable direction",
    "abstract": "A mountain pass has exactly one way down. Don Page's 1978 solution of Einstein's equations with a positive cosmological constant is such a pass among the closed shapes that enter the quantum sum over universes, and the number of its downhill directions fixes the phase of its contribution. Earlier work proved at least one and computed exactly one. This package proves there is no second. Computer-assisted proof (ball arithmetic, two separately written certificates (the second covering the four hardest cells; independence limits disclosed), refereed by the authors' own referee seats, not human peer review) that the Page metric on CP2#(-CP2) has exactly one negative transverse-traceless mode of the Lichnerowicz operator Delta_L - 2 Lambda in all U(2) sectors, with mu_0/Lambda in [-1.6299009178729902, -1.6299009178729897]. Also: the two smallest edits that reconcile the master equation printed in arXiv:2412.19879 with the correct one (origin of the slips undetermined); hand-proved Lichnerowicz eigentensors at 2n Lambda built from n-2 commuting Killing fields, with Killing triples in dimension four; and an exact map of where these tensors span the whole level (S4, S5, CP2) and where they do not (three products of spheres). Every sealed test is listed, including 11 that failed.",
@@ -809,7 +809,7 @@
   },
   {
    "repo": "certified-dark-core",
-   "title": "A hollow-shell dark-matter core that survives every small shake: a computer-assisted proof",
+   "title": "A hollow-shell dark-matter core that survives every small shake: a certified proof",
    "claim_md": "A ball of dark matter with one hollow shell inside, the kind that is usually unstable, is proved to survive every small shake at every central amplitude from 1.597 to 1.983, sharpening a 2024 numerical discovery; linear stability along one certified family of cores only.",
    "cff_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges",
    "zenodo_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges",
@@ -873,7 +873,7 @@
   },
   {
    "repo": "certified-quantum-ball",
-   "title": "The geometric quantum push on a collapsing ball of light: a computer-assisted proof",
+   "title": "The geometric quantum push on a collapsing ball of light: a certified proof",
    "claim_md": "With guaranteed error bars, we computed the part of the quantum push on a collapsing ball of light that geometry alone fixes, and found that it raises the ball's peak compactness, toward trapping, assuming a quantum state whose existence is not proved.",
    "cff_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness",
    "zenodo_title": "Which way does the quantum world push a ball of light? A certified one-loop Bach source on the Evans-Coleman critical solution, and the sign of its secular push on the peak compactness",
@@ -1476,10 +1476,10 @@
   },
   {
    "repo": "laser-chaos",
-   "title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof",
+   "title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof",
    "claim_md": "The standard equations of a laser whose losses are wobbled provably contain chaotic motions, yet in our long simulations at the same settings the laser settles into a rhythm that repeats every 16 wobbles (a numerical observation, not proved).",
-   "cff_title": "A chaotic invariant set in the loss-modulated class-B laser - a computer-assisted proof",
-   "zenodo_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof",
+   "cff_title": "A chaotic invariant set in the loss-modulated class-B laser - a certified proof",
+   "zenodo_title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof",
    "abstract": "In 1982 a group in Florence drove a CO2 laser into chaos by periodically wobbling how much light leaks out of it. Lasers of this kind are described by two equations, which a 2025 review studies by simulation. The class-B laser rate equations with modulated losses (Oppo 2025, arXiv:2510.18472, Eq. 27), a two-variable description of loss-modulated lasers such as the 1982 Florence CO2 laser, have no rigorous chaos proof that we could find; their chaos rests on simulations. At the review's own parameters (mu = 2, eps = 0.04, omega = 1.1, m = 0.0608) we prove, with rigorous interval-arithmetic integration (CAPD), 25 covering relations for the once-per-modulation map on 24 disjoint sets built along a period-6 saddle orbit and a homoclinic excursion. Hence the map has a compact invariant chaotic set: it carries infinitely many periodic orbits and topological entropy at least 0.0537 per modulation period, and P^24 has a full two-symbol shift on part of it. Numerically (not proved), the long-run motion at these parameters is a stable period-16 cycle in the last steps of the period-doubling cascade, so the proved chaos coexists with a periodic attractor. Two independently written checkers, positive and negative controls, review-seat cross-checks and a one-command reproduction are included.",
    "version": "1.0.1",
    "doi": "10.5281/zenodo.23422901",
@@ -1534,7 +1534,7 @@
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
    "newest_rank": 20,
-   "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof"
+   "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof"
   },
   {
    "repo": "certified-qubit-peel",
@@ -1783,10 +1783,10 @@
   },
   {
    "repo": "rikitake-chaos",
-   "title": "Rikitake's dynamo is chaotic: a computer-assisted proof",
+   "title": "Rikitake's dynamo is chaotic: a certified proof",
    "claim_md": "Rikitake's two-disc dynamo, the simplest mechanical model of a planet's magnetic field flipping and called chaotic since 1980, is proved to have chaotic motions at three parameter settings.",
-   "cff_title": "Rikitake's two-disc dynamo is chaotic - a computer-assisted proof",
-   "zenodo_title": "Rikitake's two-disc dynamo is chaotic: a computer-assisted proof",
+   "cff_title": "Rikitake's two-disc dynamo is chaotic - a certified proof",
+   "zenodo_title": "Rikitake's two-disc dynamo is chaotic: a certified proof",
    "abstract": "A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil. The Rikitake two-disc dynamo (1958), the classic minimal model of geomagnetic polarity reversals, has been called chaotic since Ito's 1980 numerical study but its chaos had not been proved. For three parameter values we prove, with rigorous interval-arithmetic Poincare maps (CAPD), covering relations for the symmetry-reduced return map to a plane section. Consequently every reversal pattern with no two consecutive non-reversal loops is realised by a true solution, there are infinitely many periodic orbits, and the return map has topological entropy at least log of the golden ratio. Two independently written checkers, a known-result control and a negative control are included.",
    "version": "1.1.1",
    "doi": "10.5281/zenodo.23041182",
@@ -1838,14 +1838,14 @@
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
    "newest_rank": 25,
-   "pdf_title": "Rikitake's dynamo is chaotic: a computer-assisted proof"
+   "pdf_title": "Rikitake's dynamo is chaotic: a certified proof"
   },
   {
    "repo": "szilassi-12",
-   "title": "Szilassi polyhedra: two computer-assisted theorems",
-   "claim_md": "Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two computer-assisted proofs with proof files an independent checker reads.",
-   "cff_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates)",
-   "zenodo_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates)",
+   "title": "Szilassi polyhedra: two certified theorems",
+   "claim_md": "Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two proofs with proof files an independent checker reads.",
+   "cff_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (proofs with DRAT certificates)",
+   "zenodo_title": "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (proofs with DRAT certificates)",
    "abstract": "Szilassi's polyhedron is a ring-shaped solid made of seven flat hexagons, each sharing an edge with all the others. Part A (v1.1): every acoptic polyhedral torus with seven hexagonal faces and no overarching faces has exactly one convex face, so Conjecture 5.7 of Grünbaum and Szilassi (2009), that every hexangulation of the torus has at least six non-convex faces, holds with equality in this case. Two independently written oriented-matroid SAT encodings give UNSAT for \"at least two convex faces\" and for \"no convex face\", each with a DRAT proof verified by drat-trim; Szilassi's published coordinates are checked exactly. Part B (v1.0): no polyhedron with 12 faces in which every two faces share exactly one edge has a non-trivial symmetry (36 SAT instances, all UNSAT with verified DRAT proofs).",
    "version": "1.1.1",
    "doi": "10.5281/zenodo.23003257",
@@ -1897,7 +1897,7 @@
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
    "newest_rank": 26,
-   "pdf_title": "Szilassi polyhedra: two computer-assisted theorems"
+   "pdf_title": "Szilassi polyhedra: two certified theorems"
   },
   {
    "repo": "moki-julio-circle-packing",
