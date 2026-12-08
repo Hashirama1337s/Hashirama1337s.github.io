@@ -264,7 +264,7 @@
    "cff_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
    "zenodo_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
    "abstract": "For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent |omega - m Omega_H|/T_H, uniformly on both sides of threshold; tested at delta = +-1/50 (the linear crossover was not sampled). Measured at finite m (m = 6 to 128; high precision, not certified), all sealed bands pass: in conditional fits the second exponential has weight -1, the absolute constant is the predicted one, and the spacing is within 1.63e-4 of the Hawking value. A blind second solver agrees, the conversion to the physical growth and decay rate holds with its predicted 1/m term, and the Borel singularity of the 1/m series sits at the first tunnelling action with the predicted constant. Every test was pre-registered; the scorecard lists two FAILED tests and one VOID test beside the five that held. Limits: one spin, one mode, finite m; no interval certification and no proof of the law.",
-   "version": "1.0",
+   "version": "1.0.1",
    "doi": "10.5281/zenodo.24983124",
    "cff_doi": "10.5281/zenodo.24983124",
    "door": "Gravity and black holes",
