@@ -1,12 +1,12 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "df861af 2026-12-05",
+ "profile_commit": "ed7ee93 2026-12-08",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",
   "statement_more_md": "A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, every certified step comes with the programs and outputs to replay it, and most projects ship a prediction written down and hashed before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.",
   "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
-  "doors_caption_md": "Seven doors, twenty-eight projects. Click a door to jump to its projects.",
+  "doors_caption_md": "Seven doors, twenty-nine projects. Click a door to jump to its projects.",
   "doors": [
    {
     "slug": "puzzles-and-shapes",
@@ -25,9 +25,9 @@
    {
     "slug": "gravity-and-black-holes",
     "name": "Gravity and black holes",
-    "count_label": "10 projects",
+    "count_label": "11 projects",
     "tile": "brand/door-gravity.svg",
-    "alt": "Gravity and black holes: 10 projects"
+    "alt": "Gravity and black holes: 11 projects"
    },
    {
     "slug": "numbers-and-ramanujan",
@@ -157,6 +157,7 @@
      "certified-evans-coleman counts round (spherical) disturbances only, analytic through the sonic point; local uniqueness, nonlinear stability and the black-hole mass law are not claimed; the solution and its numbers were first computed numerically in 1994-1996 (credited).",
      "certified-bowen-york-spin concerns one family of computer-built black-hole data (conformally flat Bowen-York), not astrophysical black holes; it trusts ball arithmetic, cites standard facts listed in its paper, and credits Dain and Gabach Clement for the monotonicity it records.",
      "time-blind-twin: the three-qubit theorem trusts the computer algebra system Singular (1 of its 168 charts was re-implemented independently) and holds outside an exceptional set of worlds it does not describe. The stray count $`2d(d-1)`$ is proved with multiplicity only; that it is the generic count is a conjecture with exact evidence at d = 3 to 6. Lean checks six short identities, not the theorems. Two qutrits are open.",
+     "kerr-proca-twin-tunnel is a high-precision measurement, not certified: one spin (a = 0.9), one mode (S = +1, fundamental), m from 6 to 128, and no proof of the law (it rests on one named assumption in a WKB derivation). The law is tested at detunings of plus and minus 1/50 only; the exact-threshold test failed, and one sealed test was void (scorer bug). For the scalar cloud the two-term form is already known (Eperon, Ganchev and Santos); what is new is the vector cloud.",
      "certified-chen-lebrun-weber is conditional on the results it cites (listed in its paper), one of them a preprint.",
      "certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one exists on a Calabi-Yau threefold). Its paper credits both."
     ]
@@ -166,6 +167,7 @@
    [
     "ul",
     [
+     "**kerr-proca-twin-tunnel** v1.0 (December 2026). How fast a dark-photon cloud leaks into a spinning black hole, or grows from it, is one tunnelling factor minus a weaker one, spaced by the hole's Boltzmann factor; measured at high precision (not certified) and checked by a blind second solver; five sealed tests HOLD, two FAILED and one VOID, all kept.",
      "**time-blind-twin** v1.0 (December 2026). A dance film with no label for which way it runs: real-number (\"time-blind\") probes of a quantum world miss its reversed twin and, for two qubits and generic three-qubit worlds, nothing else; five sealed tests, three HOLD and two FAILED, kept. Whether the same holds for two qutrits is open, and a sealed test of it is running.",
      "**debruijn-newman-elliptic-curve** v1.0 (November 2026). The degree-two method ported to weight 2; six sealed tests, all HOLD (two under sealed amendments).",
      "**certified-page-instanton** v1.0 (November 2026). Also identifies two coefficient slips in a published master equation and gives exact eigentensors built from Killing fields; twenty sealed tests, eleven FAILED and kept.",
@@ -256,6 +258,66 @@
  },
  "projects": [
   {
+   "repo": "kerr-proca-twin-tunnel",
+   "title": "The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole",
+   "claim_md": "For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent $`|\\omega - m\\Omega_H|/T_H`$ (measured: within 1.63e-4), predicted uniformly on both sides of threshold and tested at δ = ±1/50 (mΔA ≥ 2.07; the linear crossover was not sampled). We measured this at finite m (high precision, not certified), replicated it with a blind second solver, and converted it to the physical growth and decay rate.",
+   "cff_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
+   "zenodo_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
+   "abstract": "For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent |omega - m Omega_H|/T_H, uniformly on both sides of threshold; tested at delta = +-1/50 (the linear crossover was not sampled). Measured at finite m (m = 6 to 128; high precision, not certified), all sealed bands pass: in conditional fits the second exponential has weight -1, the absolute constant is the predicted one, and the spacing is within 1.63e-4 of the Hawking value. A blind second solver agrees, the conversion to the physical growth and decay rate holds with its predicted 1/m term, and the Borel singularity of the 1/m series sits at the first tunnelling action with the predicted constant. Every test was pre-registered; the scorecard lists two FAILED tests and one VOID test beside the five that held. Limits: one spin, one mode, finite m; no interval certification and no proof of the law.",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.24983124",
+   "cff_doi": "10.5281/zenodo.24983124",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "A spinning black hole can hold a cloud of a hypothetical light particle, a \"dark photon\", the way an atom holds an electron, and the cloud leaks into the hole or grows from it. For a large cloud the rate is one tunnelling factor minus a second, weaker one, spaced by the hole's Boltzmann factor, and the formula runs straight through the point where the leak changes sign. Measured at high precision, not certified; no proof.",
+   "summary": "For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole (spin a = 0.9) at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions differ by the horizon Boltzmann exponent |omega - m Omega_H|/T_H (measured within 1.63e-4). MEASURED at high precision, not certified, no proof; replicated by a blind second solver and converted to the physical growth and decay rate. One spin, one mode, tested at detunings +-1/50 only. 5 sealed tests HOLD, 2 FAILED, 1 VOID. The sinh form for a scalar cloud is due to Eperon, Ganchev and Santos (2019).",
+   "status_words": [
+    "MEASURED"
+   ],
+   "sealed_line": "5 sealed tests HOLD, 2 FAILED, 1 VOID.",
+   "date_published": "2026-12-08",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-12-08",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Kerr black hole",
+    "Proca field",
+    "dark photon",
+    "superradiance",
+    "quasi-bound states",
+    "tunnelling",
+    "Hawking temperature",
+    "detailed balance",
+    "WKB",
+    "Borel singularity",
+    "resurgence",
+    "pre-registered tests"
+   ],
+   "paper": "paper.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
+   "plain_md": [
+    "A spinning black hole can hold a cloud of a hypothetical very light particle, a \"dark photon\", the way an atom holds an electron. The cloud leaks through a barrier into the hole. If the cloud's waves turn more slowly than the hole spins, the leak runs backwards: the cloud steals spin and grows. Exactly at the threshold, nothing flows.",
+    "How big is the leak for a large cloud near that threshold? It is one tunnelling factor minus a second, weaker one. The second path is the same tunnel with one extra loop around the horizon, and that loop costs exactly a Boltzmann factor at the black hole's Hawking temperature: absorption minus re-emission, like a hot body in balance, read off a classical wave equation. Both terms carry the same constant with opposite signs, and the formula runs straight through the threshold where the leak changes sign."
+   ],
+   "hero": {
+    "src": "figures/twin_tunnel.svg",
+    "alt": "What is left of log Q after its smooth part, against the weight -1 and +1 twin curves",
+    "caption_md": null,
+    "bytes": 36036,
+    "file": "twin_tunnel.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/kerr-proca-twin-tunnel",
+   "zenodo": "https://zenodo.org/records/24983124",
+   "newest_rank": 0,
+   "pdf_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature"
+  },
+  {
    "repo": "time-blind-twin",
    "title": "Time-blind data cannot see past a quantum split's mirror image",
    "claim_md": "Data built from real numbers only recover a quantum system's split into parts up to exactly one mirror image, the twin, which we build explicitly; we prove nothing else is missed for every admissible two-qubit world and almost every three-qubit world.",
@@ -303,7 +365,7 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "Imagine you are handed a film of a dance with no label saying which way to run it. Forwards or backwards, you can still work out who the dancers are and who partners whom, except for one thing you can never settle: the backwards film is an equally good dance. Quantum systems have this puzzle one level deeper. A quantum world is just an energy rule H and a state psi, and nothing in that pair says where one \"part\" ends and the next begins. So we asked: if every measurement you make is *time-blind* (built from real numbers only, so it cannot tell the film forwards from backwards), how much of the split into parts can you recover? For the systems we could settle, the answer is: everything except one mirror image. Every world carries a hidden *twin*, the same world with its film reversed, and its exact recipe is a single matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...). We then proved that the twin is the only impostor: for every two-qubit world where the mirror is defined, and for almost every three-qubit world (computer-assisted), where the equations throw up 24 + 24 stray candidates per cut that can never team up into a third split. One extra bit, which way the film runs, removes the twin.",
+    "Imagine you are handed a film of a dance with no label saying which way to run it. Forwards or backwards, you can still work out who the dancers are and who partners whom, except for one thing you can never settle: the backwards film is an equally good dance. Quantum systems have this puzzle one level deeper. A quantum world is just an energy rule H and a state psi, and nothing in that pair says where one \"part\" ends and the next begins. So we asked: if every measurement you make is *time-blind* (built from real numbers only, so it cannot tell the film forwards from backwards), how much of the split into parts can you recover? For the systems we could settle, the answer is: everything except one mirror image. Every world carries a hidden *twin*, the same world with its film reversed, and its exact recipe is a single matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...). We then proved that the twin is the only impostor: for every two-qubit world where the mirror is defined, and for almost every three-qubit world, where the equations throw up 24 + 24 stray candidates per cut that can never team up into a third split. One extra bit, which way the film runs, removes the twin.",
     "**Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into a third impostor."
    ],
    "hero": {
@@ -315,7 +377,7 @@
    },
    "github": "https://github.com/Hashirama1337s/time-blind-twin",
    "zenodo": "https://zenodo.org/records/24868500",
-   "newest_rank": 0,
+   "newest_rank": 1,
    "pdf_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
   },
   {
@@ -339,7 +401,7 @@
    "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
    "date_published": "2026-11-30",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -378,7 +440,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 1,
+   "newest_rank": 2,
    "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
   {
@@ -404,7 +466,7 @@
    "sealed_line": "20 sealed tests: 9 HOLD, 11 FAILED.",
    "date_published": "2026-11-29",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -441,7 +503,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 2,
+   "newest_rank": 3,
    "pdf_title": "The Page instanton has exactly one unstable direction"
   },
   {
@@ -467,7 +529,7 @@
    "sealed_line": "Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID.",
    "date_published": "2026-11-28",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -505,7 +567,7 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 3,
+   "newest_rank": 4,
    "pdf_title": "Exact ceilings for channels with memory"
   },
   {
@@ -529,7 +591,7 @@
    "sealed_line": null,
    "date_published": "2026-11-23",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -564,7 +626,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 4,
+   "newest_rank": 5,
    "pdf_title": null
   },
   {
@@ -588,7 +650,7 @@
    "sealed_line": null,
    "date_published": "2026-11-22",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -627,7 +689,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 5,
+   "newest_rank": 6,
    "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
   {
@@ -651,7 +713,7 @@
    "sealed_line": null,
    "date_published": "2026-11-21",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -687,7 +749,7 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 6,
+   "newest_rank": 7,
    "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
   {
@@ -711,7 +773,7 @@
    "sealed_line": null,
    "date_published": "2026-11-20",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -742,7 +804,7 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 7,
+   "newest_rank": 8,
    "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
   {
@@ -766,7 +828,7 @@
    "sealed_line": null,
    "date_published": "2026-11-19",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -806,7 +868,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 8,
+   "newest_rank": 9,
    "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
   {
@@ -831,7 +893,7 @@
    "sealed_line": "5 sealed tests listed: 1 HOLD, 4 FAILED by item.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -867,7 +929,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 9,
+   "newest_rank": 10,
    "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
   {
@@ -891,7 +953,7 @@
    "sealed_line": "2 sealed tests listed, 1 FAILED.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-08",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -926,7 +988,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 10,
+   "newest_rank": 11,
    "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
   {
@@ -950,7 +1012,7 @@
    "sealed_line": "9 sealed tests listed, 3 FAILED, 2 VOID.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -985,7 +1047,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 11,
+   "newest_rank": 12,
    "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
   {
@@ -1009,7 +1071,7 @@
    "sealed_line": "17 sealed tests listed, 1 FAILED (re-tested).",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1045,7 +1107,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 12,
+   "newest_rank": 13,
    "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
   {
@@ -1069,7 +1131,7 @@
    "sealed_line": "15 sealed tests listed, 3 FAILED, 4 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1104,7 +1166,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 13,
+   "newest_rank": 14,
    "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
   {
@@ -1128,7 +1190,7 @@
    "sealed_line": "30 sealed tests listed, 16 FAILED, 1 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1163,7 +1225,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 14,
+   "newest_rank": 15,
    "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
   {
@@ -1185,7 +1247,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1222,7 +1284,7 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 15,
+   "newest_rank": 16,
    "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
   {
@@ -1246,7 +1308,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-08",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1283,7 +1345,7 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 16,
+   "newest_rank": 17,
    "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
   {
@@ -1307,7 +1369,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1347,7 +1409,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 17,
+   "newest_rank": 18,
    "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
   {
@@ -1369,7 +1431,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1409,7 +1471,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 18,
+   "newest_rank": 19,
    "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
   {
@@ -1434,7 +1496,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1471,7 +1533,7 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 19,
+   "newest_rank": 20,
    "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof"
   },
   {
@@ -1526,7 +1588,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 20,
+   "newest_rank": 21,
    "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
   {
@@ -1594,7 +1656,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 21,
+   "newest_rank": 22,
    "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
   {
@@ -1618,7 +1680,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1654,7 +1716,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 22,
+   "newest_rank": 23,
    "pdf_title": "Ueda's oscillator is chaotic: a computer-assisted proof"
   },
   {
@@ -1678,7 +1740,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1716,7 +1778,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 23,
+   "newest_rank": 24,
    "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
   {
@@ -1740,7 +1802,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1775,7 +1837,7 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 24,
+   "newest_rank": 25,
    "pdf_title": "Rikitake's dynamo is chaotic: a computer-assisted proof"
   },
   {
@@ -1799,7 +1861,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1834,7 +1896,7 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 25,
+   "newest_rank": 26,
    "pdf_title": "Szilassi polyhedra: two computer-assisted theorems"
   },
   {
@@ -1856,7 +1918,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1895,7 +1957,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 26,
+   "newest_rank": 27,
    "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
   {
@@ -1919,7 +1981,7 @@
    "sealed_line": null,
    "date_published": "2026-09-27",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-11-30",
+   "last_commit": "2026-12-05",
    "branch": "main",
    "license": [
     "MIT"
@@ -1954,7 +2016,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 27,
+   "newest_rank": 28,
    "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
  ],
