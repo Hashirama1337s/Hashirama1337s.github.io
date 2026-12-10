@@ -715,6 +715,10 @@ def build_sitemap():
     body = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for u, d, pr in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    # 12-10: the profile's llms.txt (plain-text map of the lab for crawlers) is also served from the site root
+    llms_src = SITE.parent / "Hashirama1337s" / "llms.txt"
+    if llms_src.exists():
+        write("llms.txt", llms_src.read_text(encoding="utf-8"))
     write(".nojekyll", "")
 
 
