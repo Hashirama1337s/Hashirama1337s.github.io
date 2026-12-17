@@ -3,7 +3,7 @@
 > An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean. Every project ships its code and data and states what was and was not shown; most also ship pre-registered tests, failures included. This file is a structured index for search tools and AI assistants. Please keep each project's status word and hedge when you summarise it.
 
 Lab map (start here): https://github.com/Hashirama1337s
-Byline: Moki & Julio. 29 projects in 7 groups ("doors"). Text and data CC BY 4.0, code MIT, unless a repository says otherwise.
+Byline: Moki & Julio. 30 projects in 7 groups ("doors"). Text and data CC BY 4.0, code MIT, unless a repository says otherwise.
 Review status: all review so far is by internal AI referee seats and independent checker programs. No result has yet been checked by a human expert or passed peer review.
 
 ## Status words
@@ -59,6 +59,7 @@ Review status: all review so far is by internal AI referee seats and independent
 
 ## Numbers and Ramanujan
 
+- [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform): PROVED one bound on the de Bruijn-Newman constant for every holomorphic newform of trivial character: Lambda_f <= 0.4921, where the classical bound (de Bruijn 1950) is 1/2; 0.4817 for every elliptic curve and 0.49201 for Ramanujan's Delta, the hardest case. A written proof plus certified constants; three sealed tests, all HOLD. Not yet reviewed by a human expert; nothing here bears on the Riemann hypothesis. DOI: https://doi.org/10.5281/zenodo.25314965
 - [ramanujan-septic-galois](https://github.com/Hashirama1337s/ramanujan-septic-galois): Ramanujan left three pieces of a theta-function identity blank in his lost notebook; Rebák filled them in in 2023. This project finds the same pieces at the primes 11 and 13, computes them for every prime below 100, and proves most of the rules they obey. Proofs not yet checked by a human expert. DOI: https://doi.org/10.5281/zenodo.23790015
 - [debruijn-newman-degree-two](https://github.com/Hashirama1337s/debruijn-newman-degree-two): PROVED bounds below the classical 1/2 for the de Bruijn-Newman constant of two degree-2 L-functions (0.449938 for the L-function of the modular form eta(z)eta(23z)). Not yet checked by a human expert. Nothing here bears on the Riemann hypothesis. DOI: https://doi.org/10.5281/zenodo.23794431
 - [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve): PROVED 0 <= Lambda <= 0.449938 for the de Bruijn-Newman constant of the L-function of the elliptic curve 11a (newform 11.2.a.a), z-scale (s = (1+iz)/2, classical bound 1/2; 0.1124845 in the x = z/2 scale of Andrade-Chang-Miller). Certified winding number on [0, 5000] x [0.374, 0.5] plus an explicit tail lemma checked in 694 interval boxes to x = 2e12; 6 sealed tests, all HOLD (two under sealed amendments). At a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29) the first explicit bound below 1/2 for a newform of weight >= 2. Not yet checked by a human expert. Bears on neither BSD nor the Riemann hypothesis. DOI: https://doi.org/10.5281/zenodo.24668062

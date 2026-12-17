@@ -1,12 +1,12 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "0fe1b2d 2026-12-08",
+ "profile_commit": "8cc960d 2026-12-17",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",
   "statement_more_md": "A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, every certified step comes with the programs and outputs to replay it, and most projects ship a prediction written down and hashed before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.",
   "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
-  "doors_caption_md": "Seven doors, twenty-nine projects. Click a door to jump to its projects.",
+  "doors_caption_md": "Seven doors, thirty projects. Click a door to jump to its projects.",
   "doors": [
    {
     "slug": "puzzles-and-shapes",
@@ -32,9 +32,9 @@
    {
     "slug": "numbers-and-ramanujan",
     "name": "Numbers and Ramanujan",
-    "count_label": "3 projects",
+    "count_label": "4 projects",
     "tile": "brand/door-numbers.svg",
-    "alt": "Numbers and Ramanujan: 3 projects"
+    "alt": "Numbers and Ramanujan: 4 projects"
    },
    {
     "slug": "quantum-systems-and-their-parts",
@@ -258,6 +258,66 @@
  },
  "projects": [
   {
+   "repo": "debruijn-newman-every-newform",
+   "title": "A heat dial for every holomorphic newform of trivial character: one bound below 1/2",
+   "claim_md": "Warm the L-function of any holomorphic newform of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.",
+   "cff_title": "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921",
+   "zenodo_title": "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921",
+   "abstract": "For every holomorphic newform f of even weight k >= 2, any level N and trivial character, of either root number, the de Bruijn-Newman constant of L(s, f) satisfies Lambda_f <= c(k, N) = log(1 + 2 G0)/(4 G0) with G0 = (log Q + psi(9 + (k-1)/2) - 0.01)/34 - 1/144 and Q = sqrt(N)/(2 pi), in the scale where de Bruijn's 1950 bound is 1/2. The bound decreases in k and N, so Lambda_f <= 0.4921 for all such f, Lambda_Delta <= 0.49201 for Ramanujan's Delta (the worst case) and Lambda_E <= 0.4817 for every elliptic curve over Q. The proof follows the highest off-axis zero by a collective-contraction inequality and bounds an off-zero logarithmic derivative at height 17 from below using only the Gamma factor, the conductor and Deligne's bound; three error constants are certified once by ball arithmetic and serve every weight by monotonicity, six cases are certified, and every weight k >= 12 follows from Delta by a written argument. All computations ran under pass/fail bars sealed before the runs and were reproduced by independent second implementations. Not yet reviewed by a human expert.",
+   "version": "1.0.1",
+   "doi": "10.5281/zenodo.25314965",
+   "cff_doi": "10.5281/zenodo.25314965",
+   "door": "Numbers and Ramanujan",
+   "door_slug": "numbers-and-ramanujan",
+   "map_door": "Numbers and Ramanujan",
+   "hook_md": "One heat-flow bound for every holomorphic newform of trivial character: 0.4921 where 1950 gave 1/2, 0.4817 for every elliptic curve and 0.49201 for Ramanujan's Delta. Proved, every constant certified under rules sealed before the run.",
+   "summary": "PROVED one bound on the de Bruijn-Newman constant for every holomorphic newform of trivial character: Lambda_f <= 0.4921, where the classical bound (de Bruijn 1950) is 1/2; 0.4817 for every elliptic curve and 0.49201 for Ramanujan's Delta, the hardest case. A written proof plus certified constants; three sealed tests, all HOLD. Not yet reviewed by a human expert; nothing here bears on the Riemann hypothesis.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": null,
+   "date_published": "2026-12-17",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-12-17",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "de Bruijn-Newman constant",
+    "heat flow",
+    "modular forms",
+    "holomorphic newforms",
+    "L-functions",
+    "elliptic curves",
+    "Ramanujan Delta function",
+    "zeros of L-functions",
+    "Riemann hypothesis",
+    "certified computation",
+    "interval arithmetic",
+    "pre-registered tests"
+   ],
+   "paper": "paper.md",
+   "pdfs": [
+    "paper.pdf"
+   ],
+   "plain_md": [
+    "**The question.** Mathematicians attach to many objects (prime numbers, elliptic curves, modular forms) a function called an L-function. Its special points, the zeros, are like the notes the object plays, and the Riemann hypothesis and its cousins say that all the notes lie on one straight line. Nobody can prove that yet for the functions here. In 1950 N. G. de Bruijn asked a gentler question. Put the function on a dial that \"warms\" it, in the sense of the heat equation that spreads warmth through a metal bar. He proved that at dial setting 1/2 every note is on the line, for every such function. How far below 1/2 can that guarantee go? The smallest setting that works is the function's de Bruijn-Newman constant; if the Riemann hypothesis holds for it, the answer is 0 or below.",
+    "**The analogy.** Picture the notes that are off the line as balls hanging above and below a floor, in mirror pairs. Warming makes every ball pull every other ball toward the floor. De Bruijn watched the highest ball and counted only the pull of its own mirror image, directly beneath it; that alone brings it down by dial setting 1/2. But the whole crowd pulls the highest ball downward too. Weigh the crowd, and you can promise an earlier landing."
+   ],
+   "hero": {
+    "src": "figures/heat_dial.svg",
+    "alt": "The heat dial from 0 to 1/2 with one bar per weight, all ending just below 1/2, and a zoom showing the certified bound for each weight between 0.4816 and 0.4920",
+    "caption_md": null,
+    "bytes": 34439,
+    "file": "heat_dial.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/debruijn-newman-every-newform",
+   "zenodo": "https://zenodo.org/records/25314965",
+   "newest_rank": 0,
+   "pdf_title": "One heat-flow bound for every holomorphic newform of trivial character"
+  },
+  {
    "repo": "kerr-proca-twin-tunnel",
    "title": "The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole",
    "claim_md": "A cloud of dark photons around a spinning black hole leaks through two tunnels, not one: the second, one extra lap around the horizon, is predicted to be weaker by exactly the black hole's Hawking-temperature factor and to subtract from the first. Sealed before computing and measured at spin 0.9 on both sides of the threshold where the cloud flips from leaking to growing (high precision, not certified), the second tunnel's weight came out at -1 and the gap matched the Hawking value to 0.02%; a blind second solver agrees.",
@@ -314,7 +374,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kerr-proca-twin-tunnel",
    "zenodo": "https://zenodo.org/records/24983124",
-   "newest_rank": 0,
+   "newest_rank": 1,
    "pdf_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature"
   },
   {
@@ -377,7 +437,7 @@
    },
    "github": "https://github.com/Hashirama1337s/time-blind-twin",
    "zenodo": "https://zenodo.org/records/24868500",
-   "newest_rank": 1,
+   "newest_rank": 2,
    "pdf_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
   },
   {
@@ -401,7 +461,7 @@
    "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
    "date_published": "2026-11-30",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-17",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -440,7 +500,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 2,
+   "newest_rank": 3,
    "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
   {
@@ -503,7 +563,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 3,
+   "newest_rank": 4,
    "pdf_title": "The Page instanton has exactly one unstable direction"
   },
   {
@@ -567,7 +627,7 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 4,
+   "newest_rank": 5,
    "pdf_title": "Exact ceilings for channels with memory"
   },
   {
@@ -626,7 +686,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 5,
+   "newest_rank": 6,
    "pdf_title": null
   },
   {
@@ -689,7 +749,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 6,
+   "newest_rank": 7,
    "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
   {
@@ -749,7 +809,7 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 7,
+   "newest_rank": 8,
    "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
   {
@@ -804,7 +864,7 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 8,
+   "newest_rank": 9,
    "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
   {
@@ -868,7 +928,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 9,
+   "newest_rank": 10,
    "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
   {
@@ -929,7 +989,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 10,
+   "newest_rank": 11,
    "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
   {
@@ -988,7 +1048,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 11,
+   "newest_rank": 12,
    "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
   {
@@ -1047,7 +1107,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 12,
+   "newest_rank": 13,
    "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
   {
@@ -1107,7 +1167,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 13,
+   "newest_rank": 14,
    "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
   {
@@ -1166,7 +1226,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 14,
+   "newest_rank": 15,
    "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
   {
@@ -1225,7 +1285,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 15,
+   "newest_rank": 16,
    "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
   {
@@ -1284,7 +1344,7 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 16,
+   "newest_rank": 17,
    "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
   {
@@ -1345,7 +1405,7 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 17,
+   "newest_rank": 18,
    "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
   {
@@ -1369,7 +1429,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-17",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1409,7 +1469,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 18,
+   "newest_rank": 19,
    "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
   {
@@ -1471,7 +1531,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 19,
+   "newest_rank": 20,
    "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
   {
@@ -1533,7 +1593,7 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 20,
+   "newest_rank": 21,
    "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof"
   },
   {
@@ -1588,7 +1648,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 21,
+   "newest_rank": 22,
    "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
   {
@@ -1656,7 +1716,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 22,
+   "newest_rank": 23,
    "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
   {
@@ -1716,7 +1776,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 23,
+   "newest_rank": 24,
    "pdf_title": "Ueda's oscillator is chaotic: a certified proof"
   },
   {
@@ -1778,7 +1838,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 24,
+   "newest_rank": 25,
    "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
   {
@@ -1837,7 +1897,7 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 25,
+   "newest_rank": 26,
    "pdf_title": "Rikitake's dynamo is chaotic: a certified proof"
   },
   {
@@ -1896,7 +1956,7 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 26,
+   "newest_rank": 27,
    "pdf_title": "Szilassi polyhedra: two certified theorems"
   },
   {
@@ -1957,7 +2017,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 27,
+   "newest_rank": 28,
    "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
   {
@@ -2016,7 +2076,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 28,
+   "newest_rank": 29,
    "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
  ],
