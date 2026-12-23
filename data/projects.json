@@ -1,12 +1,12 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "e5cbbbf 2026-12-17",
+ "profile_commit": "ebe879e 2026-12-22",
  "lab": {
   "name": "Moki & Julio",
-  "statement_md": "An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with replayable certificates, and finite steps checked in Lean.",
-  "statement_more_md": "A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, every certified step comes with the programs and outputs to replay it, and most projects ship a prediction written down and hashed before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.",
+  "statement_md": "An independent lab for certified computation in mathematics and physics.",
+  "statement_more_md": "A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, so you can replay the certified steps yourself, and failed tests stay on the page.",
   "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
-  "doors_caption_md": "Seven doors, thirty-one projects. Click a door to jump to its projects.",
+  "doors_caption_md": "Seven doors, thirty-two projects. Click a door to jump to its projects.",
   "doors": [
    {
     "slug": "puzzles-and-shapes",
@@ -53,77 +53,99 @@
    {
     "slug": "information-and-codes",
     "name": "Information and codes",
-    "count_label": "3 projects",
+    "count_label": "4 projects",
     "tile": "brand/door-information.svg",
-    "alt": "Information and codes: 3 projects"
+    "alt": "Information and codes: 4 projects"
    }
   ],
-  "selected_intro_md": "Each line is one repository's headline claim, in its own status words. These seven have been through internal referee rounds only; **none has yet been read by a human expert or passed peer review.**",
-  "selected_header": [
-   "Result",
-   "Status",
-   "Archive"
-  ],
+  "selected_intro_md": "Our newest work first. These results have been through internal referee rounds only; **no human expert has checked them yet.**",
   "selected": [
    {
+    "repo": "certified-grabbag-ladder",
+    "tier": "newest",
+    "card": "brand/card-certified-grabbag-ladder.svg",
+    "alt": "The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size. CERTIFIED."
+   },
+   {
+    "repo": "debruijn-newman-delta-powers",
+    "tier": "newest",
+    "card": "brand/card-debruijn-newman-delta-powers.svg",
+    "alt": "Ramanujan's ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound. PROVED."
+   },
+   {
+    "repo": "debruijn-newman-every-newform",
+    "tier": "newest",
+    "card": "brand/card-debruijn-newman-every-newform.svg",
+    "alt": "One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2. PROVED."
+   },
+   {
     "repo": "kerr-proca-twin-tunnel",
-    "result_md": "**The twin tunnel.** A dark-photon cloud around a spinning black hole leaks through two tunnels, not one: the second is weaker by the horizon's Hawking factor, the Boltzmann factor at the black hole's temperature (matched to 0.02%) and subtracts from the first, on both sides of the superradiant threshold (spin 0.9, two tested points). A blind second solver agrees, and the result converts to the physical growth and decay rate. [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel)",
-    "status_md": "![NUMERICAL](brand/chips/numerical.svg) high precision, not certified; 5 sealed tests HOLD, 2 FAILED, 1 VOID",
-    "archive_md": "[10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)"
+    "tier": "newest",
+    "card": "brand/card-kerr-proca-twin-tunnel.svg",
+    "alt": "The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole's Hawking factor, at spin 0.9. NUMERICAL."
    },
    {
     "repo": "time-blind-twin",
-    "result_md": "**Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \\overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin)",
-    "status_md": "![PROVED](brand/chips/proved.svg) for two qubits and generic three-qubit worlds (the three-qubit step trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured",
-    "archive_md": "[10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500)"
+    "tier": "newest",
+    "card": "brand/card-time-blind-twin.svg",
+    "alt": "The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds. PROVED."
    },
    {
     "repo": "debruijn-newman-elliptic-curve",
-    "result_md": "**De Bruijn-Newman constant of an elliptic curve.** $`0 \\le \\Lambda \\le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve)",
-    "status_md": "![PROVED](brand/chips/proved.svg)",
-    "archive_md": "[10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062)"
+    "tier": "newest",
+    "card": "brand/card-debruijn-newman-elliptic-curve.svg",
+    "alt": "A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED."
    },
    {
     "repo": "certified-page-instanton",
-    "result_md": "**The Page instanton.** Page's 1978 Einstein metric on $`\\mathbb{CP}^2\\#\\overline{\\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\\Delta_L-2\\Lambda`$, all sectors counted; \"at least one\" was proved before, \"exactly one\" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton)",
-    "status_md": "![PROVED](brand/chips/proved.svg) two certificates (the second covers the four hardest cells); finite arithmetic in Lean",
-    "archive_md": "[10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248)"
+    "tier": "earlier",
+    "card": "brand/card-certified-page-instanton.svg",
+    "alt": "The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted. PROVED."
    },
    {
     "repo": "certified-trapdoor-channel",
-    "result_md": "**Blackwell's trapdoor channel (1961).** $`0.5749319 \\le C \\le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \\le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel)",
-    "status_md": "![CERTIFIED](brand/chips/certified.svg)",
-    "archive_md": "[10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961)"
+    "tier": "earlier",
+    "card": "brand/card-certified-trapdoor-channel.svg",
+    "alt": "Blackwell's trapdoor: Drop a ball in, a random one falls out. How much can you say? 0.57495 bits, per drop, to within 0.00002. CERTIFIED."
    },
    {
     "repo": "conic-records",
-    "result_md": "**Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records)",
-    "status_md": "exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg)",
-    "archive_md": "[10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371)"
+    "tier": "earlier",
+    "card": "brand/card-conic-records.svg",
+    "alt": "Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic. CERTIFIED."
    },
    {
     "repo": "certified-evans-coleman",
-    "result_md": "**Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\\gamma \\in [0.3558019224 \\pm 6.97\\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman)",
-    "status_md": "![PROVED](brand/chips/proved.svg)",
-    "archive_md": "[10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)"
+    "tier": "earlier",
+    "card": "brand/card-certified-evans-coleman.svg",
+    "alt": "The edge of a black hole: A solution sits right at the edge of collapse, and we prove it exists. One growing mode, counting round disturbances only. PROVED."
+   },
+   {
+    "repo": "certified-bowen-york-spin",
+    "tier": "earlier",
+    "card": "brand/card-certified-bowen-york-spin.svg",
+    "alt": "The spin ceiling: How fast can one family of computer-built black holes spin? 0.928200, the ceiling on J/M², to six digits. PROVED."
+   },
+   {
+    "repo": "certified-page-time",
+    "tier": "earlier",
+    "card": "brand/card-certified-page-time.svg",
+    "alt": "A black hole's turning point: In Page's model, when does the entropy of a black hole's glow turn around? 53.81%, of the way through the hole's life. PROVED."
    }
   ],
   "plain_words": [
    [
     "p",
-    "We do computational research: proofs a computer can check, very precise calculations with guaranteed error bars, and measurements of real devices. **The idea in one picture:** a kitchen where every dish arrives with its recipe, the shopping list, and a note on what burned. **Where the picture breaks:** tasting a dish is not proving it. Some results here are proofs that an independent checker program verifies; others are numerical, simulated or measured on one device. Each repository says which, claim by claim."
+    "We take questions that nobody has settled, work out an answer, and publish everything needed to check it. Some answers are proofs that a separate program has checked. Others are careful calculations, simulations, or measurements of one device. Each repository says which, claim by claim."
    ]
   ],
   "how_we_work": [
    [
     "ul",
     [
-     "**Certificates.** Certified steps use exact rational arithmetic or interval (ball) arithmetic with outward rounding. Each ships a certificate, a checker, the commands and the expected output, so anyone can replay it.",
-     "**Sealed predictions.** Before a decisive run, the prediction and its pass/fail bar are written down and hashed. The run is scored against that bar afterwards without moving it.",
-     "**Blind replication.** In most recent projects, headline numbers are recomputed by a separately briefed seat that works from the specification and does not see the first code or the prediction. Where a blind seat saw more, or a step was not replicated, the repository says so.",
-     "**Hostile referees.** In most recent projects, releases go through adversarial referee rounds by seats briefed to find errors, and the fixes are applied before release. This is not peer review.",
-     "**Lean.** Where a step reduces to a finite statement about numbers, it is checked in Lean 4 with Mathlib. Coverage is partial, and each repository lists what Lean checked.",
-     "**Failures on the record.** Failed and void tests stay on every scorecard, marked FAILED or VOID; corrections and errata are published in the open."
+     "**We predict first.** Before a decisive run, we write down the prediction and what would count as failure, and lock it.",
+     "**We show our failures.** Tests that did not pass stay on the page, marked FAILED or VOID.",
+     "**You can re-run it.** The certified steps come with the code, the data and the output you should see."
     ]
    ]
   ],
@@ -131,7 +153,7 @@
    [
     "ul",
     [
-     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says so in its first line. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.",
+     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.",
      "\"We found no earlier ...\" is a search floor (a dated search of named sources), not a clearance.",
      "Certified steps trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point, and some are conditional on cited results. Each repository names its assumptions.",
      "A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.",
@@ -141,7 +163,7 @@
    ],
    [
     "p",
-    "**Limits of individual projects.**"
+    "**Limits of some projects.**"
    ],
    [
     "ul",
@@ -159,19 +181,10 @@
      "time-blind-twin: the three-qubit theorem trusts the computer algebra system Singular (1 of its 168 charts was re-implemented independently) and holds outside an exceptional set of worlds it does not describe. The stray count $`2d(d-1)`$ is proved with multiplicity only; that it is the generic count is a conjecture with exact evidence at d = 3 to 6. Lean checks six short identities, not the theorems. Two qutrits are open.",
      "kerr-proca-twin-tunnel is a high-precision measurement, not certified: one spin (a = 0.9), one mode (S = +1, fundamental), m from 6 to 128, and no proof of the law (it rests on one named assumption in a WKB derivation). The law is tested at detunings of plus and minus 1/50 only; the exact-threshold test failed, and one sealed test was void (scorer bug). For the scalar cloud the two-term form is already known (Eperon, Ganchev and Santos); what is new is the vector cloud.",
      "certified-chen-lebrun-weber is conditional on the results it cites (listed in its paper), one of them a preprint.",
-     "certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one exists on a Calabi-Yau threefold). Its paper credits both."
-    ]
-   ]
-  ],
-  "recent_releases": [
-   [
-    "ul",
-    [
-     "**kerr-proca-twin-tunnel** v1.0 (December 2026). How fast a dark-photon cloud leaks into a spinning black hole, or grows from it, is one tunnelling factor minus a weaker one, spaced by the hole's Boltzmann factor; measured at high precision (not certified) and checked by a blind second solver; five sealed tests HOLD, two FAILED and one VOID, all kept.",
-     "**time-blind-twin** v1.0 (December 2026). A dance film with no label for which way it runs: real-number (\"time-blind\") probes of a quantum world miss its reversed twin and, for two qubits and generic three-qubit worlds, nothing else; five sealed tests, three HOLD and two FAILED, kept. Whether the same holds for two qutrits is open, and a sealed test of it is running.",
-     "**debruijn-newman-elliptic-curve** v1.0 (November 2026). The degree-two method ported to weight 2; six sealed tests, all HOLD (two under sealed amendments).",
-     "**certified-page-instanton** v1.0 (November 2026). Also identifies two coefficient slips in a published master equation and gives exact eigentensors built from Killing fields; twenty sealed tests, eleven FAILED and kept.",
-     "**exact-channel-ceilings** v1.1 (November 2026). Adds a rule for the degree of each exact ceiling, whose degree-80 prediction held under a sealed amendment, and a degree formula for the dicode erasure channel at every rational erasure rate (irreducibility proved; that it gives the optimum's field is a proof draft)."
+     "certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one exists on a Calabi-Yau threefold). Its paper credits both.",
+     "certified-grabbag-ladder gives windows, not exact Shannon capacities, for two or more balls; the strict fall is certified for 1 to 9 balls only, and its hand proofs are refereed internally.",
+     "debruijn-newman-delta-powers claims nothing past m = 20000 and does not prove that the bound tends to 0.",
+     "debruijn-newman-every-newform covers holomorphic newforms of trivial character only, and single functions can have better bounds. Neither bears on the Riemann hypothesis."
     ]
    ]
   ],
@@ -258,9 +271,69 @@
  },
  "projects": [
   {
+   "repo": "certified-grabbag-ladder",
+   "title": "The grabbag ladder: certified capacities of the many-ball trapdoor channel",
+   "claim_md": "Drop a ball into a bag and a random ball falls out. How much can you say that way? We prove that a bigger bag never carries more, and we pin down the answer between certified limits for bags of 1 to 9 balls.",
+   "cff_title": "The grabbag ladder: certified capacities of the many-ball trapdoor channel, and its zero-error feedback capacity",
+   "zenodo_title": "The grabbag ladder: certified capacities of the many-ball trapdoor channel, and its zero-error feedback capacity",
+   "abstract": "For the grabbag channel (the M-ball trapdoor channel) with two colours and worst initial state, certified floors and ceilings on the capacity with and without feedback for M = 1..9 show that the capacity strictly falls from each bag size to the next; feedback strictly helps at every M = 1..9. The capacity is proved nonincreasing in M for every M and number of colours (Pocket Lemma). The zero-error feedback capacity of the M-ball permuting jammer channel equals log2 lambda_M, the organizer rate of Ahlswede, Ye and Zhang (1990), so feedback strictly raises zero-error capacity for every M; and C_J(2,1) >= 4/11 disproves the value 1/3 guessed by Ahlswede and Kaspi (1987).",
+   "version": "1.0",
+   "doi": "10.5281/zenodo.25467964",
+   "cff_doi": "10.5281/zenodo.25467964",
+   "door": "Information and codes",
+   "door_slug": "information-and-codes",
+   "map_door": "Information and codes",
+   "hook_md": "A bag of M balls: drop one in, and a random one falls out. For bags of 1 to 9 balls, certified floors and ceilings with and without feedback, each rung strictly below the last; for every size, a proof that a bigger bag never does better; with feedback and zero errors, the exact answer for every bag size.",
+   "summary": "The grabbag channel of Chen and Sakai (arXiv:2611.24700): a bag of M balls, one ball dropped in and one random ball out per use. CERTIFIED floors and ceilings on the capacity for M = 1..9 with and without feedback (K = 2, worst initial state); the fall C_{M+1} < C_M is certified for M = 1..8; at M = 9 the feedback floor 0.224101184983 exceeds the no-feedback ceiling 0.184020759483. PROVED (hand proof, refereed): capacity is nonincreasing in M for every M and K (Pocket Lemma). Zero-error feedback capacity with known start equals log2 lambda_M, the organizer rate of Ahlswede-Ye-Zhang 1990; M = 4 closed forms Lean-checked. C_J(2,1) >= 4/11 for the unknown-start permuting jammer (Ahlswede-Kaspi 1987 guessed 1/3). Thirteen sealed tests: eight HOLD, five FAILED. Not yet reviewed by a human expert.",
+   "status_words": [
+    "CERTIFIED",
+    "PROVED"
+   ],
+   "sealed_line": "Thirteen sealed tests: eight HOLD, five FAILED.",
+   "date_published": "2026-12-20",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-12-22",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "trapdoor channel",
+    "grabbag channel",
+    "permuting channel",
+    "channels with memory",
+    "feedback capacity",
+    "zero-error capacity",
+    "finite-state channels",
+    "certified bounds",
+    "interval arithmetic",
+    "Q-graph",
+    "Lean 4",
+    "pre-registered tests"
+   ],
+   "paper": "PAPER.md",
+   "pdfs": [],
+   "plain_md": [
+    "**The question.** Put black and white balls in a bag. You drop in one ball of the colour you choose, and one ball, picked at random, falls out. That is all your friend sees. How much can you tell them per ball? David Blackwell described the one-ball bag in 1961. In 2026 Chen and Sakai studied bigger bags and left a simple question open: does a bigger bag always carry less?",
+    "**The analogy.** Think of a cloakroom. Each time you hand in a coat, the attendant gives your friend a random coat from the rack. With a tiny rack, your own coat often comes straight back out, so your friend learns a lot. With a big rack, it gets lost among older coats."
+   ],
+   "hero": {
+    "src": "figures/ladder.svg",
+    "alt": "Certified brackets for bags of 1 to 9 balls, with and without feedback, and the zero-error capacities with and without feedback",
+    "caption_md": null,
+    "bytes": 32187,
+    "file": "ladder.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/certified-grabbag-ladder",
+   "zenodo": "https://zenodo.org/records/25467964",
+   "newest_rank": 0,
+   "header_alt": "The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size.",
+   "pdf_title": null
+  },
+  {
    "repo": "debruijn-newman-delta-powers",
    "title": "Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000",
-   "claim_md": "Ramanujan's Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved bound: 0.49201 for Delta itself (published in our earlier release; reproduced here), and below 2 log2(m)/m for every power m from 2 to 20000, down to below 0.0014 at m = 20000. The classical 1950 guarantee is 1/2 on every rung. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.",
+   "claim_md": "Ramanujan's Delta function builds a ladder of ever more complicated functions. We prove a limit on how much \"warming\" each of the first 20,000 rungs needs before all its zeros line up, and that limit falls below 0.0014 at the top.",
    "cff_title": "Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000",
    "zenodo_title": "Heat-dial bounds for the symmetric powers of Ramanujan's Delta: Lambda(Sym^m Delta) < 2 log2(m)/m for 2 <= m <= 20000",
    "abstract": "For Ramanujan's Delta function and every m from 1 to 20000, the de Bruijn-Newman constant of the symmetric power L-function L(s, Sym^m Delta) (degree m + 1, conductor 1) satisfies Lambda <= c_m, in the scale where de Bruijn's 1950 bound is 1/2: c_1 <= 0.49201 for Delta, c_m strictly decreasing for m = 1 to 16, and c_m < 2 log2(m)/m for every m from 2 to 20000, with max c_m m / log2(m) = 1.9142343 at m = 19483 and c_20000 <= 0.00136481. The proof runs a published degree-free contraction chain with a complex-saddle far-field lemma; the only coefficient inputs are Deligne's bound and Newton-Thorne symmetric power functoriality. At fixed measuring height 17 the method works to m = 280 and is certified to fail at m = 320; a height rising like log2(m) removes that wall up to m = 20000. Three computations ran under pass/fail bars sealed before the runs, all held. Not yet reviewed by a human expert.",
@@ -270,7 +343,7 @@
    "door": "Numbers and Ramanujan",
    "door_slug": "numbers-and-ramanujan",
    "map_door": "Numbers and Ramanujan",
-   "hook_md": "Ramanujan's Delta builds a ladder of L-functions, one for each power m. Every rung from m = 2 to 20000 has heat dial below 2 log2(m)/m, down to below 0.0014 at m = 20000, where 1950 gave 1/2. Proved, every constant certified under rules sealed before the runs.",
+   "hook_md": "Ramanujan's Delta builds a ladder of L-functions, one for each power m. Every rung from m = 1 to 20000 has a heat dial proved to be below 1/2, the 1950 value, falling below 0.0014 at m = 20000. Proved, every constant certified under rules sealed before the runs.",
    "summary": "PROVED de Bruijn-Newman bounds for the symmetric power L-functions L(s, Sym^m Delta) of Ramanujan's Delta: Lambda(Sym^m Delta) < 2 log2(m)/m for every m from 2 to 20000 (below 0.0014 at m = 20000), where the classical bound (de Bruijn 1950) is 1/2; 0.49201 for Delta itself (m = 1, from the earlier release). A written proof plus certified constants; three sealed tests, all HOLD. Not claimed: anything past m = 20000, or that the constant tends to 0. Not yet reviewed by a human expert; nothing here bears on the Riemann hypothesis.",
    "status_words": [
     "PROVED"
@@ -278,7 +351,7 @@
    "sealed_line": null,
    "date_published": "2026-12-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-17",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -298,8 +371,8 @@
    "paper": "paper.md",
    "pdfs": [],
    "plain_md": [
-    "**The question.** Mathematicians attach to many objects a function called an L-function. Its zeros are like the notes the object plays, and the Riemann hypothesis and its cousins say that all the notes lie on one straight line. Nobody can prove that for the functions here. In 1950 N. G. de Bruijn asked a gentler question: put the function on a dial that \"warms\" it, in the sense of the heat equation, and ask how much warming is needed before every note is on the line. He proved that dial setting 1/2 is enough for the Riemann zeta function, and his strip theorem gives the same 1/2 for every function here. Ramanujan's Delta function gives not one L-function but a whole ladder: its symmetric powers, one for each m = 1, 2, 3, ..., where rung m has degree m + 1 (it plays m + 1 \"voices\" at once). How far below 1/2 can the dial go, rung by rung, as the ladder climbs?",
-    "**The analogy.** Picture a microphone hanging above a choir. Each rung of the ladder adds singers, so the chorus (the pull that brings the notes to the line) gets louder. But each new singer also brings chatter (the coefficients we do not know, of which we use only a worst-case size). With the microphone at a fixed height, the chatter grows faster than the chorus and finally drowns it. Raise the microphone one step every time the choir doubles, and the chatter stays at the same level while the chorus keeps growing."
+    "**The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?",
+    "**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus wins."
    ],
    "hero": {
     "src": "figures/dial_ladder.svg",
@@ -310,13 +383,14 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-delta-powers",
    "zenodo": "https://zenodo.org/records/25332220",
-   "newest_rank": 0,
+   "newest_rank": 1,
+   "header_alt": "Ramanujan's ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound.",
    "pdf_title": null
   },
   {
    "repo": "debruijn-newman-every-newform",
    "title": "A heat dial for every holomorphic newform of trivial character: one bound below 1/2",
-   "claim_md": "Warm the L-function of any holomorphic newform of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.",
+   "claim_md": "One number for infinitely many functions: warm the L-function of any holomorphic newform of trivial character, and all its zeros line up by dial setting 0.4921. Since 1950 the guarantee had been 1/2.",
    "cff_title": "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921",
    "zenodo_title": "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921",
    "abstract": "For every holomorphic newform f of even weight k >= 2, any level N and trivial character, of either root number, the de Bruijn-Newman constant of L(s, f) satisfies Lambda_f <= c(k, N) = log(1 + 2 G0)/(4 G0) with G0 = (log Q + psi(9 + (k-1)/2) - 0.01)/34 - 1/144 and Q = sqrt(N)/(2 pi), in the scale where de Bruijn's 1950 bound is 1/2. The bound decreases in k and N, so Lambda_f <= 0.4921 for all such f, Lambda_Delta <= 0.49201 for Ramanujan's Delta (the worst case) and Lambda_E <= 0.4817 for every elliptic curve over Q. The proof follows the highest off-axis zero by a collective-contraction inequality and bounds an off-zero logarithmic derivative at height 17 from below using only the Gamma factor, the conductor and Deligne's bound; three error constants are certified once by ball arithmetic and serve every weight by monotonicity, six cases are certified, and every weight k >= 12 follows from Delta by a written argument. All computations ran under pass/fail bars sealed before the runs and were reproduced by independent second implementations. Not yet reviewed by a human expert.",
@@ -334,7 +408,7 @@
    "sealed_line": null,
    "date_published": "2026-12-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-17",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -358,8 +432,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The question.** Mathematicians attach to many objects (prime numbers, elliptic curves, modular forms) a function called an L-function. Its special points, the zeros, are like the notes the object plays, and the Riemann hypothesis and its cousins say that all the notes lie on one straight line. Nobody can prove that yet for the functions here. In 1950 N. G. de Bruijn asked a gentler question. Put the function on a dial that \"warms\" it, in the sense of the heat equation that spreads warmth through a metal bar. He proved that at dial setting 1/2 every note is on the line, for every such function. How far below 1/2 can that guarantee go? The smallest setting that works is the function's de Bruijn-Newman constant; if the Riemann hypothesis holds for it, the answer is 0 or below.",
-    "**The analogy.** Picture the notes that are off the line as balls hanging above and below a floor, in mirror pairs. Warming makes every ball pull every other ball toward the floor. De Bruijn watched the highest ball and counted only the pull of its own mirror image, directly beneath it; that alone brings it down by dial setting 1/2. But the whole crowd pulls the highest ball downward too. Weigh the crowd, and you can promise an earlier landing."
+    "**The question.** Mathematicians attach a function to many objects, such as elliptic curves and modular forms. Its zeros are like the notes the object plays, and the Riemann hypothesis and its cousins say they all lie on one line. Nobody can prove that here. So we ask how much you must \"warm\" the function, the way heat spreads through metal, before every note is on the line. The smallest setting that works is called the de Bruijn-Newman constant. De Bruijn's 1950 answer is 1/2 at most. Can we promise less, for all of them at once?",
+    "**The analogy.** Picture the stray notes as balls floating above and below a floor, in mirror pairs. Warming makes every ball pull on every other. De Bruijn counted only the pull between the highest ball and its own mirror image. But the whole crowd is pulling too. Weigh the crowd, and you can promise an earlier landing."
    ],
    "hero": {
     "src": "figures/heat_dial.svg",
@@ -370,13 +444,14 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-every-newform",
    "zenodo": "https://zenodo.org/records/25314965",
-   "newest_rank": 1,
+   "newest_rank": 2,
+   "header_alt": "One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2.",
    "pdf_title": "One heat-flow bound for every holomorphic newform of trivial character"
   },
   {
    "repo": "kerr-proca-twin-tunnel",
    "title": "The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole",
-   "claim_md": "A cloud of dark photons around a spinning black hole leaks through two tunnels, not one: the second, one extra lap around the horizon, is predicted to be weaker by exactly the black hole's Hawking-temperature factor and to subtract from the first. Sealed before computing and measured at spin 0.9 on both sides of the threshold where the cloud flips from leaking to growing (high precision, not certified), the second tunnel's weight came out at -1 and the gap matched the Hawking value to 0.02%; a blind second solver agrees.",
+   "claim_md": "A cloud of dark photons around a spinning black hole leaks through two tunnels, not one. The second is weaker by the hole's Hawking-temperature factor, and it subtracts from the first. Measured at one spin to high precision, not proved: the gap matches the Hawking value to 0.02%.",
    "cff_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
    "zenodo_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
    "abstract": "For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent |omega - m Omega_H|/T_H, uniformly on both sides of threshold; tested at delta = +-1/50 (the linear crossover was not sampled). Measured at finite m (m = 6 to 128; high precision, not certified), all sealed bands pass: in conditional fits the second exponential has weight -1, the absolute constant is the predicted one, and the spacing is within 1.63e-4 of the Hawking value. A blind second solver agrees, the conversion to the physical growth and decay rate holds with its predicted 1/m term, and the Borel singularity of the 1/m series sits at the first tunnelling action with the predicted constant. Every test was pre-registered; the scorecard lists two FAILED tests and one VOID test beside the five that held. Limits: one spin, one mode, finite m; no interval certification and no proof of the law.",
@@ -394,7 +469,7 @@
    "sealed_line": "5 sealed tests HOLD, 2 FAILED, 1 VOID.",
    "date_published": "2026-12-08",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -430,7 +505,8 @@
    },
    "github": "https://github.com/Hashirama1337s/kerr-proca-twin-tunnel",
    "zenodo": "https://zenodo.org/records/24983124",
-   "newest_rank": 2,
+   "newest_rank": 3,
+   "header_alt": "The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole's Hawking factor, at spin 0.9.",
    "pdf_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature"
   },
   {
@@ -454,7 +530,7 @@
    "sealed_line": "Five sealed tests listed, including two FAILED.",
    "date_published": "2026-12-05",
    "date_source": "git tag v1.0",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -493,7 +569,8 @@
    },
    "github": "https://github.com/Hashirama1337s/time-blind-twin",
    "zenodo": "https://zenodo.org/records/24868500",
-   "newest_rank": 3,
+   "newest_rank": 4,
+   "header_alt": "The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds.",
    "pdf_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
   },
   {
@@ -509,7 +586,7 @@
    "door": "Numbers and Ramanujan",
    "door_slug": "numbers-and-ramanujan",
    "map_door": "Numbers and Ramanujan",
-   "hook_md": "The same constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.",
+   "hook_md": "The same constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound below 1/2 for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.",
    "summary": "PROVED 0 <= Lambda <= 0.449938 for the de Bruijn-Newman constant of the L-function of the elliptic curve 11a (newform 11.2.a.a), z-scale (s = (1+iz)/2, classical bound 1/2; 0.1124845 in the x = z/2 scale of Andrade-Chang-Miller). Certified winding number on [0, 5000] x [0.374, 0.5] plus an explicit tail lemma checked in 694 interval boxes to x = 2e12; 6 sealed tests, all HOLD (two under sealed amendments). At a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29) the first explicit bound below 1/2 for a newform of weight >= 2. Not yet checked by a human expert. Bears on neither BSD nor the Riemann hypothesis.",
    "status_words": [
     "PROVED"
@@ -517,7 +594,7 @@
    "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
    "date_published": "2026-11-30",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-17",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -556,7 +633,8 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 4,
+   "newest_rank": 5,
+   "header_alt": "A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2).",
    "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
   {
@@ -582,7 +660,7 @@
    "sealed_line": "20 sealed tests: 9 HOLD, 11 FAILED.",
    "date_published": "2026-11-29",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -619,7 +697,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 5,
+   "newest_rank": 6,
+   "header_alt": "The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted.",
    "pdf_title": "The Page instanton has exactly one unstable direction"
   },
   {
@@ -645,7 +724,7 @@
    "sealed_line": "Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID.",
    "date_published": "2026-11-28",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -683,7 +762,8 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 6,
+   "newest_rank": 7,
+   "header_alt": "Exact ceilings: Computed limits for channels with memory turn out to hide exact numbers. 29 ceilings, written exactly, with certificates.",
    "pdf_title": "Exact ceilings for channels with memory"
   },
   {
@@ -707,7 +787,7 @@
    "sealed_line": null,
    "date_published": "2026-11-23",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -742,7 +822,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 7,
+   "newest_rank": 8,
+   "header_alt": "Channels that remember: Three classic channels remember your last symbol. How much can they carry? 15 windows, certified: three channels, five noise levels.",
    "pdf_title": null
   },
   {
@@ -766,7 +847,7 @@
    "sealed_line": null,
    "date_published": "2026-11-22",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -805,7 +886,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 8,
+   "newest_rank": 9,
+   "header_alt": "Blackwell's trapdoor: Drop a ball in, a random one falls out. How much can you say? 0.57495 bits, per drop, to within 0.00002.",
    "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
   {
@@ -829,7 +911,7 @@
    "sealed_line": null,
    "date_published": "2026-11-21",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -865,7 +947,8 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 9,
+   "newest_rank": 10,
+   "header_alt": "Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic.",
    "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
   {
@@ -889,7 +972,7 @@
    "sealed_line": null,
    "date_published": "2026-11-20",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -920,7 +1003,8 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 10,
+   "newest_rank": 11,
+   "header_alt": "The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.",
    "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
   {
@@ -944,7 +1028,7 @@
    "sealed_line": null,
    "date_published": "2026-11-19",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -984,7 +1068,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 11,
+   "newest_rank": 12,
+   "header_alt": "The dark-matter ball: A ball of dark matter with one hollow shell inside. When is it stable? 1.597 to 1.983, linearly stable central amplitudes, one family.",
    "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
   {
@@ -1009,7 +1094,7 @@
    "sealed_line": "5 sealed tests listed: 1 HOLD, 4 FAILED by item.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1045,7 +1130,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 12,
+   "newest_rank": 13,
+   "header_alt": "The quantum nudge: The quantum push on a collapsing ball of light: the part geometry fixes. +3.4616358, toward trapping; assumes a self-similar state.",
    "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
   {
@@ -1069,7 +1155,7 @@
    "sealed_line": "2 sealed tests listed, 1 FAILED.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1104,7 +1190,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 13,
+   "newest_rank": 14,
+   "header_alt": "A black hole's turning point: In Page's model, when does the entropy of a black hole's glow turn around? 53.81%, of the way through the hole's life.",
    "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
   {
@@ -1128,7 +1215,7 @@
    "sealed_line": "9 sealed tests listed, 3 FAILED, 2 VOID.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1163,7 +1250,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 14,
+   "newest_rank": 15,
+   "header_alt": "The edge of a black hole: A solution sits right at the edge of collapse, and we prove it exists. One growing mode, counting round disturbances only.",
    "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
   {
@@ -1187,7 +1275,7 @@
    "sealed_line": "17 sealed tests listed, 1 FAILED (re-tested).",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1223,7 +1311,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 15,
+   "newest_rank": 16,
+   "header_alt": "The spin ceiling: How fast can one family of computer-built black holes spin? 0.928200, the ceiling on J/M², to six digits.",
    "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
   {
@@ -1247,7 +1336,7 @@
    "sealed_line": "15 sealed tests listed, 3 FAILED, 4 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1282,7 +1371,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 16,
+   "newest_rank": 17,
+   "header_alt": "Pinning down a hidden shape: A curved space nobody can write down, held close to one that we can. Within 0.29%, at bubble size 0.01 (conditional).",
    "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
   {
@@ -1306,7 +1396,7 @@
    "sealed_line": "30 sealed tests listed, 16 FAILED, 1 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1341,7 +1431,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 17,
+   "newest_rank": 18,
+   "header_alt": "A metric with an address: Since 2008 we knew only that this space exists. Now it is located. 5.5 in 100 million, distance to our computed copy (conditional).",
    "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
   {
@@ -1363,7 +1454,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1400,7 +1491,8 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 18,
+   "newest_rank": 19,
+   "header_alt": "Where the fluid ends: Some hot plasmas behave like a fluid. We followed where that picture fails. 3 to 32,768, dimensions followed (no error bounds).",
    "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
   {
@@ -1424,7 +1516,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1461,7 +1553,8 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 19,
+   "newest_rank": 20,
+   "header_alt": "When a black string breaks: In many dimensions, when does a black string start to break apart? 13 exact terms, where five were known.",
    "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
   {
@@ -1485,7 +1578,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-17",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1525,7 +1618,8 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 20,
+   "newest_rank": 21,
+   "header_alt": "A heat dial in degree two: How much warming lines up the zeros of one modular form? 0.449938, at most, where classical theory gives 1/2.",
    "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
   {
@@ -1547,7 +1641,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1587,7 +1681,8 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 21,
+   "newest_rank": 22,
+   "header_alt": "Ramanujan's blank spaces: Rebák filled his lost-notebook blanks. We followed the pattern to more primes. Primes 5 to 97, the first piece's exact equation, certified.",
    "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
   {
@@ -1612,7 +1707,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1649,7 +1744,8 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 22,
+   "newest_rank": 23,
+   "header_alt": "Chaos hidden in a laser: Chaos provably lives in this model, yet long simulations settle into a rhythm. Every 16 periods, the rhythm repeats (numerical, not proved).",
    "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof"
   },
   {
@@ -1671,7 +1767,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1704,7 +1800,8 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 23,
+   "newest_rank": 24,
+   "header_alt": "Checking a qubit search: We re-ran a published search against certified best answers. 6 of 10, splits matched the best; 4 were 2 to 3.4x off.",
    "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
   {
@@ -1728,7 +1825,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1772,7 +1869,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 24,
+   "newest_rank": 25,
+   "header_alt": "Ways to split a quantum world: Which ways of cutting a quantum system into parts are stable? All classified, when no two energy levels coincide.",
    "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
   {
@@ -1796,7 +1894,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1832,7 +1930,8 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 25,
+   "newest_rank": 26,
+   "header_alt": "Ueda's oscillator: Called chaotic for decades because of simulations. Now there is a proof. Chaos, proved, at one setting, by two rigorous checkers.",
    "pdf_title": "Ueda's oscillator is chaotic: a certified proof"
   },
   {
@@ -1856,7 +1955,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1894,7 +1993,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 26,
+   "newest_rank": 27,
+   "header_alt": "A smart mirror for Wi-Fi: One small cell with one on/off state, serving two Wi-Fi ranges. 15 mm across, simulation only.",
    "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
   {
@@ -1918,7 +2018,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1953,7 +2053,8 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 27,
+   "newest_rank": 28,
+   "header_alt": "The flipping dynamo: A 1958 model of a planet's magnetic field flipping back and forth. 3 settings, proved chaotic at each one.",
    "pdf_title": "Rikitake's dynamo is chaotic: a certified proof"
   },
   {
@@ -1977,7 +2078,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -2012,7 +2113,8 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 28,
+   "newest_rank": 29,
+   "header_alt": "Every face touches every face: Seven hexagons in a ring, each sharing an edge with all the others. Exactly one, un-dented face (no overarching faces).",
    "pdf_title": "Szilassi polyhedra: two certified theorems"
   },
   {
@@ -2034,7 +2136,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -2073,7 +2175,8 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 29,
+   "newest_rank": 30,
+   "header_alt": "Record packings: How tightly can equal circles and spheres be packed? 6,071 records set, 4,063 were still the best on 2026-10-18.",
    "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
   {
@@ -2097,7 +2200,7 @@
    "sealed_line": null,
    "date_published": "2026-09-27",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-22",
    "branch": "main",
    "license": [
     "MIT"
@@ -2132,7 +2235,8 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 30,
+   "newest_rank": 31,
+   "header_alt": "What a Kinect can say: Between 1 and 4 metres, our Kinect cannot report just any distance. 259 distances, and nothing in between.",
    "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
  ],

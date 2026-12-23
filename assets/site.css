@@ -139,3 +139,11 @@ footer.site p { margin: 0.4em 0; }
   body { background: #fff; color: #000; }
   a { color: #000; }
 }
+
+/* illustrated cards and project headers */
+.art-cards { list-style: none; padding: 0; margin: 0 0 1.4em; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+.art-cards a { display: block; border-radius: 12px; transition: transform 0.15s ease, filter 0.15s ease; }
+.art-cards a:hover { transform: translateY(-2px); filter: drop-shadow(0 0 6px rgba(57, 255, 20, 0.35)); }
+.art-cards img, .banner { display: block; width: 100%; height: auto; }
+.banner { margin: 0 0 1.2em; }
+.card .art { margin: 0 0 8px; }

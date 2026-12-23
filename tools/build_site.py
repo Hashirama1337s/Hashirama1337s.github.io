@@ -394,8 +394,10 @@ def write(rel, text):
 
 def project_card(p, show_door=True, h=3):
     door = f'<span class="door-tag">{ESC(p["door"])}</span>' if show_door else ""
+    art = f"/assets/brand/art/{p['repo']}.svg"
+    icon = f'<img class="art" src="{art}" alt="" width="75" height="69" loading="lazy" />' if (SITE / art.lstrip("/")).is_file() else ""
     return f"""<li class="card">
-<h{h}><a href="/projects/{p["repo"]}/">{md(p["title"], p["repo"], False)}</a></h{h}>
+{icon}<h{h}><a href="/projects/{p["repo"]}/">{md(p["title"], p["repo"], False)}</a></h{h}>
 <p>{md(p["hook_md"] or p["claim_md"])}</p>
 <p class="meta">{door}{chips(p["status_words"])}<span class="date">{p["date_published"]}</span></p>
 </li>"""
@@ -407,7 +409,10 @@ def build_index():
     doors = "".join(
         f'<li><a href="/doors/#{d["slug"]}"><img src="/assets/{d["tile"]}" width="200" height="84" alt="{ESC(d["alt"])}" /></a></li>'
         for d in LABD["doors"])
-    sel_rows = [[s["result_md"], s["status_md"], s["archive_md"]] for s in LABD["selected"]]
+    def art_cards(tier):
+        return '<ul class="art-cards">' + "".join(
+            f'<li><a href="/projects/{s["repo"]}/"><img src="/assets/{s["card"]}" width="410" height="196" alt="{ESC(s["alt"])}" /></a></li>'
+            for s in LABD["selected"] if s["tier"] == tier) + "</ul>"
     all_rows = []
     for p in PROJECTS:
         all_rows.append(f'<tr><td data-label="Project"><a href="/projects/{p["repo"]}/">{p["repo"]}</a></td>'
@@ -421,20 +426,17 @@ def build_index():
 <p>{md(LABD["statement_more_md"])}</p>
 </div>
 </section>
-<section class="wrap" aria-labelledby="doors-h">
-<h2 id="doors-h">Seven doors</h2>
-<ul class="doors">{doors}</ul>
-<p class="muted center">{ESC(LABD["doors_caption_md"].replace("Click a door to jump to its projects.", "Pick a door to see its projects."))}</p>
-</section>
 <section class="wrap" aria-labelledby="sel-h">
 <h2 id="sel-h">Selected results</h2>
 <p>{md(LABD["selected_intro_md"])}</p>
-{table_html(LABD["selected_header"], sel_rows, cls="tbl sel")}
+{art_cards("newest")}
+<h3>Earlier highlights</h3>
+{art_cards("earlier")}
 </section>
-<section class="wrap" aria-labelledby="rec-h">
-<h2 id="rec-h">Recent releases</h2>
-{blocks_html(LABD["recent_releases"])}
-<ul class="cards">{"".join(project_card(p) for p in PROJECTS[:6])}</ul>
+<section class="wrap" aria-labelledby="doors-h">
+<h2 id="doors-h">Explore by topic</h2>
+<ul class="doors">{doors}</ul>
+<p class="muted center">{ESC(LABD["doors_caption_md"].replace("Click a door to jump to its projects.", "Pick a door to see its projects."))}</p>
 </section>
 <section class="wrap" aria-labelledby="plain-h">
 <h2 id="plain-h">In plain words</h2>
@@ -587,6 +589,8 @@ def build_project(p):
     extra = "".join(f'<meta name="{k}" content="{ESC(v)}" />\n' for k, v in hw)
     extra += f'<meta property="article:published_time" content="{p["date_published"]}" />\n'
 
+    banner = (f'<img class="banner" src="/projects/{repo}/header.svg" alt="{ESC(p["header_alt"])}" width="840" height="230" />'
+              if p.get("header_alt") else "")
     hero = ""
     if p["hero"]:
         h = p["hero"]
@@ -613,6 +617,7 @@ def build_project(p):
 <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">{LABH}</a></li><li><a href="/doors/#{p["door_slug"]}">{ESC(p["door"])}</a></li><li aria-current="page">{ESC(repo)}</li></ol></nav>
 <h1>{md(p["title"], repo, False)}</h1>
 <p class="lead claim">{md(p["claim_md"], repo)}</p>
+{banner}
 <p class="meta">{chips(p["status_words"])}<span class="date">Published <time datetime="{p["date_published"]}">{p["date_published"]}</time>{ver}</span> · <span>{LABH}</span></p>
 <ul class="actions">
 <li><a class="btn primary" href="{p["github"]}" rel="noopener">Repository on GitHub</a></li>

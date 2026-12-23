@@ -8,9 +8,10 @@ excerpts, figures, metadata, doors and DOIs all come from the repositories thems
 
 Inputs per repository: README.md (H1, the bold claim, the "In plain words" section, the first figure), CITATION.cff,
 .zenodo.json, git tags and dates. Inputs from the profile repository: README.md (statement, doors, Selected results,
-How we work, What we do not claim, Recent releases, the map of the lab, status words, All projects) and llms.txt
+How we work, What we do not claim, the map of the lab, status words, All projects) and llms.txt
 (each project's one-line status summary).
 """
+import html
 import json
 import re
 import shutil
@@ -114,6 +115,12 @@ def table_link(cell):
 
 # ---------------------------------------------------------------- profile README
 
+def unfold(body, keep_title=False):
+    """Drop the <details> wrapper GitHub uses to fold a section; its summary becomes a bold lead line or goes."""
+    body = re.sub(r"</?details>\n?", "", body)
+    return re.sub(r"<summary><b>(.+?)</b></summary>", r"**\1.**" if keep_title else "", body)
+
+
 def parse_profile():
     md = read(PUSH / PROFILE / "README.md")
     sec = sections(md)
@@ -124,27 +131,28 @@ def parse_profile():
     lab["statement_more_md"] = " ".join(m.group(2).split())
     # its own line, or the tail of the "Website" line since the profile linked the site
     lab["licence_line_md"] = re.search(r"(?:^|· )(Moki & Julio · .+)$", head, re.M).group(1)
-    lab["doors_caption_md"] = re.sub(r"<[^>]+>", "", re.search(r"<sub>(.+?)</sub>", head).group(1))
+    topics = sec["Explore by topic"]
+    lab["doors_caption_md"] = re.sub(r"<[^>]+>", "", re.search(r"<sub>(.+?)</sub>", topics).group(1))
     lab["doors"] = []
-    for slug, svg, alt in re.findall(r'href="#user-content-([a-z0-9-]+)"><img src="(brand/door-[a-z]+\.svg)"[^>]*alt="([^"]+)"', head):
+    for slug, svg, alt in re.findall(r'href="#user-content-([a-z0-9-]+)"><img src="(brand/door-[a-z]+\.svg)"[^>]*alt="([^"]+)"', topics):
         name, count = alt.split(": ")
         lab["doors"].append({"slug": slug, "name": name, "count_label": count, "tile": svg, "alt": alt})
 
     sel = blocks(sec["Selected results"])
     lab["selected_intro_md"] = next(t for k, t in sel if k == "p")
-    rows = next(t for k, t in sel if k == "table")
-    lab["selected_header"] = rows[0]
+    # the illustrated cards: newest results first, then the "Earlier highlights" group
     lab["selected"] = []
-    for r in rows[1:]:
-        repo = re.search(rf"\]\({re.escape(GH)}/([a-z0-9-]+)\)", r[0]).group(1)
-        lab["selected"].append({"repo": repo, "result_md": r[0], "status_md": r[1], "archive_md": r[2]})
+    for tier, part in zip(("newest", "earlier"), sec["Selected results"].split("### Earlier highlights")):
+        for repo, svg, alt in re.findall(rf'<a href="{re.escape(GH)}/([a-z0-9-]+)"><img src="(brand/card-[a-z0-9-]+\.svg)"[^>]*alt="([^"]+)"', part):
+            lab["selected"].append({"repo": repo, "tier": tier, "card": svg, "alt": html.unescape(alt)})
+    if not {s["tier"] for s in lab["selected"]} == {"newest", "earlier"}:
+        raise SystemExit("build_data: the profile's Selected results cards were not found")
 
     lab["plain_words"] = blocks(sec["In plain words"])
-    lab["how_we_work"] = blocks(sec["How we work"])
-    lab["do_not_claim"] = blocks(sec["What we do not claim"])
-    lab["recent_releases"] = blocks(sec["Recent releases"])
+    lab["how_we_work"] = blocks(unfold(sec["How we work"]).split("- **Certificates.**")[0])
+    lab["do_not_claim"] = blocks(unfold(sec["What we do not claim"], keep_title=True))
     lab["status_words"] = [b for b in blocks(sec["How to read any of our repositories"]) if b[0] in ("table", "p")]
-    lab["glossary"] = blocks(sec["Words you will meet"])
+    lab["glossary"] = blocks(unfold(sec["Words you will meet"]))
     lab["footer_md"] = md.rstrip().splitlines()[-1].strip().strip("*")
 
     # the map of the lab: door -> [(repo, hook)]
@@ -156,13 +164,13 @@ def parse_profile():
             door_of_map[mm.group(1)] = door_name
     lab["map_intro_md"] = blocks(sec["The map of the lab"].split("\n### ", 1)[0])[0][1]
 
-    allp = next(t for k, t in blocks(sec["All projects"]) if k == "table")
+    allp = next(t for k, t in blocks(unfold(sec["All projects"])) if k == "table")
     order = []
     for r in allp[1:]:
         repo, _ = table_link(r[0])
         doi = re.search(r"doi:(10\.\d+/[^\]]+)\]", r[2]).group(1)
         order.append({"repo": repo, "door": r[1], "doi": doi})
-    lab["all_projects_intro_md"] = next(t for k, t in blocks(sec["All projects"]) if k == "p")
+    lab["all_projects_intro_md"] = next(t for k, t in blocks(unfold(sec["All projects"])) if k == "p")
     return lab, hooks, door_of_map, order
 
 
@@ -213,7 +221,7 @@ def hero(repo_dir, readme):
     lines = readme.splitlines()
     for i, line in enumerate(lines):
         for alt, src in re.findall(r"!\[([^\]]*)\]\(([^)\s]+)\)", line):
-            if re.search(r"brand/(doi|licen|lab|icon|chips)|scorecard|SCORECARD", src) or src.startswith("http"):
+            if re.search(r"brand/(doi|licen|lab|icon|chips|header)|scorecard|SCORECARD", src) or src.startswith("http"):
                 continue
             f = repo_dir / src
             if not f.is_file() or f.stat().st_size > HERO_MAX_BYTES or not alt.strip():
@@ -349,6 +357,19 @@ def main():
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src, dst)
             p["hero"]["file"] = Path(p["hero"]["src"]).name
+
+    # the illustrated header each repository opens with
+    for p in projects:
+        src = PUSH / p["repo"] / "brand" / "header.svg"
+        p["header_alt"] = None
+        m = re.search(r"!\[([^\]]+)\]\(brand/header\.svg\)", read(PUSH / p["repo"] / "README.md"))
+        if src.is_file() and m:
+            dst = SITE / "projects" / p["repo"] / "header.svg"
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src, dst)
+            p["header_alt"] = m.group(1)
+        else:
+            problems.append(f"{p['repo']}: no illustrated header (brand/header.svg shown in the README)")
 
     # the typeset papers, served from this site (same host as the abstract pages, as Google Scholar prefers):
     # papers/<repo>.pdf is byte for byte the paper.pdf committed in the repository; its Title is the citation_title

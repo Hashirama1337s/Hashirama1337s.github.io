@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="196" viewBox="0 0 410 196" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED.">
+<title>A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED.</title>
+<rect x="1" y="1" width="408" height="194" rx="12" fill="#1c2026" stroke="#39ff14" stroke-opacity="0.45"/>
+<rect x="1" y="16" width="4" height="164" rx="2" fill="#39ff14"/>
+<text x="22" y="29" font-size="11" font-weight="600" letter-spacing="0.6" fill="#39ff14">NUMBERS AND RAMANUJAN</text>
+<text x="388" y="29" font-size="11" fill="#9aa4ae" text-anchor="end">Nov 2026</text>
+<text x="22" y="58" font-size="20" font-weight="700" fill="#e8edf2">A heat dial for a curve</text>
+<text x="22" y="83" font-size="13.5" fill="#c9d1d9">How much warming lines up the</text>
+<text x="22" y="102" font-size="13.5" fill="#c9d1d9">zeros of an elliptic curve?</text>
+<g transform="translate(292 58)"><path d="M4 46 H94 M50 6 V86" stroke="#9aa4ae" stroke-width="1.2"/><path d="M90 6 C70 34 58 34 50 30 C36 22 18 28 18 46 C18 64 36 70 50 62 C58 58 70 58 90 86" fill="none" stroke="#39ff14" stroke-width="2.6"/></g>
+<text x="22" y="142" font-size="24" font-weight="700" fill="#39ff14">0.449938</text>
+<text x="22" y="163" font-size="12" fill="#9aa4ae">at most, for curve 11a (1950 gave 1/2)</text>
+<rect x="324" y="160" width="64" height="20" rx="10" fill="#1c2026" stroke="#39ff14"/>
+<text x="356.0" y="174" font-size="10.5" font-weight="600" fill="#39ff14" text-anchor="middle">PROVED</text>
+</svg>

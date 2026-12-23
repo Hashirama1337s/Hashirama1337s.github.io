@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.">
+<title>The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.</title>
+<rect x="1" y="1" width="838" height="228" rx="16" fill="#1c2026" stroke="#39ff14" stroke-opacity="0.45"/>
+<rect x="1" y="22" width="5" height="186" rx="2.5" fill="#39ff14"/>
+<text x="36" y="42" font-size="13" font-weight="600" letter-spacing="0.8" fill="#39ff14">PUZZLES AND SHAPES</text>
+<text x="36" y="86" font-size="36" font-weight="700" fill="#e8edf2">The 56-line surface</text>
+<text x="36" y="119" font-size="18" fill="#c9d1d9">No smooth degree-4 surface can hold</text>
+<text x="36" y="143" font-size="18" fill="#c9d1d9">more real straight lines than this.</text>
+<text x="36" y="185" font-size="30" font-weight="700" fill="#39ff14">56 lines</text>
+<text x="36" y="209" font-size="14.5" fill="#9aa4ae">the proved maximum, all written out exactly</text>
+<g transform="translate(596 22) scale(2)"><path d="M8 70 C30 20 70 20 92 70 M8 24 C30 74 70 74 92 24" fill="none" stroke="#9aa4ae" stroke-width="1.6" /><path d="M20 4 L80 88" fill="none" stroke="#39ff14" stroke-width="1.6" /><path d="M80 4 L20 88" fill="none" stroke="#39ff14" stroke-width="1.6" /><path d="M8 4 L60 88" fill="none" stroke="#c9d1d9" stroke-width="1.6" /><path d="M92 4 L40 88" fill="none" stroke="#c9d1d9" stroke-width="1.6" /><path d="M36 4 L92 88" fill="none" stroke="#c9d1d9" stroke-width="1.6" /><path d="M64 4 L8 88" fill="none" stroke="#c9d1d9" stroke-width="1.6" /></g>
+</svg>

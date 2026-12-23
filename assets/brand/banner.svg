@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Moki &amp; Julio. Hard questions, checkable answers.">
+<title>Moki &amp; Julio. Hard questions, checkable answers.</title>
+<defs><filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="838" height="208" rx="16" fill="#1c2026" stroke="#39ff14" stroke-opacity="0.45"/>
+<g fill="none" stroke-linecap="round">
+<path d="M500 105 C530 20 560 20 590 105 S650 172 676 105 S722 58 742 105 S774 128 788 105 S806 98 816 105" stroke="#39ff14" stroke-width="3" filter="url(#g)"/>
+<path d="M500 42 C580 48 700 84 816 96 M500 168 C580 162 700 126 816 114" stroke="#9aa4ae" stroke-width="1.4" stroke-dasharray="5 6"/>
+</g>
+<text x="40" y="92" font-size="46" font-weight="700" fill="#e8edf2">Moki &amp; Julio</text>
+<text x="41" y="130" font-size="20" fill="#39ff14">Hard questions, checkable answers.</text>
+<text x="41" y="162" font-size="14.5" fill="#9aa4ae">Mathematics and physics, with the working shown.</text>
+</svg>

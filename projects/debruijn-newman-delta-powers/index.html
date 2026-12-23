@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Heat-dial bounds for the symmetric powers of Ramanujan&#x27;s Delta, certified below 2 log2(m)/m up to m = 20000 | Moki &amp; Julio</title>
-<meta name="description" content="Ramanujan&#x27;s Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved…" />
+<meta name="description" content="Ramanujan&#x27;s Delta function builds a ladder of ever more complicated functions. We prove a limit on how much &quot;warming&quot; each of the first 20,000 rungs needs before all its zeros line up, and that limit…" />
 <link rel="canonical" href="https://hashirama1337s.github.io/projects/debruijn-newman-delta-powers/" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#1c2026" />
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Moki &amp; Julio" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Heat-dial bounds for the symmetric powers of Ramanujan&#x27;s Delta, certified below 2 log2(m)/m up to m = 20000 | Moki &amp; Julio" />
-<meta property="og:description" content="Ramanujan&#x27;s Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved…" />
+<meta property="og:description" content="Ramanujan&#x27;s Delta function builds a ladder of ever more complicated functions. We prove a limit on how much &quot;warming&quot; each of the first 20,000 rungs needs before all its zeros line up, and that limit…" />
 <meta property="og:url" content="https://hashirama1337s.github.io/projects/debruijn-newman-delta-powers/" />
 <meta property="og:image" content="https://hashirama1337s.github.io/social/debruijn-newman-delta-powers.png" />
 <meta property="og:image:width" content="1280" />
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Heat-dial bounds for the symmetric powers of Ramanujan&#x27;s Delta, certified below 2 log2(m)/m up to m = 20000 | Moki &amp; Julio" />
-<meta name="twitter:description" content="Ramanujan&#x27;s Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved…" />
+<meta name="twitter:description" content="Ramanujan&#x27;s Delta function builds a ladder of ever more complicated functions. We prove a limit on how much &quot;warming&quot; each of the first 20,000 rungs needs before all its zeros line up, and that limit…" />
 <meta name="twitter:image" content="https://hashirama1337s.github.io/social/debruijn-newman-delta-powers.png" />
 <meta name="citation_title" content="Heat-dial bounds for the symmetric powers of Ramanujan&#x27;s Delta, certified below 2 log2(m)/m up to m = 20000" />
 <meta name="citation_author" content="Moki &amp; Julio" />
@@ -169,7 +169,8 @@
 <article class="wrap project">
 <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Moki &amp; Julio</a></li><li><a href="/doors/#numbers-and-ramanujan">Numbers and Ramanujan</a></li><li aria-current="page">debruijn-newman-delta-powers</li></ol></nav>
 <h1>Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000</h1>
-<p class="lead claim">Ramanujan's Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved bound: 0.49201 for Delta itself (published in our earlier release; reproduced here), and below 2 log2(m)/m for every power m from 2 to 20000, down to below 0.0014 at m = 20000. The classical 1950 guarantee is 1/2 on every rung. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.</p>
+<p class="lead claim">Ramanujan's Delta function builds a ladder of ever more complicated functions. We prove a limit on how much "warming" each of the first 20,000 rungs needs before all its zeros line up, and that limit falls below 0.0014 at the top.</p>
+<img class="banner" src="/projects/debruijn-newman-delta-powers/header.svg" alt="Ramanujan&#x27;s ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound." width="840" height="230" />
 <p class="meta"><span class="chips"><span class="schip s-proved">PROVED</span></span><span class="date">Published <time datetime="2026-12-17">2026-12-17</time> · version 1.0.1</span> · <span>Moki &amp; Julio</span></p>
 <ul class="actions">
 <li><a class="btn primary" href="https://github.com/Hashirama1337s/debruijn-newman-delta-powers" rel="noopener">Repository on GitHub</a></li>
@@ -183,7 +184,7 @@
 </figure>
 <section aria-labelledby="pw-h">
 <h2 id="pw-h">In plain words</h2>
-<p><strong>The question.</strong> Mathematicians attach to many objects a function called an L-function. Its zeros are like the notes the object plays, and the Riemann hypothesis and its cousins say that all the notes lie on one straight line. Nobody can prove that for the functions here. In 1950 N. G. de Bruijn asked a gentler question: put the function on a dial that "warms" it, in the sense of the heat equation, and ask how much warming is needed before every note is on the line. He proved that dial setting 1/2 is enough for the Riemann zeta function, and his strip theorem gives the same 1/2 for every function here. Ramanujan's Delta function gives not one L-function but a whole ladder: its symmetric powers, one for each m = 1, 2, 3, ..., where rung m has degree m + 1 (it plays m + 1 "voices" at once). How far below 1/2 can the dial go, rung by rung, as the ladder climbs?</p><p><strong>The analogy.</strong> Picture a microphone hanging above a choir. Each rung of the ladder adds singers, so the chorus (the pull that brings the notes to the line) gets louder. But each new singer also brings chatter (the coefficients we do not know, of which we use only a worst-case size). With the microphone at a fixed height, the chatter grows faster than the chorus and finally drowns it. Raise the microphone one step every time the choir doubles, and the chatter stays at the same level while the chorus keeps growing.</p>
+<p><strong>The question.</strong> Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?</p><p><strong>The analogy.</strong> Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus wins.</p>
 <p class="muted">Excerpt from the repository's README; the full explanation, the exact claims and the caveats are there.</p>
 </section>
 <section aria-labelledby="st-h">
@@ -213,21 +214,21 @@
 <section aria-labelledby="rel-h">
 <h2 id="rel-h">Related projects</h2>
 <ul class="cards"><li class="card">
-<h3><a href="/projects/debruijn-newman-every-newform/">A heat dial for every holomorphic newform of trivial character: one bound below 1/2</a></h3>
+<img class="art" src="/assets/brand/art/debruijn-newman-every-newform.svg" alt="" width="75" height="69" loading="lazy" /><h3><a href="/projects/debruijn-newman-every-newform/">A heat dial for every holomorphic newform of trivial character: one bound below 1/2</a></h3>
 <p>One heat-flow bound for every holomorphic newform of trivial character: 0.4921 where 1950 gave 1/2, 0.4817 for every elliptic curve and 0.49201 for Ramanujan's Delta. Proved, every constant certified under rules sealed before the run.</p>
 <p class="meta"><span class="door-tag">Numbers and Ramanujan</span><span class="chips"><span class="schip s-proved">PROVED</span></span><span class="date">2026-12-17</span></p>
 </li><li class="card">
-<h3><a href="/projects/debruijn-newman-elliptic-curve/">A heat dial for zeros: a proven bound below 1/2 for an elliptic curve</a></h3>
-<p>The same constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.</p>
+<img class="art" src="/assets/brand/art/debruijn-newman-elliptic-curve.svg" alt="" width="75" height="69" loading="lazy" /><h3><a href="/projects/debruijn-newman-elliptic-curve/">A heat dial for zeros: a proven bound below 1/2 for an elliptic curve</a></h3>
+<p>The same constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound below 1/2 for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.</p>
 <p class="meta"><span class="door-tag">Numbers and Ramanujan</span><span class="chips"><span class="schip s-proved">PROVED</span></span><span class="date">2026-11-30</span></p>
 </li><li class="card">
-<h3><a href="/projects/debruijn-newman-degree-two/">A heat dial for zeros: proven bounds below 1/2 in degree two</a></h3>
+<img class="art" src="/assets/brand/art/debruijn-newman-degree-two.svg" alt="" width="75" height="69" loading="lazy" /><h3><a href="/projects/debruijn-newman-degree-two/">A heat dial for zeros: proven bounds below 1/2 in degree two</a></h3>
 <p>The de Bruijn-Newman constant of an L-function, bounded by 0.449938 for the modular form <span class="math">η(z)η(23z)</span>, where classical theory gives 1/2; we found no earlier bound below 1/2 in degree 2. Nothing here bears on the Riemann hypothesis.</p>
 <p class="meta"><span class="door-tag">Numbers and Ramanujan</span><span class="chips"><span class="schip s-proved">PROVED</span></span><span class="date">2026-11-17</span></p>
 </li><li class="card">
-<h3><a href="/projects/certified-trapdoor-channel/">Blackwell's trapdoor channel</a></h3>
-<p>Drop a ball into a box that holds one, and one of the two falls out at random. Blackwell's 1961 question of how much can be said that way, now pinned to <span class="math">0.5749319 ≤ C ≤ 0.5749683</span> bits per drop, both ends re-checked by independent programs.</p>
-<p class="meta"><span class="door-tag">Information and codes</span><span class="chips"><span class="schip s-certified">CERTIFIED</span></span><span class="date">2026-11-22</span></p>
+<img class="art" src="/assets/brand/art/certified-grabbag-ladder.svg" alt="" width="75" height="69" loading="lazy" /><h3><a href="/projects/certified-grabbag-ladder/">The grabbag ladder: certified capacities of the many-ball trapdoor channel</a></h3>
+<p>A bag of M balls: drop one in, and a random one falls out. For bags of 1 to 9 balls, certified floors and ceilings with and without feedback, each rung strictly below the last; for every size, a proof that a bigger bag never does better; with feedback and zero errors, the exact answer for every bag size.</p>
+<p class="meta"><span class="door-tag">Information and codes</span><span class="chips"><span class="schip s-certified">CERTIFIED</span><span class="schip s-proved">PROVED</span></span><span class="date">2026-12-20</span></p>
 </li></ul>
 </section>
 </article>
