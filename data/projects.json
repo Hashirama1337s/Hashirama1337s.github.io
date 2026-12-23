@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "8421e20 2026-12-23",
+ "profile_commit": "d680a3c 2026-12-23",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics.",

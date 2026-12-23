@@ -22,7 +22,7 @@ Review status: all review so far is by internal AI referee seats and independent
 - Certificates: exact rational or interval (ball) arithmetic with outward rounding; each certificate ships with a checker, commands and expected output.
 - Sealed predictions: prediction and pass/fail bar written and hashed before a decisive run, scored afterwards without moving the bar.
 - Blind replication (most recent projects): headline numbers recomputed by a separately briefed seat from the specification, without the first code or the prediction; exceptions and unreplicated steps are disclosed in the project.
-- Hostile referees (most recent projects): adversarial referee rounds before release; not peer review.
+- Strict referees (most recent projects): strict referee rounds before release; not peer review.
 - Lean 4 + Mathlib: finite steps checked where a step reduces to a statement about numbers; coverage is partial and listed per project.
 - Failures on the record: FAILED and VOID tests stay on every scorecard; corrections and errata are published in the open.
 - Novelty: "we found no earlier ..." means a dated search of named sources (a search floor), not a clearance.
