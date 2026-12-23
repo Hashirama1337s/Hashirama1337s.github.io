@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="196" viewBox="0 0 410 196" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Leaks and buckets: A blob held by its own gravity. Give it ripples, one or a billion. Unstable, a wobble grows, shaped like a squeeze. PROVED.">
+<title>Leaks and buckets: A blob held by its own gravity. Give it ripples, one or a billion. Unstable, a wobble grows, shaped like a squeeze. PROVED.</title>
+<rect x="1" y="1" width="408" height="194" rx="12" fill="#1c2026" stroke="#39ff14" stroke-opacity="0.45"/>
+<rect x="1" y="16" width="4" height="164" rx="2" fill="#39ff14"/>
+<text x="22" y="29" font-size="11" font-weight="600" letter-spacing="0.6" fill="#39ff14">GRAVITY AND BLACK HOLES</text>
+<text x="388" y="29" font-size="11" fill="#9aa4ae" text-anchor="end">Dec 2026</text>
+<text x="22" y="58" font-size="20" font-weight="700" fill="#e8edf2">Leaks and buckets</text>
+<text x="22" y="83" font-size="13.5" fill="#c9d1d9">A blob held by its own gravity.</text>
+<text x="22" y="102" font-size="13.5" fill="#c9d1d9">Give it ripples, one or a billion.</text>
+<g transform="translate(290 46)"><circle cx="50" cy="50" r="34" fill="none" stroke="#9aa4ae" stroke-width="1.6"/><circle cx="50" cy="50" r="23" fill="none" stroke="#9aa4ae" stroke-width="1.6"/><circle cx="50" cy="50" r="11" fill="#9aa4ae"/><ellipse cx="50" cy="50" rx="25" ry="46" fill="none" stroke="#39ff14" stroke-width="3" stroke-dasharray="5 3.5"/><path d="M3 50 H14 M9.5 45.5 L14.5 50 L9.5 54.5 M97 50 H86 M90.5 45.5 L85.5 50 L90.5 54.5" fill="none" stroke="#e8edf2" stroke-width="2.2"/></g>
+<text x="22" y="142" font-size="24" font-weight="700" fill="#39ff14">Unstable</text>
+<text x="22" y="163" font-size="12" fill="#9aa4ae">a wobble grows, shaped like a squeeze</text>
+<rect x="324" y="160" width="64" height="20" rx="10" fill="#1c2026" stroke="#39ff14"/>
+<text x="356.0" y="174" font-size="10.5" font-weight="600" fill="#39ff14" text-anchor="middle">PROVED</text>
+</svg>

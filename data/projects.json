@@ -1,12 +1,12 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "d680a3c 2026-12-23",
+ "profile_commit": "01f7fa0 2026-12-23",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics.",
   "statement_more_md": "A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, so you can replay the certified steps yourself, and failed tests stay on the page.",
   "licence_line_md": "Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise",
-  "doors_caption_md": "Seven doors, thirty-two projects. Click a door to jump to its projects.",
+  "doors_caption_md": "Seven doors, thirty-three projects. Click a door to jump to its projects.",
   "doors": [
    {
     "slug": "puzzles-and-shapes",
@@ -25,9 +25,9 @@
    {
     "slug": "gravity-and-black-holes",
     "name": "Gravity and black holes",
-    "count_label": "11 projects",
+    "count_label": "12 projects",
     "tile": "brand/door-gravity.svg",
-    "alt": "Gravity and black holes: 11 projects"
+    "alt": "Gravity and black holes: 12 projects"
    },
    {
     "slug": "numbers-and-ramanujan",
@@ -61,6 +61,12 @@
   "selected_intro_md": "Our newest work first. These results have been through internal referee rounds only; **no human expert has checked them yet.**",
   "selected": [
    {
+    "repo": "schrodinger-newton-ripples-unstable",
+    "tier": "newest",
+    "card": "brand/card-schrodinger-newton-ripples-unstable.svg",
+    "alt": "Leaks and buckets: A blob held by its own gravity. Give it ripples, one or a billion. Unstable, a wobble grows, shaped like a squeeze. PROVED."
+   },
+   {
     "repo": "certified-grabbag-ladder",
     "tier": "newest",
     "card": "brand/card-certified-grabbag-ladder.svg",
@@ -89,12 +95,6 @@
     "tier": "newest",
     "card": "brand/card-time-blind-twin.svg",
     "alt": "The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds. PROVED."
-   },
-   {
-    "repo": "debruijn-newman-elliptic-curve",
-    "tier": "newest",
-    "card": "brand/card-debruijn-newman-elliptic-curve.svg",
-    "alt": "A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED."
    },
    {
     "repo": "certified-page-instanton",
@@ -173,6 +173,7 @@
      "certified-trapdoor-channel and exact-channel-ceilings claim nothing about where a capacity lies inside its window or about optimality; the algebraicity theorem of exact-channel-ceilings is a proof draft with one internal referee round.",
      "conic-records credits the surfaces' existence, lattices, configurations and bounds to Degtyarev and the families to their published authors; its own part is the equations, the exact conics and counts, and the Goursat map. Two identifications (664 by invariants, 656 on a numerical Gram) are not explicit lattice isometries, and the completeness of the eight-curve map is argued.",
      "y56-atlas credits the surface, its 56-line count, its 32 symmetries and its conic count to their published authors; its own part is the family through Y56. The 56-line bound is not Lean-checked (it rests on computer algebra), the conic count uses one cited lattice number, and a few steps are argued in words.",
+     "schrodinger-newton-ripples-unstable is about an equation, not nature. It does not say where a rippled blob goes or how fast, and nothing about the smooth blob. The published conjecture on round wobbles (credited) stays open. Its fourth theorem has no second proof for part of its range, and one recent paper that could bear on the main theorem could not be read.",
      "certified-dark-core proves linear (spectral) stability only, along one certified continuous family of states (locally unique, not globally); the edges are brackets 0.002 wide; nonlinear or orbital stability is not claimed.",
      "certified-quantum-ball assumes a Hadamard quantum state respecting self-similarity, whose existence is not proved; it computes only the state-independent part of the quantum push; the direction of the black-hole threshold shift is a conjecture; its conservation-width bar failed and is reported as failed.",
      "certified-page-time covers Page's model (a non-rotating black hole emitting photons and gravitons into empty space) and makes no claim about how the information paradox is resolved; its proofs are refereed internally, not machine-checked.",
@@ -271,6 +272,63 @@
  },
  "projects": [
   {
+   "repo": "schrodinger-newton-ripples-unstable",
+   "title": "Leaks and buckets: every rippled blob of the Schrödinger-Newton equation is unstable",
+   "claim_md": "We prove that a round blob of quantum matter, held together only by its own gravity, is unstable as soon as it has ripples, whether one or a billion. It has a growing wobble shaped like a squeeze. This is about an equation, not nature.",
+   "cff_title": "Every radial bound state of the Schrödinger-Newton equation with a node is unstable",
+   "zenodo_title": "Every radial bound state of the Schrödinger-Newton equation with a node is unstable",
+   "abstract": "We study the Schrödinger-Newton equation on R^3. We prove that every radial bound state with at least one node is linearly unstable: the linearised equation has a real growing mode of angular shape L = 2. The proof combines an index criterion of Jones and Grillakis with one trial pair in closed form and a certified inequality that covers all values of the one scaled parameter, the central density, at once; uniqueness of the states is not used. By known methods it follows that every such state is orbitally unstable in H^1, modulo phase, translations and boosts.",
+   "version": "1",
+   "doi": "10.5281/zenodo.25582009",
+   "cff_doi": "10.5281/zenodo.25582009",
+   "door": "Gravity and black holes",
+   "door_slug": "gravity-and-black-holes",
+   "map_door": "Gravity and black holes",
+   "hook_md": "Hold a quantum blob together with nothing but its own gravity and give it ripples, one or a billion: it is unstable. Proved for every radial bound state of the Schrödinger-Newton equation with at least one node, by finding a growing wobble shaped like a squeeze.",
+   "summary": "Every radial bound state of the Schrodinger-Newton equation on R^3 with at least one node is linearly unstable, with a real growing mode of angular shape L = 2 (Theorem 1), and orbitally unstable (Theorem 2, by known methods). PROVED, with a certified inequality from two separate programs (sealed tests 674ce34221 and a3ad91ec4c, both HOLD). Also: round modes grow slower than 0.625 x (4/3)|E|/hbar (Theorem 3), and every state with at least six nodes has a growing round mode (Theorem 4; no second proof for dials 0.001 to 0.3376945). 5 sealed tests, all HOLD. Not claimed: where the state goes, the growth rate, the published conjecture of Roque, Chavez Nambo and Sarbach on round modes, or anything about nature. Not yet reviewed by a human expert.",
+   "status_words": [
+    "PROVED"
+   ],
+   "sealed_line": "5 sealed tests, all HOLD.",
+   "date_published": "2026-12-23",
+   "date_source": "CITATION.cff date-released",
+   "last_commit": "2026-12-23",
+   "branch": "main",
+   "license": [
+    "CC-BY-4.0"
+   ],
+   "keywords": [
+    "Schrödinger-Newton equation",
+    "Hartree equation",
+    "Choquard equation",
+    "excited bound states",
+    "linear instability",
+    "orbital instability",
+    "index criterion",
+    "certified computation",
+    "ball arithmetic",
+    "self-gravitating quantum matter"
+   ],
+   "paper": null,
+   "pdfs": [],
+   "plain_md": [
+    "**The question.** Take one blob of quantum matter that is held together only by its own gravity. The calmest blob is a smooth round hump. The equation also allows round blobs with ripples: shells where the wave passes through zero and changes sign. Computers find one with one ripple, one with two, and so on, as far as anyone has looked. If you nudge a rippled blob very gently, does it settle back?",
+    "**The analogy.** Think of a roof in the rain. A *leak* is a way of deforming the blob that gravity would like to continue. A *bucket* is a way of moving that can hold such a leak in check. One bucket can hold at most one leak. So if there are more leaks than buckets, at least one leak drips on the floor, and that drip is a wobble that grows and grows. The other direction is not promised: with enough buckets a roof may still drip. Round wobbles have one bucket that is easy to overlook: turning the phase of the whole wave, which costs nothing. It counts too. The smooth blob has one round leak and just this one bucket, so the rule promises no drip there. We leave the smooth blob alone."
+   ],
+   "hero": {
+    "src": "paper/figures/leak-meter.svg",
+    "alt": "A chart of the surplus of the squeeze for every density at the centre. Wherever a rippled blob can live, a green certified floor stands above zero; the smooth blob sits below zero in the grey range.",
+    "caption_md": "The leak meter. Across: the \"dial\", the density at the centre of the blob; more ripples lie to the left. Up: the surplus of the squeeze; above zero means a leak without a bucket. Green steps are proved lower bounds. In the grey range it is proved that no rippled blob exists. Dots are single states in ordinary computation (FLOAT), from one ripple on the right to more on the left. The smooth blob is the dot below zero.",
+    "bytes": 43047,
+    "file": "leak-meter.svg"
+   },
+   "github": "https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable",
+   "zenodo": "https://zenodo.org/records/25582009",
+   "newest_rank": 0,
+   "header_alt": "Leaks and buckets: A blob held by its own gravity. Give it ripples, one or a billion. Unstable: a wobble grows, shaped like a squeeze.",
+   "pdf_title": null
+  },
+  {
    "repo": "certified-grabbag-ladder",
    "title": "The grabbag ladder: certified capacities of the many-ball trapdoor channel",
    "claim_md": "Drop a ball into a bag and a random ball falls out. How much can you say that way? We prove that a bigger bag never carries more, and we pin down the answer between certified limits for bags of 1 to 9 balls.",
@@ -326,7 +384,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-grabbag-ladder",
    "zenodo": "https://zenodo.org/records/25467964",
-   "newest_rank": 0,
+   "newest_rank": 1,
    "header_alt": "The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size.",
    "pdf_title": null
   },
@@ -383,7 +441,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-delta-powers",
    "zenodo": "https://zenodo.org/records/25332220",
-   "newest_rank": 1,
+   "newest_rank": 2,
    "header_alt": "Ramanujan's ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound.",
    "pdf_title": null
   },
@@ -444,7 +502,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-every-newform",
    "zenodo": "https://zenodo.org/records/25314965",
-   "newest_rank": 2,
+   "newest_rank": 3,
    "header_alt": "One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2.",
    "pdf_title": "One heat-flow bound for every holomorphic newform of trivial character"
   },
@@ -505,7 +563,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kerr-proca-twin-tunnel",
    "zenodo": "https://zenodo.org/records/24983124",
-   "newest_rank": 3,
+   "newest_rank": 4,
    "header_alt": "The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole's Hawking factor, at spin 0.9.",
    "pdf_title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature"
   },
@@ -569,7 +627,7 @@
    },
    "github": "https://github.com/Hashirama1337s/time-blind-twin",
    "zenodo": "https://zenodo.org/records/24868500",
-   "newest_rank": 4,
+   "newest_rank": 5,
    "header_alt": "The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds.",
    "pdf_title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
   },
@@ -633,7 +691,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve",
    "zenodo": "https://zenodo.org/records/24668062",
-   "newest_rank": 5,
+   "newest_rank": 6,
    "header_alt": "A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2).",
    "pdf_title": "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
   },
@@ -697,7 +755,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-instanton",
    "zenodo": "https://zenodo.org/records/24638248",
-   "newest_rank": 6,
+   "newest_rank": 7,
    "header_alt": "The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted.",
    "pdf_title": "The Page instanton has exactly one unstable direction"
   },
@@ -762,7 +820,7 @@
    },
    "github": "https://github.com/Hashirama1337s/exact-channel-ceilings",
    "zenodo": "https://zenodo.org/records/24619820",
-   "newest_rank": 7,
+   "newest_rank": 8,
    "header_alt": "Exact ceilings: Computed limits for channels with memory turn out to hide exact numbers. 29 ceilings, written exactly, with certificates.",
    "pdf_title": "Exact ceilings for channels with memory"
   },
@@ -822,7 +880,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-memory-channels",
    "zenodo": "https://zenodo.org/records/24472620",
-   "newest_rank": 8,
+   "newest_rank": 9,
    "header_alt": "Channels that remember: Three classic channels remember your last symbol. How much can they carry? 15 windows, certified: three channels, five noise levels.",
    "pdf_title": null
   },
@@ -886,7 +944,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-trapdoor-channel",
    "zenodo": "https://zenodo.org/records/24443961",
-   "newest_rank": 9,
+   "newest_rank": 10,
    "header_alt": "Blackwell's trapdoor: Drop a ball in, a random one falls out. How much can you say? 0.57495 bits, per drop, to within 0.00002.",
    "pdf_title": "Blackwell's trapdoor channel: certified capacity bounds 0.5749319 ≤ C ≤ 0.5749683"
   },
@@ -947,7 +1005,7 @@
    },
    "github": "https://github.com/Hashirama1337s/conic-records",
    "zenodo": "https://zenodo.org/records/24413371",
-   "newest_rank": 10,
+   "newest_rank": 11,
    "header_alt": "Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic.",
    "pdf_title": "Conic records: explicit equations for record quartic surfaces with 656, 664, 704, 736, 660 and 640 conics"
   },
@@ -1003,7 +1061,7 @@
    "hero": null,
    "github": "https://github.com/Hashirama1337s/y56-atlas",
    "zenodo": "https://zenodo.org/records/24406738",
-   "newest_rank": 11,
+   "newest_rank": 12,
    "header_alt": "The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.",
    "pdf_title": "The Y56 atlas: lines, conics, symmetries and real faces of the real quartic with 56 real lines, and the pencil in which it is a Noether–Lefschetz point"
   },
@@ -1068,7 +1126,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-dark-core",
    "zenodo": "https://zenodo.org/records/24359032",
-   "newest_rank": 12,
+   "newest_rank": 13,
    "header_alt": "The dark-matter ball: A ball of dark matter with one hollow shell inside. When is it stable? 1.597 to 1.983, linearly stable central amplitudes, one family.",
    "pdf_title": "A linearly stable excited dark-matter core, proved across its window up to 0.002-wide edge brackets: certified spectral stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in [1597/1000, 1983/1000], and certified brackets of its stability-band edges"
   },
@@ -1130,7 +1188,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-quantum-ball",
    "zenodo": "https://zenodo.org/records/24341256",
-   "newest_rank": 13,
+   "newest_rank": 14,
    "header_alt": "The quantum nudge: The quantum push on a collapsing ball of light: the part geometry fixes. +3.4616358, toward trapping; assumes a self-similar state.",
    "pdf_title": "The quantum fingerprint on the critical ball of light: a certified one-loop Bach source on the Evans-Coleman solution, and the sign of its secular push on the peak compactness"
   },
@@ -1190,7 +1248,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-page-time",
    "zenodo": "https://zenodo.org/records/24327159",
-   "newest_rank": 14,
+   "newest_rank": 15,
    "header_alt": "A black hole's turning point: In Page's model, when does the entropy of a black hole's glow turn around? 53.81%, of the way through the hole's life.",
    "pdf_title": "Certified Page evaporation constants for a Schwarzschild black hole emitting photons and gravitons: the entropy ratio β and the Page time"
   },
@@ -1250,7 +1308,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-evans-coleman",
    "zenodo": "https://zenodo.org/records/24303877",
-   "newest_rank": 15,
+   "newest_rank": 16,
    "header_alt": "The edge of a black hole: A solution sits right at the edge of collapse, and we prove it exists. One growing mode, counting round disturbances only.",
    "pdf_title": "A certified Evans-Coleman critical solution: existence, one growing spherical mode, and its exponent"
   },
@@ -1311,7 +1369,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-bowen-york-spin",
    "zenodo": "https://zenodo.org/records/24233955",
-   "newest_rank": 16,
+   "newest_rank": 17,
    "header_alt": "The spin ceiling: How fast can one family of computer-built black holes spin? 0.928200, the ceiling on J/M², to six digits.",
    "pdf_title": "Certified spin, mass and horizons of the Bowen-York spinning puncture family"
   },
@@ -1371,7 +1429,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-kummer-k3",
    "zenodo": "https://zenodo.org/records/24216647",
-   "newest_rank": 17,
+   "newest_rank": 18,
    "header_alt": "Pinning down a hidden shape: A curved space nobody can write down, held close to one that we can. Within 0.29%, at bubble size 0.01 (conditional).",
    "pdf_title": "A computer-certified closeness bound for the Kummer K3 surface of the Hurwitz lattice"
   },
@@ -1431,7 +1489,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-chen-lebrun-weber",
    "zenodo": "https://zenodo.org/records/24188065",
-   "newest_rank": 18,
+   "newest_rank": 19,
    "header_alt": "A metric with an address: Since 2008 we knew only that this space exists. Now it is located. 5.5 in 100 million, distance to our computed copy (conditional).",
    "pdf_title": "A certified approximation of the Chen-LeBrun-Weber Einstein metric"
   },
@@ -1491,7 +1549,7 @@
    },
    "github": "https://github.com/Hashirama1337s/airy-edge-hydrodynamics",
    "zenodo": "https://zenodo.org/records/23942230",
-   "newest_rank": 19,
+   "newest_rank": 20,
    "header_alt": "Where the fluid ends: Some hot plasmas behave like a fluid. We followed where that picture fails. 3 to 32,768, dimensions followed (no error bounds).",
    "pdf_title": "The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192"
   },
@@ -1553,7 +1611,7 @@
    },
    "github": "https://github.com/Hashirama1337s/large-d-gregory-laflamme",
    "zenodo": "https://zenodo.org/records/23940227",
-   "newest_rank": 20,
+   "newest_rank": 21,
    "header_alt": "When a black string breaks: In many dimensions, when does a black string start to break apart? 13 exact terms, where five were known.",
    "pdf_title": "The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses"
   },
@@ -1618,7 +1676,7 @@
    },
    "github": "https://github.com/Hashirama1337s/debruijn-newman-degree-two",
    "zenodo": "https://zenodo.org/records/23794431",
-   "newest_rank": 21,
+   "newest_rank": 22,
    "header_alt": "A heat dial in degree two: How much warming lines up the zeros of one modular form? 0.449938, at most, where classical theory gives 1/2.",
    "pdf_title": "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
   },
@@ -1681,7 +1739,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ramanujan-septic-galois",
    "zenodo": "https://zenodo.org/records/23790015",
-   "newest_rank": 22,
+   "newest_rank": 23,
    "header_alt": "Ramanujan's blank spaces: Rebák filled his lost-notebook blanks. We followed the pattern to more primes. Primes 5 to 97, the first piece's exact equation, certified.",
    "pdf_title": "Ramanujan's septic theta identity at every odd prime: explicit analogues, a Galois rule, the abelian cases at every odd level, and Ramanujan's units"
   },
@@ -1744,7 +1802,7 @@
    },
    "github": "https://github.com/Hashirama1337s/laser-chaos",
    "zenodo": "https://zenodo.org/records/23422901",
-   "newest_rank": 23,
+   "newest_rank": 24,
    "header_alt": "Chaos hidden in a laser: Chaos provably lives in this model, yet long simulations settle into a rhythm. Every 16 periods, the rhythm repeats (numerical, not proved).",
    "pdf_title": "A chaotic invariant set in the loss-modulated class-B laser: a certified proof"
   },
@@ -1800,7 +1858,7 @@
    },
    "github": "https://github.com/Hashirama1337s/certified-qubit-peel",
    "zenodo": "https://zenodo.org/records/23293218",
-   "newest_rank": 24,
+   "newest_rank": 25,
    "header_alt": "Checking a qubit search: We re-ran a published search against certified best answers. 6 of 10, splits matched the best; 4 were 2 to 3.4x off.",
    "pdf_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\""
   },
@@ -1869,7 +1927,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moment-map-local-maxima",
    "zenodo": "https://zenodo.org/records/23275890",
-   "newest_rank": 25,
+   "newest_rank": 26,
    "header_alt": "Ways to split a quantum world: Which ways of cutting a quantum system into parts are stable? All classified, when no two energy levels coincide.",
    "pdf_title": "Local maxima of the moment-map norm on a unitary orbit: a root-block sign test, mutual information, and Klyachko's cubicles"
   },
@@ -1930,7 +1988,7 @@
    },
    "github": "https://github.com/Hashirama1337s/ueda-chaos",
    "zenodo": "https://zenodo.org/records/23172757",
-   "newest_rank": 26,
+   "newest_rank": 27,
    "header_alt": "Ueda's oscillator: Called chaotic for decades because of simulations. Now there is a proof. Chaos, proved, at one setting, by two rigorous checkers.",
    "pdf_title": "Ueda's oscillator is chaotic: a certified proof"
   },
@@ -1993,7 +2051,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-wifi-ris-cell",
    "zenodo": "https://zenodo.org/records/23165406",
-   "newest_rank": 27,
+   "newest_rank": 28,
    "header_alt": "A smart mirror for Wi-Fi: One small cell with one on/off state, serving two Wi-Fi ranges. 15 mm across, simulation only.",
    "pdf_title": "One switch, three Wi-Fi bands: a 1-bit polarisation-rotating RIS cell (simulation study)"
   },
@@ -2053,7 +2111,7 @@
    },
    "github": "https://github.com/Hashirama1337s/rikitake-chaos",
    "zenodo": "https://zenodo.org/records/23041182",
-   "newest_rank": 28,
+   "newest_rank": 29,
    "header_alt": "The flipping dynamo: A 1958 model of a planet's magnetic field flipping back and forth. 3 settings, proved chaotic at each one.",
    "pdf_title": "Rikitake's dynamo is chaotic: a certified proof"
   },
@@ -2113,7 +2171,7 @@
    },
    "github": "https://github.com/Hashirama1337s/szilassi-12",
    "zenodo": "https://zenodo.org/records/23003257",
-   "newest_rank": 29,
+   "newest_rank": 30,
    "header_alt": "Every face touches every face: Seven hexagons in a ring, each sharing an edge with all the others. Exactly one, un-dented face (no overarching faces).",
    "pdf_title": "Szilassi polyhedra: two certified theorems"
   },
@@ -2175,7 +2233,7 @@
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
    "zenodo": "https://zenodo.org/records/22981305",
-   "newest_rank": 30,
+   "newest_rank": 31,
    "header_alt": "Record packings: How tightly can equal circles and spheres be packed? 6,071 records set, 4,063 were still the best on 2026-10-18.",
    "pdf_title": "Moki & Julio — packings of equal circles, spheres and hyperspheres: 6,071 records published, 4,063 still best-known (2026-10-18)"
   },
@@ -2235,7 +2293,7 @@
    },
    "github": "https://github.com/Hashirama1337s/kinect-v1-depth-levels",
    "zenodo": "https://zenodo.org/records/22984914",
-   "newest_rank": 31,
+   "newest_rank": 32,
    "header_alt": "What a Kinect can say: Between 1 and 4 metres, our Kinect cannot report just any distance. 259 distances, and nothing in between.",
    "pdf_title": "Kinect v1 as a measuring instrument — the depth lattice, the three noise populations, and what the Xbox 360 sensor can and cannot do"
   }
