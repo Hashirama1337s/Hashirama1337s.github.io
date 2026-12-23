@@ -1,6 +1,6 @@
 {
  "generated_from": "sibling repository clones and the profile README; see tools/build_data.py",
- "profile_commit": "ebe879e 2026-12-22",
+ "profile_commit": "8421e20 2026-12-23",
  "lab": {
   "name": "Moki & Julio",
   "statement_md": "An independent lab for certified computation in mathematics and physics.",
@@ -321,7 +321,7 @@
     "src": "figures/ladder.svg",
     "alt": "Certified brackets for bags of 1 to 9 balls, with and without feedback, and the zero-error capacities with and without feedback",
     "caption_md": null,
-    "bytes": 32187,
+    "bytes": 32189,
     "file": "ladder.svg"
    },
    "github": "https://github.com/Hashirama1337s/certified-grabbag-ladder",
@@ -351,7 +351,7 @@
    "sealed_line": null,
    "date_published": "2026-12-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -372,7 +372,7 @@
    "pdfs": [],
    "plain_md": [
     "**The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?",
-    "**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus wins."
+    "**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus stays louder."
    ],
    "hero": {
     "src": "figures/dial_ladder.svg",
@@ -408,7 +408,7 @@
    "sealed_line": null,
    "date_published": "2026-12-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -469,7 +469,7 @@
    "sealed_line": "5 sealed tests HOLD, 2 FAILED, 1 VOID.",
    "date_published": "2026-12-08",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -530,7 +530,7 @@
    "sealed_line": "Five sealed tests listed, including two FAILED.",
    "date_published": "2026-12-05",
    "date_source": "git tag v1.0",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -594,7 +594,7 @@
    "sealed_line": "6 sealed tests, all HOLD (two under sealed amendments).",
    "date_published": "2026-11-30",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -724,7 +724,7 @@
    "sealed_line": "Nine sealed tests: 4 HOLD (one under amendment), 3 FAILED, 2 VOID.",
    "date_published": "2026-11-28",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -787,7 +787,7 @@
    "sealed_line": null,
    "date_published": "2026-11-23",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -847,7 +847,7 @@
    "sealed_line": null,
    "date_published": "2026-11-22",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -911,7 +911,7 @@
    "sealed_line": null,
    "date_published": "2026-11-21",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -972,7 +972,7 @@
    "sealed_line": null,
    "date_published": "2026-11-20",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1155,7 +1155,7 @@
    "sealed_line": "2 sealed tests listed, 1 FAILED.",
    "date_published": "2026-11-18",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1275,7 +1275,7 @@
    "sealed_line": "17 sealed tests listed, 1 FAILED (re-tested).",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1396,7 +1396,7 @@
    "sealed_line": "30 sealed tests listed, 16 FAILED, 1 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1454,7 +1454,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1578,7 +1578,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1641,7 +1641,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1754,7 +1754,7 @@
    "claim_md": "Re-running a published qubit-building search with its authors' own notebook: against proven best splits it scores 2 to 3.4 times the best on the four largest splits, finds the best on the six smaller ones, and its headline result holds.",
    "cff_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\"",
    "zenodo_title": "Certified optimisation of the minimum-interaction qubit peel of \"Wave packets from the spectrum\"",
-   "abstract": "A 2026 paper by Cao, Friedrich, Girard, Loizeau and Singh asks whether a lattice of qubits, the basic units of quantum information, can be built from nothing but a random list of energies. Their method splits off, step by step, the one qubit that interacts least with everything else. Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004) factorise a Hamiltonian into qubits by iterated minimum-interaction splits, selecting at each step the split with the smallest Tr(H_int^2)/Tr(H_q^2) from a grid of qubit energies optimised by BFGS. With the qubit frozen, the optimum of their sorted-level loss is a minimum-weight perfect matching of the levels. We solve this exactly with an LP-dual certificate, validated against an exact blossom solver and an independent implementation. Running the authors' published notebook unmodified on the matrix of their figures, the first split has ratio 0.012477 against the certified optimum 0.0062026 (+101%), on a different Bessel peak; over all ten splits the certified optimum beats their split by 101% to 237% at the four largest sizes and coincides with it from d = 128 down. The certified optima lie within 1% of E_q = 2 pi/x_i (zeros of J1), the first-pole condition of their Eq. (43); their printed Eq. (47) states a gap twice as large. Their leftover-interaction figure survives (about 2-3% at d = 2048).",
+   "abstract": "A 2026 paper by Cao, Friedrich, Girard, Loizeau and Singh asks whether a lattice of qubits, the basic units of quantum information, can be built from nothing but a random list of energies. Their method splits off, step by step, the one qubit that interacts least with everything else. Cao, Friedrich, Girard, Loizeau and Singh (arXiv:2606.10004) factorise a Hamiltonian into qubits by iterated minimum-interaction splits, selecting at each step the split with the smallest Tr(H_int^2)/Tr(H_q^2) from a grid of qubit energies optimised by BFGS. With the qubit frozen, the optimum of their sorted-level loss is a minimum-weight perfect matching of the levels. We solve this exactly with an LP-dual certificate, validated against an exact blossom solver and an independent implementation. Running the authors' published notebook unmodified on the matrix of their figures, the first split has ratio 0.012477 against the certified optimum 0.0062026 (+101%), on a different Bessel peak; over all ten splits their split scores 101% to 237% above the certified optimum (lower is better) at the four largest sizes and coincides with it from d = 128 down. The certified optima lie within 1% of E_q = 2 pi/x_i (zeros of J1), the first-pole condition of their Eq. (43); their printed Eq. (47) states a gap twice as large. Their leftover-interaction figure survives (about 2-3% at d = 2048).",
    "version": "1.0.1",
    "doi": "10.5281/zenodo.23293218",
    "cff_doi": "10.5281/zenodo.23293218",
@@ -1767,7 +1767,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1789,7 +1789,7 @@
    ],
    "plain_md": [
     "**The question.** Can you build a set of qubits out of nothing but a random list of energies? Cao, Friedrich, Girard, Loizeau and Singh showed a way: at each step, a fast search splits off the qubit that interacts least with everything else. How close does that search get to the best possible split?",
-    "**The analogy.** Picture a school dance where students must pair up at a fixed height difference, and the score measures how far off the pairs are. There are far too many pairings to try. But any group with an odd number of students must send someone outside for a partner, and facts like that add up to a floor no pairing can beat."
+    "**The analogy.** Picture a school dance where students must pair up at a fixed height difference, and the score measures how far off the pairs are. There are far too many pairings to try. But any group with an odd number of students must send someone outside for a partner, and facts like that add up to a floor no pairing can go below."
    ],
    "hero": {
     "src": "figures/gap_per_split.svg",
@@ -1825,7 +1825,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1857,8 +1857,8 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The question.** A quantum system does not come with labelled parts. Nothing in it says \"this is part A and that is part B\". A widely used rule picks the split whose parts disturb each other least, but many splits are local winners that no small change can improve. Which ones?",
-    "**The analogy.** Think of a hotel with three floors and three wings: nine rooms for nine energies. Ask an accountant to explain the energies as a surcharge per floor plus a surcharge per wing. The split is a local winner exactly when that best simple fit ranks the rooms in the same order as the energies."
+    "**The question.** A quantum system does not come with labelled parts. Nothing in it says \"this is part A and that is part B\". A widely used rule picks the split whose parts disturb each other least, but many splits are local bests that no small change can improve. Which ones?",
+    "**The analogy.** Think of a hotel with three floors and three wings: nine rooms for nine energies. Ask an accountant to explain the energies as a surcharge per floor plus a surcharge per wing. The split is a local best exactly when that best simple fit ranks the rooms in the same order as the energies."
    ],
    "hero": {
     "src": "figures/grids_3x3.svg",
@@ -1894,7 +1894,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -1955,7 +1955,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0",
@@ -2200,7 +2200,7 @@
    "sealed_line": null,
    "date_published": "2026-09-27",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "MIT"

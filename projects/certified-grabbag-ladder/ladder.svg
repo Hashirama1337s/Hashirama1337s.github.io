@@ -514,7 +514,7 @@ L 571.237019 265.638889
    </g>
    <g id="text_19">
     <text style="font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #9aa4ae" transform="translate(361.147212 137.665074)">narrowest gap, 8 to 9 balls with feedback:</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #9aa4ae" transform="translate(361.147212 148.84105)">floor at M = 8 beats ceiling at M = 9 by 0.00159 bit</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; fill: #9aa4ae" transform="translate(361.147212 148.84105)">floor at M = 8 exceeds ceiling at M = 9 by 0.00159 bit</text>
    </g>
    <g id="text_20">
     <text style="font-size: 12px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Avant Garde', sans-serif; text-anchor: middle; fill: #e8edf2" x="341.501621" y="21.24" transform="rotate(-0 341.501621 21.24)">Every rung lower than the one before: certified brackets for bags of 1 to 9 balls</text>
