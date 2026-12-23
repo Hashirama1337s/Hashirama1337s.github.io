@@ -153,11 +153,11 @@
    [
     "ul",
     [
-     "**No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.",
+     "**As far as we know, no human expert has reviewed this work yet.** Review so far is by internal AI referee seats and independent checker programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited. People who have answered our open questions, checked a result or improved on our packings are [credited there, with thanks](https://hashirama1337s.github.io/for-human-reviewers/).",
      "\"We found no earlier ...\" is a search floor (a dated search of named sources), not a clearance.",
      "Certified steps trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point, and some are conditional on cited results. Each repository names its assumptions.",
      "A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.",
-     "Records can fall: circle-packing lists every packing others have since beaten or tied.",
+     "Records are meant to be improved: circle-packing lists, with thanks, every packing others have since improved or matched.",
      "The Wi-Fi cell is a simulation study; the Kinect results are one unit, one operator."
     ]
    ],
@@ -660,7 +660,7 @@
    "sealed_line": "20 sealed tests: 9 HOLD, 11 FAILED.",
    "date_published": "2026-11-29",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1336,7 +1336,7 @@
    "sealed_line": "15 sealed tests listed, 3 FAILED, 4 VOID.",
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -1516,7 +1516,7 @@
    "sealed_line": null,
    "date_published": "2026-11-17",
    "date_source": "CITATION.cff date-released",
-   "last_commit": "2026-12-22",
+   "last_commit": "2026-12-23",
    "branch": "main",
    "license": [
     "CC-BY-4.0"
@@ -2120,18 +2120,18 @@
   {
    "repo": "moki-julio-circle-packing",
    "title": "Packing equal circles, spheres and hyperspheres: record packings with exact certificates",
-   "claim_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still the best known on 2026-10-18.",
+   "claim_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers; others have since improved on or matched 2,008 of them, and 4,063 were still the best known on 2026-10-18.",
    "cff_title": "New best-known packings of equal circles, spheres and hyperspheres in twenty-one Packomania containers (6,071 released; 4,063 still best-known on 2026-10-18)",
    "zenodo_title": "New best-known packings of equal circles, spheres and hyperspheres (Packomania tables), each with an exact certificate",
-   "abstract": "Take N equal coins and a tray of a fixed shape, and make the coins as large as possible without overlapping each other or the edge. 6,071 packings that improved the best-known records of Packomania's tables when released (2,008 of them have since been beaten or tied by others and are no longer claimed; see SUPERSEDED.csv): equal circles in the isosceles right triangle (crt), the circular quadrant (ccq), eight fixed rectangles (crc_100 to crc_800), the semicircle (csc), the unit square (csq) and the regular pentagon (cpt), hexagon (chx), 15-gon (cpd) and 16-gon (cxd), equal spheres in the unit cube (scu) and in the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by two independently written exact checkers. Results already surpassed in the literature (including spherical-code constructions) are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a proof by exact search, checked by two independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal (proofs/triangle16).",
+   "abstract": "Take N equal coins and a tray of a fixed shape, and make the coins as large as possible without overlapping each other or the edge. 6,071 packings that improved the best-known records of Packomania's tables when released (2,008 of them have since been improved or matched by others and are no longer claimed; see SUPERSEDED.csv): equal circles in the isosceles right triangle (crt), the circular quadrant (ccq), eight fixed rectangles (crc_100 to crc_800), the semicircle (csc), the unit square (csq) and the regular pentagon (cpt), hexagon (chx), 15-gon (cpd) and 16-gon (cxd), equal spheres in the unit cube (scu) and in the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by two independently written exact checkers. Results already improved in the literature (including spherical-code constructions) are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a proof by exact search, checked by two independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal (proofs/triangle16).",
    "version": "2.7.1",
    "doi": "10.5281/zenodo.22981305",
    "cff_doi": "10.5281/zenodo.22981305",
    "door": "Puzzles and shapes",
    "door_slug": "puzzles-and-shapes",
    "map_door": "Puzzles and shapes",
-   "hook_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two independent exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still best known on 2026-10-18.",
-   "summary": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers. Others have since beaten or tied 2,008 of them; 4,063 were still the best known on 2026-10-18. Plus a proof that a 1995 packing of 16 circles in an equilateral triangle is optimal (the proof does not say which of the two known arrangements).",
+   "hook_md": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two independent exact checkers; others have since improved or matched 2,008 of them, and 4,063 were still best known on 2026-10-18.",
+   "summary": "6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers. Others have since improved or matched 2,008 of them; 4,063 were still the best known on 2026-10-18. Plus a proof that a 1995 packing of 16 circles in an equilateral triangle is optimal (the proof does not say which of the two known arrangements).",
    "status_words": [],
    "sealed_line": null,
    "date_published": "2026-11-17",
@@ -2163,14 +2163,14 @@
     "paper.pdf"
    ],
    "plain_md": [
-    "**The question.** Take a number of equal coins and a tray of a fixed shape. How large can the coins be without overlapping? The best answer is proved only in a few cases, so mathematicians keep a public scoreboard of the best packings found so far.",
-    "**The analogy.** It works like a speedrun leaderboard. A record goes up with a replay, two moderators check it, and later runners beat some of the records. Our replay is the exact position of every circle, and our moderators are two separately written programs that cannot be fooled by rounding."
+    "**The question.** Take a number of equal coins and a tray of a fixed shape. How large can the coins be without overlapping? The best answer is proved only in a few cases, so mathematicians keep a public table of the best packings found so far, and anyone can add to it.",
+    "**The analogy.** It works like a shared trail map. Somebody finds a shorter path and marks it, others walk it to make sure it is real, and later walkers often find a shorter one still. Our marks are the exact position of every circle, and the walkers who check them are two separately written programs that cannot be fooled by rounding."
    ],
    "hero": {
     "src": "figures/packing_gallery.svg",
     "alt": "Six record packings of equal circles in a rectangle, a right triangle, a quarter circle, a half circle, a regular pentagon and a regular 15-gon",
-    "caption_md": "Six of the record packings that were still the best known on 2026-10-18, one per container shape, drawn from the certificates in this repository. In each, equal circles are as large as possible without overlapping each other or the edge. The percentage is how much larger the radius is than the published record it beat. Most gains are small (here 0.014 % to 0.37 %); the pictures show new arrangements, not new kinds of packing.",
-    "bytes": 278548,
+    "caption_md": "Six of the record packings that were still the best known on 2026-10-18, one per container shape, drawn from the certificates in this repository. In each, equal circles are as large as possible without overlapping each other or the edge. The percentage is how much larger the radius is than the published record before it. Most gains are small (here 0.014 % to 0.37 %); the pictures show new arrangements, not new kinds of packing.",
+    "bytes": 278560,
     "file": "packing_gallery.svg"
    },
    "github": "https://github.com/Hashirama1337s/moki-julio-circle-packing",
