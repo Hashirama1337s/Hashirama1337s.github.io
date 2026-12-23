@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Exact ceilings for channels with memory | Moki &amp; Julio</title>
-<meta name="description" content="For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the…" />
+<meta name="description" content="How much can you say through a channel that remembers? For five classic ones, the standard computed limits turn out to hide exact numbers. We give 29 of them exactly, with certificates anyone can…" />
 <link rel="canonical" href="https://hashirama1337s.github.io/projects/exact-channel-ceilings/" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#1c2026" />
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Moki &amp; Julio" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Exact ceilings for channels with memory | Moki &amp; Julio" />
-<meta property="og:description" content="For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the…" />
+<meta property="og:description" content="How much can you say through a channel that remembers? For five classic ones, the standard computed limits turn out to hide exact numbers. We give 29 of them exactly, with certificates anyone can…" />
 <meta property="og:url" content="https://hashirama1337s.github.io/projects/exact-channel-ceilings/" />
 <meta property="og:image" content="https://hashirama1337s.github.io/social/exact-channel-ceilings.png" />
 <meta property="og:image:width" content="1280" />
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Exact ceilings for channels with memory | Moki &amp; Julio" />
-<meta name="twitter:description" content="For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the…" />
+<meta name="twitter:description" content="How much can you say through a channel that remembers? For five classic ones, the standard computed limits turn out to hide exact numbers. We give 29 of them exactly, with certificates anyone can…" />
 <meta name="twitter:image" content="https://hashirama1337s.github.io/social/exact-channel-ceilings.png" />
 <meta name="citation_title" content="Exact ceilings for channels with memory" />
 <meta name="citation_author" content="Moki &amp; Julio" />
@@ -179,7 +179,7 @@
 <article class="wrap project">
 <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Moki &amp; Julio</a></li><li><a href="/doors/#information-and-codes">Information and codes</a></li><li aria-current="page">exact-channel-ceilings</li></ol></nav>
 <h1>Exact ceilings for channels with memory</h1>
-<p class="lead claim">For five classic channels with memory, at rational noise levels, each standard computed ceiling on capacity is minus the base-2 logarithm of an exact algebraic number (input-driven channels, and the trapdoor channel through its collapsed chain). We give a proof draft saying why, the exact numbers with certificates anyone can re-check, a certified window for the Ising channel, and the one place where a longer memory buys exactly nothing.</p>
+<p class="lead claim">How much can you say through a channel that remembers? For five classic ones, the standard computed limits turn out to hide exact numbers. We give 29 of them exactly, with certificates anyone can re-check, and a proof draft saying why.</p>
 <img class="banner" src="/projects/exact-channel-ceilings/header.svg" alt="Exact ceilings: Computed limits for channels with memory turn out to hide exact numbers. 29 ceilings, written exactly, with certificates." width="840" height="230" />
 <p class="meta"><span class="chips"><span class="schip s-proof-draft">PROOF DRAFT</span><span class="schip s-certified">CERTIFIED</span><span class="schip s-proved">PROVED</span></span><span class="date">Published <time datetime="2026-11-28">2026-11-28</time> · version 1.1</span> · <span>Moki &amp; Julio</span></p>
 <ul class="actions">
@@ -194,7 +194,7 @@
 </figure>
 <section aria-labelledby="pw-h">
 <h2 id="pw-h">In plain words</h2>
-<p><strong>The question.</strong> A channel, like a crackly phone line, hands the receiver a damaged copy of what you send. Its capacity is the most information per symbol that gets through. For channels with memory, where each output depends on earlier inputs, the capacity is usually unknown, so people prove ceilings on it. What kind of number is such a ceiling?</p><p><strong>The analogy.</strong> A toll road with loops. A ceiling comes from a table that guesses each output symbol from the last few, and that table sets the tolls. Every round trip the sender can drive through recent inputs pays an average toll, and the ceiling is the dearest trip. The best table keeps lowering the dearest toll until several trips tie, and "these trips cost the same" is an equation with whole-number coefficients. Where the picture breaks: that needs noise levels that are fractions; with a noise level like √2/2, even the simplest channel gives a number that solves no such equation.</p>
+<p><strong>The question.</strong> A channel is like a crackly phone line: the receiver gets a damaged copy of what you send. When each output also depends on what you sent before, the most you can get through is usually unknown, so people prove ceilings on it. What kind of number is such a ceiling?</p><p><strong>The analogy.</strong> Picture a toll road with loops. Every round trip the sender can drive pays an average toll, and the ceiling is the dearest trip. The best design keeps lowering the dearest toll until several trips tie. A tie is an equation with whole-number coefficients, and that pins down an exact number.</p>
 <p class="muted">Excerpt from the repository's README; the full explanation, the exact claims and the caveats are there.</p>
 </section>
 <section aria-labelledby="st-h">
